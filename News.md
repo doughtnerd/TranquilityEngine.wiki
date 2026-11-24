@@ -46,7 +46,7 @@ The Audio Studio is a second app, opened from the editor or shipped on its own, 
 
 ## 2026-11-13 — Profiler, loudness and live mixing
 
-The Audio Profiler records a session and saves it as a `.mycap` file. Loudness meters measure M, S, I, LRA and true peak against targets that warn and never adjust. You can mix while Play runs. See [Audio profiler](Audio-profiler-and-capture-files), [Loudness](Loudness-targets-and-Bus-loudness) and [Live mixing and ducking](Live-mixing-and-ducking).
+The Audio Profiler records a session and saves it as a `.sporesample` file. Loudness meters measure M, S, I, LRA and true peak against targets that warn and never adjust. You can mix while Play runs. See [Audio profiler](Audio-profiler-and-capture-files), [Loudness](Loudness-targets-and-Bus-loudness) and [Live mixing and ducking](Live-mixing-and-ducking).
 
 ## 2026-11-12 — Interactive music
 

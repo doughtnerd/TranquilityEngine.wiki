@@ -60,7 +60,7 @@ save(name?): Promise<string>;
 
 Defined in: [src/plugins/audio/runtime/capture/take.ts:36](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/take.ts#L36)
 
-Compress and save the take (`*.mycotake`); resolves with the web file name or the app-data path. Stops a running take first. Rejects with "nothing recorded: call Audio.take.start() first" when there is no take.
+Compress and save the take (`*.sporesample`); resolves with the web file name or the app-data path. Stops a running take first. Rejects with "nothing recorded: call Audio.take.start() first" when there is no take.
 
 #### Parameters
 
