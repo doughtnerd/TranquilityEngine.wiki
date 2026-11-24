@@ -1,0 +1,270 @@
+# Abstract Class: Component
+
+Defined in: [src/engine/core/Component.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L22)
+
+Base class for everything attached to a node: built-in engine components and user
+GameBehaviors (ADR 0007, 0009). Instances are created by the engine
+(`node.addBehavior(Type)` or scene loading), never with `new` by game code.
+
+## Extended by
+
+- [`Sky`](API-Class-Sky)
+- [`Tilemap`](API-Class-Tilemap)
+- [`SpriteRenderer`](API-Class-SpriteRenderer)
+- [`MeshRenderer`](API-Class-MeshRenderer)
+- [`WaterSurface`](API-Class-WaterSurface)
+- [`Decal2D`](API-Class-Decal2D)
+- [`DecalProjector`](API-Class-DecalProjector)
+- [`Text`](API-Class-Text)
+- [`UIControlMapper`](API-Class-UIControlMapper)
+- [`UIDocument`](API-Class-UIDocument)
+- [`LocalizedText`](API-Class-LocalizedText)
+- [`Environment`](API-Class-Environment)
+- [`PostProcessing`](API-Class-PostProcessing)
+- [`ParticleSystem`](API-Class-ParticleSystem)
+- [`RigidBody2D`](API-Class-RigidBody2D)
+- [`Collider2D`](API-Class-Collider2D)
+- [`Joint2D`](API-Class-Joint2D)
+- [`RigidBody`](API-Class-RigidBody)
+- [`Collider`](API-Class-Collider)
+- [`Joint`](API-Class-Joint)
+- [`Buoyancy`](API-Class-Buoyancy)
+- [`AudioSource`](API-Class-AudioSource)
+- [`AudioListener`](API-Class-AudioListener)
+- [`AudioOccluder`](API-Class-AudioOccluder)
+- [`AudioReverbZone`](API-Class-AudioReverbZone)
+- [`AudioZone`](API-Class-AudioZone)
+- [`AudioPackageLoader`](API-Class-AudioPackageLoader)
+- [`AudioSpeaker`](API-Class-AudioSpeaker)
+- [`NavAgent`](API-Class-NavAgent)
+- [`NavAvoidanceObstacle`](API-Class-NavAvoidanceObstacle)
+- [`NavChunk`](API-Class-NavChunk)
+- [`NavCostVolume`](API-Class-NavCostVolume)
+- [`NavFlowGoal`](API-Class-NavFlowGoal)
+- [`NavGate`](API-Class-NavGate)
+- [`NavGroup`](API-Class-NavGroup)
+- [`NavModifierVolume`](API-Class-NavModifierVolume)
+- [`NavObstacle`](API-Class-NavObstacle)
+- [`NavResolutionVolume`](API-Class-NavResolutionVolume)
+- [`NavSurface`](API-Class-NavSurface)
+- [`NavSurround`](API-Class-NavSurround)
+- [`Animator`](API-Class-Animator)
+- [`BoneAttachment`](API-Class-BoneAttachment)
+- [`Skeleton`](API-Class-Skeleton)
+- [`Skeleton2D`](API-Class-Skeleton2D)
+- [`SkinnedMeshRenderer`](API-Class-SkinnedMeshRenderer)
+- [`TimelineDirector`](API-Class-TimelineDirector)
+- [`Ragdoll`](API-Class-Ragdoll)
+- [`Replicated`](API-Class-Replicated)
+- [`GameBehavior`](API-Class-GameBehavior)
+- [`SceneInstance`](API-Class-SceneInstance)
+- [`Camera`](API-Class-Camera)
+- [`Fog`](API-Class-Fog)
+- [`Light`](API-Class-Light)
+- [`ReflectionProbe`](API-Class-ReflectionProbe)
+- [`InputContext`](API-Class-InputContext)
+
+## Constructors
+
+### Constructor
+
+```ts
+new Component(): Component;
+```
+
+#### Returns
+
+`Component`
+
+## Accessors
+
+### enabled
+
+#### Get Signature
+
+```ts
+get enabled(): boolean;
+```
+
+Defined in: [src/engine/core/Component.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L57)
+
+##### Returns
+
+`boolean`
+
+#### Set Signature
+
+```ts
+set enabled(value): void;
+```
+
+Defined in: [src/engine/core/Component.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L61)
+
+##### Parameters
+
+###### value
+
+`boolean`
+
+##### Returns
+
+`void`
+
+***
+
+### gameObject
+
+#### Get Signature
+
+```ts
+get gameObject(): GameObject;
+```
+
+Defined in: [src/engine/core/Component.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L37)
+
+Unity-style alias for `node`.
+
+##### Returns
+
+[`GameObject`](API-Class-GameObject)
+
+***
+
+### isActiveAndEnabled
+
+#### Get Signature
+
+```ts
+get isActiveAndEnabled(): boolean;
+```
+
+Defined in: [src/engine/core/Component.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L68)
+
+True when enabled, the node is active in the hierarchy, and the node is in a loaded world.
+
+##### Returns
+
+`boolean`
+
+***
+
+### node
+
+#### Get Signature
+
+```ts
+get node(): GameObject;
+```
+
+Defined in: [src/engine/core/Component.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L32)
+
+The node this component is on.
+
+##### Returns
+
+[`GameObject`](API-Class-GameObject)
+
+***
+
+### owner
+
+#### Get Signature
+
+```ts
+get owner(): GameObject;
+```
+
+Defined in: [src/engine/core/Component.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L45)
+
+The node this component acts for: the node itself when attached directly, or the parent
+node when this component lives on a component node (ADR 0009).
+
+##### Returns
+
+[`GameObject`](API-Class-GameObject)
+
+***
+
+### time
+
+#### Get Signature
+
+```ts
+get time(): Readonly<TimeState>;
+```
+
+Defined in: [src/engine/core/Component.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L93)
+
+This component's World's clock (ADR 0032): the same values as `Time`, but safe to read
+outside the World's frame too (after an `await`, say).
+
+##### Returns
+
+`Readonly`\<[`TimeState`](API-Interface-TimeState)\>
+
+***
+
+### transform
+
+#### Get Signature
+
+```ts
+get transform(): Transform;
+```
+
+Defined in: [src/engine/core/Component.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L51)
+
+The Transform of the node this component is on, if it has one.
+
+##### Returns
+
+[`Transform`](API-Class-Transform)
+
+***
+
+### world
+
+#### Get Signature
+
+```ts
+get world(): WorldHandle;
+```
+
+Defined in: [src/engine/core/Component.ts:82](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L82)
+
+A handle on this component's World (ADR 0132): the same one `Engine.findWorld` returns. Load
+a scene into it, pause, connect or destroy it: `this.world.loadScene("scenes/level2.scene.json")`.
+Throws for a World no Engine owns.
+
+##### Returns
+
+[`WorldHandle`](API-Interface-WorldHandle)
+
+## Methods
+
+### instantiate()
+
+```ts
+instantiate(prefabPath, options?): GameObject;
+```
+
+Defined in: [src/engine/core/Component.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L103)
+
+Instantiate a prefab in this component's World (ADR 0034), like `GameObject.instantiate`.
+Use it in code that may run after an `await`: by then the frame is over and the current World
+is the Engine's default one, which may not be this component's. A `parent` from another
+World throws.
+
+#### Parameters
+
+##### prefabPath
+
+`string`
+
+##### options?
+
+[`InstantiateOptions`](API-Interface-InstantiateOptions) = `{}`
+
+#### Returns
+
+[`GameObject`](API-Class-GameObject)

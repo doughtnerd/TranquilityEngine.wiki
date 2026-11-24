@@ -1,0 +1,227 @@
+# Class: Time
+
+Defined in: [src/engine/core/Time.ts:5](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L5)
+
+Frame timing for the current World (ADR 0011, 0032): each World has its own clock.
+
+## Constructors
+
+### Constructor
+
+```ts
+new Time(): Time;
+```
+
+#### Returns
+
+`Time`
+
+## Accessors
+
+### deltaTime
+
+#### Get Signature
+
+```ts
+get static deltaTime(): number;
+```
+
+Defined in: [src/engine/core/Time.ts:7](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L7)
+
+Scaled seconds since the last frame (0 while paused).
+
+##### Returns
+
+`number`
+
+***
+
+### fixedAlpha
+
+#### Get Signature
+
+```ts
+get static fixedAlpha(): number;
+```
+
+Defined in: [src/engine/core/Time.ts:17](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L17)
+
+0..1 progress between fixed steps.
+
+##### Returns
+
+`number`
+
+***
+
+### fixedDeltaTime
+
+#### Get Signature
+
+```ts
+get static fixedDeltaTime(): number;
+```
+
+Defined in: [src/engine/core/Time.ts:11](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L11)
+
+Seconds per fixed step (default 1/60).
+
+##### Returns
+
+`number`
+
+#### Set Signature
+
+```ts
+set static fixedDeltaTime(value): void;
+```
+
+Defined in: [src/engine/core/Time.ts:12](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L12)
+
+##### Parameters
+
+###### value
+
+`number`
+
+##### Returns
+
+`void`
+
+***
+
+### fixedTime
+
+#### Get Signature
+
+```ts
+get static fixedTime(): number;
+```
+
+Defined in: [src/engine/core/Time.ts:15](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L15)
+
+##### Returns
+
+`number`
+
+***
+
+### frameCount
+
+#### Get Signature
+
+```ts
+get static frameCount(): number;
+```
+
+Defined in: [src/engine/core/Time.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L21)
+
+##### Returns
+
+`number`
+
+***
+
+### network
+
+#### Get Signature
+
+```ts
+get static network(): NetworkTime | undefined;
+```
+
+Defined in: [src/engine/core/Time.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L24)
+
+Network ticks and round-trip time on a World linked by a transport (ADR 0033); undefined otherwise.
+
+##### Returns
+
+[`NetworkTime`](API-Interface-NetworkTime) \| `undefined`
+
+***
+
+### realtimeSinceStartup
+
+#### Get Signature
+
+```ts
+get static realtimeSinceStartup(): number;
+```
+
+Defined in: [src/engine/core/Time.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L22)
+
+##### Returns
+
+`number`
+
+***
+
+### time
+
+#### Get Signature
+
+```ts
+get static time(): number;
+```
+
+Defined in: [src/engine/core/Time.ts:14](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L14)
+
+Scaled seconds since the world started.
+
+##### Returns
+
+`number`
+
+***
+
+### timeScale
+
+#### Get Signature
+
+```ts
+get static timeScale(): number;
+```
+
+Defined in: [src/engine/core/Time.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L19)
+
+1 = normal speed, 0 = paused (fixed steps stop; update keeps running with deltaTime 0).
+
+##### Returns
+
+`number`
+
+#### Set Signature
+
+```ts
+set static timeScale(value): void;
+```
+
+Defined in: [src/engine/core/Time.ts:20](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L20)
+
+##### Parameters
+
+###### value
+
+`number`
+
+##### Returns
+
+`void`
+
+***
+
+### unscaledDeltaTime
+
+#### Get Signature
+
+```ts
+get static unscaledDeltaTime(): number;
+```
+
+Defined in: [src/engine/core/Time.ts:9](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L9)
+
+Real seconds since the last frame, clamped to `maxFrameTime`.
+
+##### Returns
+
+`number`

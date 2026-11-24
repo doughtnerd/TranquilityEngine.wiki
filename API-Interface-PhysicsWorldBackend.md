@@ -1,0 +1,469 @@
+# Interface: PhysicsWorldBackend\<D\>
+
+Defined in: [src/plugins/physics/runtime/backend.ts:272](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L272)
+
+One World's simulation in a backend.
+
+## Extended by
+
+- [`PhysicsWorld3DBackend`](API-Interface-PhysicsWorld3DBackend)
+
+## Type Parameters
+
+### D
+
+`D` *extends* [`DimensionTypes`](API-Interface-DimensionTypes)
+
+## Properties
+
+### gravity
+
+```ts
+gravity: D["vec"];
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:273](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L273)
+
+## Methods
+
+### castCollider()
+
+```ts
+castCollider(
+   collider, 
+   direction, 
+   maxDistance, 
+   groups, 
+   exclude
+): 
+  | {
+  body: BackendBody<D> | null;
+  collider: number;
+}
+  | null;
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:295](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L295)
+
+Sweep `collider` (ignoring sensors, itself and `exclude`); the hit collider's body, if any.
+
+#### Parameters
+
+##### collider
+
+[`BackendCollider`](API-Interface-BackendCollider)\<`D`\>
+
+##### direction
+
+`D`\[`"vec"`\]
+
+##### maxDistance
+
+`number`
+
+##### groups
+
+`number`
+
+##### exclude
+
+[`BackendBody`](API-Interface-BackendBody)\<`D`\> \| `null`
+
+#### Returns
+
+  \| \{
+  `body`: [`BackendBody`](API-Interface-BackendBody)\<`D`\> \| `null`;
+  `collider`: `number`;
+\}
+  \| `null`
+
+***
+
+### castShape()
+
+```ts
+castShape(
+   shape, 
+   position, 
+   rotation, 
+   direction, 
+   maxDistance, 
+   groups?
+): RayHit<D> | null;
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:293](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L293)
+
+#### Parameters
+
+##### shape
+
+`D`\[`"queryShape"`\]
+
+##### position
+
+`D`\[`"vec"`\]
+
+##### rotation
+
+`D`\[`"rot"`\]
+
+##### direction
+
+`D`\[`"vec"`\]
+
+##### maxDistance
+
+`number`
+
+##### groups?
+
+`number`
+
+#### Returns
+
+[`RayHit`](API-Interface-RayHit)\<`D`\> \| `null`
+
+***
+
+### contactImpulses()
+
+```ts
+contactImpulses(collider): object[];
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:289](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L289)
+
+The impulses the last step's contacts gave `collider`'s body, each where it acted when known.
+
+#### Parameters
+
+##### collider
+
+[`BackendCollider`](API-Interface-BackendCollider)\<`D`\>
+
+#### Returns
+
+`object`[]
+
+***
+
+### createBody()
+
+```ts
+createBody(
+   type, 
+   pose, 
+   settings
+): BackendBody<D>;
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:277](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L277)
+
+#### Parameters
+
+##### type
+
+[`BodyType`](API-Type-BodyType)
+
+##### pose
+
+[`Pose`](API-Interface-Pose)\<`D`\>
+
+##### settings
+
+[`BodySettings`](API-Interface-BodySettings) \| `null`
+
+#### Returns
+
+[`BackendBody`](API-Interface-BackendBody)\<`D`\>
+
+***
+
+### createCharacter()
+
+```ts
+createCharacter(): BackendCharacter<D>;
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:283](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L283)
+
+#### Returns
+
+[`BackendCharacter`](API-Interface-BackendCharacter)\<`D`\>
+
+***
+
+### createCollider()
+
+```ts
+createCollider(desc): BackendCollider<D>;
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:279](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L279)
+
+#### Parameters
+
+##### desc
+
+[`ColliderDesc`](API-Interface-ColliderDesc)\<`D`\>
+
+#### Returns
+
+[`BackendCollider`](API-Interface-BackendCollider)\<`D`\>
+
+***
+
+### createJoint()
+
+```ts
+createJoint(desc): BackendJoint;
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:281](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L281)
+
+#### Parameters
+
+##### desc
+
+[`JointDesc`](API-Interface-JointDesc)\<`D`\>
+
+#### Returns
+
+[`BackendJoint`](API-Interface-BackendJoint)
+
+***
+
+### drainCollisionEvents()
+
+```ts
+drainCollisionEvents(fn): void;
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:287](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L287)
+
+Contact pairs that started or stopped since the last drain (triggers included).
+
+#### Parameters
+
+##### fn
+
+(`collider1`, `collider2`, `started`) => `void`
+
+#### Returns
+
+`void`
+
+***
+
+### free()
+
+```ts
+free(): void;
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:275](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L275)
+
+#### Returns
+
+`void`
+
+***
+
+### overlap()
+
+```ts
+overlap(
+   shape, 
+   position, 
+   rotation, 
+   groups?
+): number[];
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:296](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L296)
+
+#### Parameters
+
+##### shape
+
+`D`\[`"queryShape"`\]
+
+##### position
+
+`D`\[`"vec"`\]
+
+##### rotation
+
+`D`\[`"rot"`\]
+
+##### groups?
+
+`number`
+
+#### Returns
+
+`number`[]
+
+***
+
+### overlapPoint()
+
+```ts
+overlapPoint(point, groups?): number[];
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:297](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L297)
+
+#### Parameters
+
+##### point
+
+`D`\[`"vec"`\]
+
+##### groups?
+
+`number`
+
+#### Returns
+
+`number`[]
+
+***
+
+### raycast()
+
+```ts
+raycast(
+   origin, 
+   direction, 
+   maxDistance, 
+   groups?
+): RayHit<D> | null;
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:292](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L292)
+
+`direction` is unit length; `groups` filters by layer (undefined: every collider).
+
+#### Parameters
+
+##### origin
+
+`D`\[`"vec"`\]
+
+##### direction
+
+`D`\[`"vec"`\]
+
+##### maxDistance
+
+`number`
+
+##### groups?
+
+`number`
+
+#### Returns
+
+[`RayHit`](API-Interface-RayHit)\<`D`\> \| `null`
+
+***
+
+### removeBody()
+
+```ts
+removeBody(body): void;
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:278](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L278)
+
+#### Parameters
+
+##### body
+
+[`BackendBody`](API-Interface-BackendBody)\<`D`\>
+
+#### Returns
+
+`void`
+
+***
+
+### removeCharacter()
+
+```ts
+removeCharacter(character): void;
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:284](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L284)
+
+#### Parameters
+
+##### character
+
+[`BackendCharacter`](API-Interface-BackendCharacter)\<`D`\>
+
+#### Returns
+
+`void`
+
+***
+
+### removeCollider()
+
+```ts
+removeCollider(collider): void;
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:280](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L280)
+
+#### Parameters
+
+##### collider
+
+[`BackendCollider`](API-Interface-BackendCollider)\<`D`\>
+
+#### Returns
+
+`void`
+
+***
+
+### removeJoint()
+
+```ts
+removeJoint(joint): void;
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:282](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L282)
+
+#### Parameters
+
+##### joint
+
+[`BackendJoint`](API-Interface-BackendJoint)
+
+#### Returns
+
+`void`
+
+***
+
+### step()
+
+```ts
+step(dt): void;
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:274](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L274)
+
+#### Parameters
+
+##### dt
+
+`number`
+
+#### Returns
+
+`void`

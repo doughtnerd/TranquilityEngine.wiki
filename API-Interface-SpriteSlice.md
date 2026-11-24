@@ -1,0 +1,75 @@
+# Interface: SpriteSlice
+
+Defined in: [src/engine/scene/importSettings.ts:122](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L122)
+
+## Properties
+
+### border?
+
+```ts
+border?: [number, number, number, number];
+```
+
+Defined in: [src/engine/scene/importSettings.ts:130](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L130)
+
+9-slice borders in pixels, `[left, bottom, right, top]` (drawn 9-sliced by SpriteRenderer, ADR 0115).
+
+***
+
+### fill?
+
+```ts
+fill?: SpriteFill;
+```
+
+Defined in: [src/engine/scene/importSettings.ts:132](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L132)
+
+How the edges and centre fill their area: `stretch` (default) or `tile` (repeat at pixel size; ADR 0115). Written only when `tile`.
+
+***
+
+### name
+
+```ts
+name: string;
+```
+
+Defined in: [src/engine/scene/importSettings.ts:124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L124)
+
+Unique within the image; no `#`, `/` or quotes.
+
+***
+
+### pivot
+
+```ts
+pivot: [number, number];
+```
+
+Defined in: [src/engine/scene/importSettings.ts:128](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L128)
+
+The point the sprite is placed and turned about, 0..1 across the rect from its bottom-left.
+
+***
+
+### rect
+
+```ts
+rect: [number, number, number, number];
+```
+
+Defined in: [src/engine/scene/importSettings.ts:126](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L126)
+
+`[x, y, width, height]` in pixels, from the image's top-left corner.
+
+***
+
+### skin?
+
+```ts
+skin?: SliceSkin;
+```
+
+Defined in: [src/engine/scene/importSettings.ts:134](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L134)
+
+A 2D skin (ADR 0371): bones, a mesh and weights, drawn deformed under a `Skeleton2D`.
