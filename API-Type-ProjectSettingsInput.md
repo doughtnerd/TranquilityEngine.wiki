@@ -4,7 +4,7 @@
 type ProjectSettingsInput = { [K in Exclude<keyof ProjectSettings, "audio">]?: ProjectSettings[K] extends object[] | string[] ? ProjectSettings[K] : ProjectSettings[K] extends object ? Partial<ProjectSettings[K]> : ProjectSettings[K] } & object;
 ```
 
-Defined in: [src/engine/core/settings.ts:130](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L130)
+Defined in: [src/engine/core/settings.ts:133](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L133)
 
 ## Type Declaration
 

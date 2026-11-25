@@ -4,4 +4,4 @@
 type ProbeRefresh = "onLoad" | "everyFrame" | "baked";
 ```
 
-Defined in: [src/engine/render/components.ts:618](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L618)
+Defined in: [src/engine/render/components.ts:738](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L738)

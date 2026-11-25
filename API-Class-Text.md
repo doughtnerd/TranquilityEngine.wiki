@@ -1,6 +1,6 @@
 # Class: Text
 
-Defined in: [src/engine/render/components.ts:227](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L227)
+Defined in: [src/engine/render/components.ts:347](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L347)
 
 Screen-space text, rendered inside the canvas (ADR 0020). Positioned by `anchor` and an
 `offset` in reference-resolution pixels (+x right, +y down).
@@ -36,7 +36,7 @@ new Text(): Text;
 align: "left" | "center" | "right" = "center";
 ```
 
-Defined in: [src/engine/render/components.ts:238](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L238)
+Defined in: [src/engine/render/components.ts:358](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L358)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [src/engine/render/components.ts:238](https://github.com/doughtnerd/
 anchor: Anchor = "center";
 ```
 
-Defined in: [src/engine/render/components.ts:236](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L236)
+Defined in: [src/engine/render/components.ts:356](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L356)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/engine/render/components.ts:236](https://github.com/doughtnerd/
 color: Color = Color.white;
 ```
 
-Defined in: [src/engine/render/components.ts:233](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L233)
+Defined in: [src/engine/render/components.ts:353](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L353)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/engine/render/components.ts:233](https://github.com/doughtnerd/
 fontFamily: string = "system-ui, sans-serif";
 ```
 
-Defined in: [src/engine/render/components.ts:231](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L231)
+Defined in: [src/engine/render/components.ts:351](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L351)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [src/engine/render/components.ts:231](https://github.com/doughtnerd/
 fontSize: number = 32;
 ```
 
-Defined in: [src/engine/render/components.ts:230](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L230)
+Defined in: [src/engine/render/components.ts:350](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L350)
 
 Font size in reference-resolution pixels.
 
@@ -88,7 +88,7 @@ Font size in reference-resolution pixels.
 fontWeight: string = "700";
 ```
 
-Defined in: [src/engine/render/components.ts:232](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L232)
+Defined in: [src/engine/render/components.ts:352](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L352)
 
 ***
 
@@ -98,7 +98,7 @@ Defined in: [src/engine/render/components.ts:232](https://github.com/doughtnerd/
 lineHeight: number = 1.2;
 ```
 
-Defined in: [src/engine/render/components.ts:239](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L239)
+Defined in: [src/engine/render/components.ts:359](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L359)
 
 ***
 
@@ -108,7 +108,7 @@ Defined in: [src/engine/render/components.ts:239](https://github.com/doughtnerd/
 offset: Vector2;
 ```
 
-Defined in: [src/engine/render/components.ts:237](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L237)
+Defined in: [src/engine/render/components.ts:357](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L357)
 
 ***
 
@@ -118,7 +118,7 @@ Defined in: [src/engine/render/components.ts:237](https://github.com/doughtnerd/
 outlineColor: Color | null = null;
 ```
 
-Defined in: [src/engine/render/components.ts:234](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L234)
+Defined in: [src/engine/render/components.ts:354](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L354)
 
 ***
 
@@ -128,7 +128,7 @@ Defined in: [src/engine/render/components.ts:234](https://github.com/doughtnerd/
 outlineWidth: number = 0;
 ```
 
-Defined in: [src/engine/render/components.ts:235](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L235)
+Defined in: [src/engine/render/components.ts:355](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L355)
 
 ***
 
@@ -138,7 +138,7 @@ Defined in: [src/engine/render/components.ts:235](https://github.com/doughtnerd/
 text: string = "";
 ```
 
-Defined in: [src/engine/render/components.ts:228](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L228)
+Defined in: [src/engine/render/components.ts:348](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L348)
 
 ## Accessors
 

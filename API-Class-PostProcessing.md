@@ -1,6 +1,6 @@
 # Class: PostProcessing
 
-Defined in: [src/engine/render/components.ts:507](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L507)
+Defined in: [src/engine/render/components.ts:627](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L627)
 
 Post-processing for the camera on the same node (ADR 0051). Effects run when this component
 asks for them and the graphics quality tier allows them. The main (lowest-depth) camera gets
@@ -34,7 +34,7 @@ new PostProcessing(): PostProcessing;
 ambientOcclusion: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:523](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L523)
+Defined in: [src/engine/render/components.ts:643](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L643)
 
 Ambient occlusion: darkens creases and contact points.
 
@@ -46,7 +46,7 @@ Ambient occlusion: darkens creases and contact points.
 aoIntensity: number = 2;
 ```
 
-Defined in: [src/engine/render/components.ts:525](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L525)
+Defined in: [src/engine/render/components.ts:645](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L645)
 
 Strength of the ambient occlusion (2 = default).
 
@@ -58,7 +58,7 @@ Strength of the ambient occlusion (2 = default).
 aoRadius: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:527](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L527)
+Defined in: [src/engine/render/components.ts:647](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L647)
 
 Radius of the occlusion search, in metres.
 
@@ -70,7 +70,7 @@ Radius of the occlusion search, in metres.
 bloom: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:514](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L514)
+Defined in: [src/engine/render/components.ts:634](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L634)
 
 Bloom glow around bright areas.
 
@@ -82,7 +82,7 @@ Bloom glow around bright areas.
 bloomIntensity: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:516](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L516)
+Defined in: [src/engine/render/components.ts:636](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L636)
 
 Strength of the bloom glow (1 = default).
 
@@ -94,7 +94,7 @@ Strength of the bloom glow (1 = default).
 bloomRadius: number = 0.85;
 ```
 
-Defined in: [src/engine/render/components.ts:520](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L520)
+Defined in: [src/engine/render/components.ts:640](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L640)
 
 Spread of the bloom glow, 0 to 1.
 
@@ -106,7 +106,7 @@ Spread of the bloom glow, 0 to 1.
 bloomThreshold: number = 0.9;
 ```
 
-Defined in: [src/engine/render/components.ts:518](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L518)
+Defined in: [src/engine/render/components.ts:638](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L638)
 
 Brightness above which pixels bloom, 0 to 1 (luminance).
 
@@ -118,7 +118,7 @@ Brightness above which pixels bloom, 0 to 1 (luminance).
 bokehScale: number = 2;
 ```
 
-Defined in: [src/engine/render/components.ts:559](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L559)
+Defined in: [src/engine/render/components.ts:679](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L679)
 
 Size of the out-of-focus blur (bokeh) shapes.
 
@@ -130,7 +130,7 @@ Size of the out-of-focus blur (bokeh) shapes.
 brightness: number = 0;
 ```
 
-Defined in: [src/engine/render/components.ts:530](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L530)
+Defined in: [src/engine/render/components.ts:650](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L650)
 
 Brightness offset, -1 to 1 (0 = unchanged).
 
@@ -142,7 +142,7 @@ Brightness offset, -1 to 1 (0 = unchanged).
 chromaticAberration: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:562](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L562)
+Defined in: [src/engine/render/components.ts:682](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L682)
 
 Splits red, green and blue at the screen edges.
 
@@ -154,7 +154,7 @@ Splits red, green and blue at the screen edges.
 chromaticAberrationAmount: number = 0.002;
 ```
 
-Defined in: [src/engine/render/components.ts:564](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L564)
+Defined in: [src/engine/render/components.ts:684](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L684)
 
 Offset of the colour split, as a fraction of the screen (0.002 = default).
 
@@ -166,7 +166,7 @@ Offset of the colour split, as a fraction of the screen (0.002 = default).
 contrast: number = 0;
 ```
 
-Defined in: [src/engine/render/components.ts:532](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L532)
+Defined in: [src/engine/render/components.ts:652](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L652)
 
 Contrast, -1 to 1 (0 = unchanged).
 
@@ -178,7 +178,7 @@ Contrast, -1 to 1 (0 = unchanged).
 depthOfField: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:553](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L553)
+Defined in: [src/engine/render/components.ts:673](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L673)
 
 Blurs what is out of focus.
 
@@ -190,7 +190,7 @@ Blurs what is out of focus.
 exposure: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:511](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L511)
+Defined in: [src/engine/render/components.ts:631](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L631)
 
 Exposure multiplier applied before tone mapping (1 = unchanged).
 
@@ -202,7 +202,7 @@ Exposure multiplier applied before tone mapping (1 = unchanged).
 focusDistance: number = 10;
 ```
 
-Defined in: [src/engine/render/components.ts:555](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L555)
+Defined in: [src/engine/render/components.ts:675](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L675)
 
 Distance to the focused plane, in metres.
 
@@ -214,7 +214,7 @@ Distance to the focused plane, in metres.
 focusRange: number = 5;
 ```
 
-Defined in: [src/engine/render/components.ts:557](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L557)
+Defined in: [src/engine/render/components.ts:677](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L677)
 
 Depth range around the focus distance that stays sharp, in metres.
 
@@ -226,7 +226,7 @@ Depth range around the focus distance that stays sharp, in metres.
 hue: number = 0;
 ```
 
-Defined in: [src/engine/render/components.ts:536](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L536)
+Defined in: [src/engine/render/components.ts:656](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L656)
 
 Hue rotation in degrees (0 = unchanged).
 
@@ -238,7 +238,7 @@ Hue rotation in degrees (0 = unchanged).
 lut: string = "";
 ```
 
-Defined in: [src/engine/render/components.ts:541](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L541)
+Defined in: [src/engine/render/components.ts:661](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L661)
 
 A colour lookup table (`.cube`, ADR 0111) applied to the final, tone-mapped image, as exported by
 grading tools (DaVinci Resolve, Photoshop). Empty: none.
@@ -251,7 +251,7 @@ grading tools (DaVinci Resolve, Photoshop). Empty: none.
 lutIntensity: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:543](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L543)
+Defined in: [src/engine/render/components.ts:663](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L663)
 
 How much of the lookup table's look to apply, 0 to 1.
 
@@ -263,7 +263,7 @@ How much of the lookup table's look to apply, 0 to 1.
 saturation: number = 0;
 ```
 
-Defined in: [src/engine/render/components.ts:534](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L534)
+Defined in: [src/engine/render/components.ts:654](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L654)
 
 Saturation, -1 (greyscale) to 1 (0 = unchanged).
 
@@ -275,7 +275,7 @@ Saturation, -1 (greyscale) to 1 (0 = unchanged).
 toneMapping: ToneMapping = "agx";
 ```
 
-Defined in: [src/engine/render/components.ts:509](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L509)
+Defined in: [src/engine/render/components.ts:629](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L629)
 
 Tone mapping curve applied to the HDR scene.
 
@@ -287,7 +287,7 @@ Tone mapping curve applied to the HDR scene.
 vignette: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:546](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L546)
+Defined in: [src/engine/render/components.ts:666](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L666)
 
 Darkens the edges of the screen.
 
@@ -299,7 +299,7 @@ Darkens the edges of the screen.
 vignetteDarkness: number = 0.5;
 ```
 
-Defined in: [src/engine/render/components.ts:548](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L548)
+Defined in: [src/engine/render/components.ts:668](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L668)
 
 How dark the vignette gets, 0 to 1.
 
@@ -311,7 +311,7 @@ How dark the vignette gets, 0 to 1.
 vignetteOffset: number = 0.5;
 ```
 
-Defined in: [src/engine/render/components.ts:550](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L550)
+Defined in: [src/engine/render/components.ts:670](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L670)
 
 How far in from the edges the vignette starts, 0 to 1.
 

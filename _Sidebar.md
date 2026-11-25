@@ -21,6 +21,7 @@
 - [Skies](Skies)
 - [Water](Water)
 - [Decals](Decals)
+- [2D lighting](2D-lighting)
 - [Lines and trails](Lines-and-trails)
 - [Fog and camera rays](Fog-camera-rays-and-spatial-audio)
 

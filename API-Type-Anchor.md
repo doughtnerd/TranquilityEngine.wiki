@@ -13,4 +13,4 @@ type Anchor =
   | "bottom-right";
 ```
 
-Defined in: [src/engine/render/components.ts:217](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L217)
+Defined in: [src/engine/render/components.ts:337](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L337)

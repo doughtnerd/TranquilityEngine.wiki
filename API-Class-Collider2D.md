@@ -1,6 +1,6 @@
 # Abstract Class: Collider2D
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:16](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L16)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L19)
 
 Base class for 2D colliders (ADR 0005). Without a RigidBody2D on the node or an ancestor, a collider is static.
 
@@ -41,7 +41,7 @@ new Collider2D(): Collider2D;
 center: Vector2;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:18](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L18)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L21)
 
 Offset from the node's origin, in local units.
 
@@ -53,7 +53,7 @@ Offset from the node's origin, in local units.
 isTrigger: boolean = false;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:20](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L20)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L23)
 
 Triggers report overlaps (onTriggerEnter/Exit) but don't collide.
 
@@ -65,7 +65,7 @@ Triggers report overlaps (onTriggerEnter/Exit) but don't collide.
 layer: string = "Default";
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L22)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L25)
 
 Collision layer name from project settings.
 
@@ -77,7 +77,7 @@ Collision layer name from project settings.
 material: PhysicsMaterial;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L23)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L26)
 
 ## Accessors
 
@@ -89,7 +89,7 @@ Defined in: [src/plugins/physics/runtime/Collider2D.ts:23](https://github.com/do
 get attachedRigidbody(): RigidBody2D | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L28)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L31)
 
 The body this collider is attached to: the nearest active RigidBody2D on this node or an ancestor.
 

@@ -40,6 +40,18 @@ Unique within the image; no `#`, `/` or quotes.
 
 ***
 
+### outline?
+
+```ts
+outline?: [number, number][][];
+```
+
+Defined in: [src/engine/scene/importSettings.ts:136](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L136)
+
+Closed polygons in slice pixels from the slice's bottom-left, y up (ADR 0414): its outline, for 2D shadow casters (ADR 0413). Absent: the rect.
+
+***
+
 ### pivot
 
 ```ts

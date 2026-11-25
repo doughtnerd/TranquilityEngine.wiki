@@ -32,7 +32,7 @@ new Decal2D(): Decal2D;
 clip: Decal2DClip = "parentSprite";
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L71)
+Defined in: [src/plugins/decals/runtime/components.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L73)
 
 ***
 
@@ -43,6 +43,16 @@ color: Color = Color.white;
 ```
 
 Defined in: [src/plugins/decals/runtime/components.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L61)
+
+***
+
+### material
+
+```ts
+material: string = "";
+```
+
+Defined in: [src/plugins/decals/runtime/components.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L71)
 
 ***
 

@@ -1,6 +1,6 @@
 # Class: SpriteRenderer
 
-Defined in: [src/engine/render/components.ts:16](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L16)
+Defined in: [src/engine/render/components.ts:17](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L17)
 
 Draws a textured quad (ADR 0014).
 
@@ -32,7 +32,7 @@ new SpriteRenderer(): SpriteRenderer;
 color: Color = Color.white;
 ```
 
-Defined in: [src/engine/render/components.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L19)
+Defined in: [src/engine/render/components.ts:20](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L20)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/engine/render/components.ts:19](https://github.com/doughtnerd/T
 flipX: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L24)
+Defined in: [src/engine/render/components.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L25)
 
 ***
 
@@ -52,7 +52,20 @@ Defined in: [src/engine/render/components.ts:24](https://github.com/doughtnerd/T
 flipY: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L25)
+Defined in: [src/engine/render/components.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L26)
+
+***
+
+### material
+
+```ts
+material: string = "";
+```
+
+Defined in: [src/engine/render/components.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L34)
+
+A sprite material asset (ADR 0399: shader `"sprite-lit"` or `"sprite-unlit"`). Empty: the default, Sprite Lit, which
+draws unlit while the World has no 2D lights.
 
 ***
 
@@ -62,7 +75,7 @@ Defined in: [src/engine/render/components.ts:25](https://github.com/doughtnerd/T
 orderInLayer: number = 0;
 ```
 
-Defined in: [src/engine/render/components.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L28)
+Defined in: [src/engine/render/components.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L29)
 
 ***
 
@@ -72,7 +85,7 @@ Defined in: [src/engine/render/components.ts:28](https://github.com/doughtnerd/T
 pixelsPerUnit: number = 0;
 ```
 
-Defined in: [src/engine/render/components.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L23)
+Defined in: [src/engine/render/components.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L24)
 
 Overrides the project's pixels-per-unit when > 0.
 
@@ -84,7 +97,7 @@ Overrides the project's pixels-per-unit when > 0.
 size: Vector2 | null = null;
 ```
 
-Defined in: [src/engine/render/components.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L21)
+Defined in: [src/engine/render/components.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L22)
 
 Size in world units. When null, the texture's pixel size / pixelsPerUnit is used.
 
@@ -96,7 +109,7 @@ Size in world units. When null, the texture's pixel size / pixelsPerUnit is used
 sortingLayer: string = "Default";
 ```
 
-Defined in: [src/engine/render/components.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L27)
+Defined in: [src/engine/render/components.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L28)
 
 Sorting layer name from project settings (back to front).
 
@@ -108,7 +121,7 @@ Sorting layer name from project settings (back to front).
 sprite: string = "";
 ```
 
-Defined in: [src/engine/render/components.ts:18](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L18)
+Defined in: [src/engine/render/components.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L19)
 
 Asset path of the texture. Empty draws a plain colored quad.
 

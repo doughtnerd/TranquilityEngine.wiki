@@ -1,6 +1,6 @@
 # Class: PolygonCollider2D
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L72)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L75)
 
 A polygon collider (ADR 0039): the outline through `points`, in order, closed back to the first.
 Points are in local units, scaled, rotated and offset (`center`) with the node like the other
@@ -35,7 +35,7 @@ new PolygonCollider2D(): PolygonCollider2D;
 center: Vector2;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:18](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L18)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L21)
 
 Offset from the node's origin, in local units.
 
@@ -45,13 +45,28 @@ Offset from the node's origin, in local units.
 
 ***
 
+### fromSprite
+
+```ts
+fromSprite: boolean = false;
+```
+
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L89)
+
+Collide along the node's SpriteRenderer outline instead of `points` (ADR 0415): its slice's traced outline (the
+Sprite Editor's, ADR 0414; the largest loop when it has several), else its rectangle. It follows the sprite, its
+size and flips. Without a SpriteRenderer, `points`. A whole-texture sprite needs its texture's size, so a World
+without a renderer (a server) collides along its unit quad; a slice needs only its rect.
+
+***
+
 ### isTrigger
 
 ```ts
 isTrigger: boolean = false;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:20](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L20)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L23)
 
 Triggers report overlaps (onTriggerEnter/Exit) but don't collide.
 
@@ -67,7 +82,7 @@ Triggers report overlaps (onTriggerEnter/Exit) but don't collide.
 layer: string = "Default";
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L22)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L25)
 
 Collision layer name from project settings.
 
@@ -83,7 +98,7 @@ Collision layer name from project settings.
 material: PhysicsMaterial;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L23)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L26)
 
 #### Inherited from
 
@@ -97,7 +112,7 @@ Defined in: [src/plugins/physics/runtime/Collider2D.ts:23](https://github.com/do
 points: ColliderPoint2D[];
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L74)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:77](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L77)
 
 The outline's vertices, at least 3. Changes (even in place) rebuild the shape on the next physics step.
 
@@ -111,7 +126,7 @@ The outline's vertices, at least 3. Changes (even in place) rebuild the shape on
 get attachedRigidbody(): RigidBody2D | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L28)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L31)
 
 The body this collider is attached to: the nearest active RigidBody2D on this node or an ancestor.
 
