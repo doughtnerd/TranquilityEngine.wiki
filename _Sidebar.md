@@ -14,6 +14,7 @@
 - [Tilemaps](Tilemaps)
 - [Game UI](Game-UI)
 - [Animation](Animation)
+- [Animation performance](Animation-performance)
 - [Multiplayer](Multiplayer)
 
 **Rendering**
