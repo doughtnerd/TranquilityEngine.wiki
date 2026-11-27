@@ -10,7 +10,7 @@ const UIActions: ActionSetDef<{
 }>;
 ```
 
-Defined in: [src/engine/ui/navigation.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/navigation.ts#L44)
+Defined in: [src/engine/ui/navigation.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/navigation.ts#L65)
 
 The built-in UI actions (ADR 0340), read by `engine.UINavigation`. Their bindings are the `ui`
 context's (arrow keys, the d-pad and the left stick; Enter, Space and the south button; Escape and

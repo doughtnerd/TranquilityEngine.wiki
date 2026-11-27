@@ -1,9 +1,9 @@
 # Class: UIControlMapper
 
-Defined in: [src/engine/ui/controlMapper.ts:321](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L321)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:359](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L359)
 
-A rebinding screen for one player: put it on a node under a `UICanvas` (or anywhere: it makes a
-screen canvas of its own). Rows list the actions (`actions`, or every defined action), one per
+A rebinding screen for one player: put it on any node (it draws on a screen canvas of its own, or
+just above a game's canvas it's under). Rows list the actions (`actions`, or every defined action), one per
 part for a composite binding (Move Up, Move Down…), with a keyboard and a gamepad cell. Clicking
 a cell (with the mouse, or `submit` on it after focus navigation brought focus there) waits for
 the player's next press (`PlayerInput.rebind`, adding a binding when the cell is empty; Escape
@@ -39,7 +39,7 @@ new UIControlMapper(): UIControlMapper;
 accentColor: Color;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:357](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L357)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:395](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L395)
 
 The focused button's border (shown after mouse use too), and the cell waiting for a press.
 
@@ -51,7 +51,7 @@ The focused button's border (shown after mouse use too), and the cell waiting fo
 actionLabels: Record<string, string> = {};
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:366](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L366)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:404](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L404)
 
 Display names by action name (`{ jump: "Jump", "game.Vehicle:honk": "Horn" }`); others are title-cased.
 
@@ -63,7 +63,7 @@ Display names by action name (`{ jump: "Jump", "game.Vehicle:honk": "Horn" }`); 
 actions: string = "";
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:325](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L325)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:363](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L363)
 
 The actions to list, comma-separated (`"jump, move, game.Vehicle:honk"`); empty lists every action of every action set but the engine's UI actions (`engine.UIActions`, listed only when named here).
 
@@ -75,7 +75,7 @@ The actions to list, comma-separated (`"jump, move, game.Vehicle:honk"`); empty 
 backgroundColor: Color;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:352](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L352)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:390](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L390)
 
 ***
 
@@ -85,7 +85,7 @@ Defined in: [src/engine/ui/controlMapper.ts:352](https://github.com/doughtnerd/T
 cellColor: Color;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:353](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L353)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:391](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L391)
 
 ***
 
@@ -95,7 +95,7 @@ Defined in: [src/engine/ui/controlMapper.ts:353](https://github.com/doughtnerd/T
 fontSize: number = 18;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:349](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L349)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:387](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L387)
 
 ***
 
@@ -105,7 +105,7 @@ Defined in: [src/engine/ui/controlMapper.ts:349](https://github.com/doughtnerd/T
 gamepad: boolean = true;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:331](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L331)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:369](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L369)
 
 Show the gamepad column.
 
@@ -117,7 +117,7 @@ Show the gamepad column.
 glyphSize: number = 30;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:351](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L351)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:389](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L389)
 
 Glyph height in UI pixels.
 
@@ -129,7 +129,7 @@ Glyph height in UI pixels.
 holdToToggleActions: string = "";
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:343](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L343)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:381](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L381)
 
 Button actions with a press-to-toggle switch (hold-to-toggle), comma-separated.
 
@@ -141,7 +141,7 @@ Button actions with a press-to-toggle switch (hold-to-toggle), comma-separated.
 hoverColor: Color;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:354](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L354)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:392](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L392)
 
 ***
 
@@ -151,7 +151,7 @@ Defined in: [src/engine/ui/controlMapper.ts:354](https://github.com/doughtnerd/T
 invertYActions: string = "";
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:339](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L339)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:377](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L377)
 
 Vector or axis actions with an Invert Y toggle, comma-separated (`"look"`).
 
@@ -163,7 +163,7 @@ Vector or axis actions with an Invert Y toggle, comma-separated (`"look"`).
 keyboard: boolean = true;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:329](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L329)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:367](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L367)
 
 Show the keyboard (and mouse) column.
 
@@ -175,7 +175,7 @@ Show the keyboard (and mouse) column.
 modal: boolean = false;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:327](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L327)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:365](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L365)
 
 Keep focus in the screen (its canvas's `modal`) while it's shown. Only for the canvas it makes; under a game's canvas, set that canvas's `modal`.
 
@@ -187,7 +187,7 @@ Keep focus in the screen (its canvas's `modal`) while it's shown. Only for the c
 mutedColor: Color;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:359](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L359)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:397](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L397)
 
 ***
 
@@ -197,7 +197,7 @@ Defined in: [src/engine/ui/controlMapper.ts:359](https://github.com/doughtnerd/T
 player: number = 0;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:323](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L323)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:361](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L361)
 
 The player's index.
 
@@ -209,7 +209,7 @@ The player's index.
 pressedColor: Color;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:355](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L355)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:393](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L393)
 
 ***
 
@@ -219,7 +219,7 @@ Defined in: [src/engine/ui/controlMapper.ts:355](https://github.com/doughtnerd/T
 profile: string = "";
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:333](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L333)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:371](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L371)
 
 Profile name for `saveBindings` (empty: `player<index>`).
 
@@ -231,7 +231,7 @@ Profile name for `saveBindings` (empty: `player<index>`).
 repeatActions: string = "";
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:345](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L345)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:383](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L383)
 
 The button actions that repeat when repeat is on, comma-separated (empty: every button action).
 
@@ -243,7 +243,7 @@ The button actions that repeat when repeat is on, comma-separated (empty: every 
 sensitivityActions: string = "";
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:341](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L341)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:379](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L379)
 
 Actions with a sensitivity stepper, comma-separated.
 
@@ -255,7 +255,7 @@ Actions with a sensitivity stepper, comma-separated.
 showAccessibility: boolean = false;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:337](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L337)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:375](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L375)
 
 Show the accessibility section below the bindings: the rows the next four fields ask for, then repeat and the stick dead zone.
 
@@ -267,7 +267,7 @@ Show the accessibility section below the bindings: the rows the next four fields
 text: UIControlMapperText;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:364](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L364)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:402](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L402)
 
 Words it shows (change them to translate). Display names for actions go in `actionLabels`.
 
@@ -279,7 +279,7 @@ Words it shows (change them to translate). Display names for actions go in `acti
 textColor: Color = Color.white;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:358](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L358)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:396](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L396)
 
 ***
 
@@ -289,7 +289,7 @@ Defined in: [src/engine/ui/controlMapper.ts:358](https://github.com/doughtnerd/T
 timeout: number = 10;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:335](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L335)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:373](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L373)
 
 Seconds to wait for a press before giving up (0: wait until a press or Escape).
 
@@ -301,7 +301,7 @@ Seconds to wait for a press before giving up (0: wait until a press or Escape).
 title: string = "Controls";
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:346](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L346)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:384](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L384)
 
 ***
 
@@ -311,7 +311,7 @@ Defined in: [src/engine/ui/controlMapper.ts:346](https://github.com/doughtnerd/T
 warningColor: Color;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:361](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L361)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:399](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L399)
 
 Conflicting bindings and warnings.
 
@@ -323,7 +323,7 @@ Conflicting bindings and warnings.
 width: UILength = "720";
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:348](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L348)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:386](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L386)
 
 The panel's width in UI pixels (`720`), a percentage, or `"auto"`.
 
@@ -337,7 +337,7 @@ The panel's width in UI pixels (`720`), a percentage, or `"auto"`.
 get conflicts(): readonly string[];
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:404](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L404)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:442](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L442)
 
 The conflicts the last rebind reported, as `"<context>: <action>"`.
 
@@ -393,7 +393,7 @@ Defined in: [src/engine/core/Component.ts:61](https://github.com/doughtnerd/Tran
 get focusedCell(): UIControlMapperCell | null;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:413](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L413)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:451](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L451)
 
 The binding cell that has focus (ADR 0340), or null when focus is elsewhere (an accessibility
 row, a button, another screen). Delete and Backspace unbind it. To move focus, set a cell's
@@ -507,7 +507,7 @@ get rebinding():
   | null;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:394](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L394)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:432](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L432)
 
 The rebind being waited for, or null.
 
@@ -529,7 +529,7 @@ The rebind being waited for, or null.
 get resetButton(): UIButton | null;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:423](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L423)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:461](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L461)
 
 ##### Returns
 
@@ -545,7 +545,7 @@ Defined in: [src/engine/ui/controlMapper.ts:423](https://github.com/doughtnerd/T
 get rows(): readonly UIControlMapperRow[];
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:384](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L384)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:422](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L422)
 
 The rows as last shown (empty before the first frame).
 
@@ -563,7 +563,7 @@ readonly [`UIControlMapperRow`](API-Interface-UIControlMapperRow)[]
 get saveButton(): UIButton | null;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:427](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L427)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:465](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L465)
 
 ##### Returns
 
@@ -579,7 +579,7 @@ Defined in: [src/engine/ui/controlMapper.ts:427](https://github.com/doughtnerd/T
 get settings(): readonly UIControlMapperSetting[];
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:389](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L389)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:427](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L427)
 
 The accessibility rows as last shown (empty unless `showAccessibility`).
 
@@ -597,7 +597,7 @@ readonly [`UIControlMapperSetting`](API-Interface-UIControlMapperSetting)[]
 get status(): string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:399](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L399)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:437](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L437)
 
 The status line ("Press a key… (Esc to cancel)", a conflict, "Saved.").
 
@@ -660,7 +660,7 @@ The Transform of the node this component is on, if it has one.
 get unbindButton(): UIButton | null;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:419](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L419)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:457](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L457)
 
 The Unbind, Reset and Save buttons (null before the first frame). Unbind acts on the focused binding cell, or the one last focused.
 

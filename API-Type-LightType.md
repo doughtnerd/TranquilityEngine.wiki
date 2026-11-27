@@ -4,4 +4,4 @@
 type LightType = "directional" | "point" | "spot" | "ambient";
 ```
 
-Defined in: [src/engine/render/components.ts:581](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L581)
+Defined in: [src/engine/render/components.ts:552](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L552)

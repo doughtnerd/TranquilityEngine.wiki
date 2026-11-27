@@ -11,6 +11,6 @@ type UIControlMapperSettingKind =
   | "deadzone";
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:184](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L184)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:189](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L189)
 
 An accessibility setting the screen edits.

@@ -1,8 +1,6 @@
 # Interface: UIControlMapperText
 
-Defined in: [src/engine/ui/controlMapper.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L49)
-
-The words a control mapper shows, for translating.
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L54)
 
 ## Properties
 
@@ -12,7 +10,7 @@ The words a control mapper shows, for translating.
 accessibility: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:86](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L86)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L91)
 
 The accessibility section's heading and rows; `{action}` is the action's display name.
 
@@ -24,7 +22,7 @@ The accessibility section's heading and rows; `{action}` is the action's display
 action: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L52)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L57)
 
 ***
 
@@ -34,7 +32,7 @@ Defined in: [src/engine/ui/controlMapper.ts:52](https://github.com/doughtnerd/Tr
 bound: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L65)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L70)
 
 ***
 
@@ -44,7 +42,7 @@ Defined in: [src/engine/ui/controlMapper.ts:65](https://github.com/doughtnerd/Tr
 canceled: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L66)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L71)
 
 ***
 
@@ -54,7 +52,7 @@ Defined in: [src/engine/ui/controlMapper.ts:66](https://github.com/doughtnerd/Tr
 chord: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L78)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L83)
 
 Between a chord's controls ("Shift + B").
 
@@ -66,7 +64,7 @@ Between a chord's controls ("Shift + B").
 conflict: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L68)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L73)
 
 `{control}` and `{actions}` are filled in.
 
@@ -78,7 +76,7 @@ Defined in: [src/engine/ui/controlMapper.ts:68](https://github.com/doughtnerd/Tr
 deadzone: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L93)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L98)
 
 ***
 
@@ -88,7 +86,7 @@ Defined in: [src/engine/ui/controlMapper.ts:93](https://github.com/doughtnerd/Tr
 decrease: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L98)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L103)
 
 A stepper's buttons.
 
@@ -100,7 +98,7 @@ A stepper's buttons.
 gamepad: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L51)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L56)
 
 ***
 
@@ -110,7 +108,7 @@ Defined in: [src/engine/ui/controlMapper.ts:51](https://github.com/doughtnerd/Tr
 holdToToggle: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L89)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:94](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L94)
 
 ***
 
@@ -120,7 +118,7 @@ Defined in: [src/engine/ui/controlMapper.ts:89](https://github.com/doughtnerd/Tr
 increase: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:99](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L99)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:104](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L104)
 
 ***
 
@@ -130,7 +128,7 @@ Defined in: [src/engine/ui/controlMapper.ts:99](https://github.com/doughtnerd/Tr
 invertY: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L87)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:92](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L92)
 
 ***
 
@@ -140,7 +138,7 @@ Defined in: [src/engine/ui/controlMapper.ts:87](https://github.com/doughtnerd/Tr
 keyboard: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L50)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L55)
 
 ***
 
@@ -150,7 +148,7 @@ Defined in: [src/engine/ui/controlMapper.ts:50](https://github.com/doughtnerd/Tr
 multiplier: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L101)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:106](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L106)
 
 Stepper values: `{value}` is the number.
 
@@ -162,7 +160,7 @@ Stepper values: `{value}` is the number.
 none: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L64)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L69)
 
 No binding for that device.
 
@@ -174,7 +172,7 @@ No binding for that device.
 noPlayer: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L74)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:79](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L79)
 
 ***
 
@@ -184,7 +182,7 @@ Defined in: [src/engine/ui/controlMapper.ts:74](https://github.com/doughtnerd/Tr
 off: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L96)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L101)
 
 ***
 
@@ -194,7 +192,7 @@ Defined in: [src/engine/ui/controlMapper.ts:96](https://github.com/doughtnerd/Tr
 on: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L95)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L100)
 
 A toggle's value.
 
@@ -206,7 +204,7 @@ A toggle's value.
 parts: Record<string, string>;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:76](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L76)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L81)
 
 Part names of composite bindings, after the action's name ("Move Up").
 
@@ -218,7 +216,7 @@ Part names of composite bindings, after the action's name ("Move Up").
 percent: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L103)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:108](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L108)
 
 ***
 
@@ -228,7 +226,7 @@ Defined in: [src/engine/ui/controlMapper.ts:103](https://github.com/doughtnerd/T
 pressButton: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L59)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L64)
 
 ***
 
@@ -238,7 +236,7 @@ Defined in: [src/engine/ui/controlMapper.ts:59](https://github.com/doughtnerd/Tr
 pressChordButton: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L81)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:86](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L86)
 
 ***
 
@@ -248,7 +246,7 @@ Defined in: [src/engine/ui/controlMapper.ts:81](https://github.com/doughtnerd/Tr
 pressChordKey: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L80)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:85](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L85)
 
 In a chord's cell being rebound.
 
@@ -260,7 +258,7 @@ In a chord's cell being rebound.
 pressKey: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L58)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L63)
 
 In the cell being rebound.
 
@@ -272,7 +270,7 @@ In the cell being rebound.
 repeat: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L90)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L95)
 
 ***
 
@@ -282,7 +280,7 @@ Defined in: [src/engine/ui/controlMapper.ts:90](https://github.com/doughtnerd/Tr
 repeatDelay: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L91)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L96)
 
 ***
 
@@ -292,7 +290,7 @@ Defined in: [src/engine/ui/controlMapper.ts:91](https://github.com/doughtnerd/Tr
 repeatInterval: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:92](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L92)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:97](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L97)
 
 ***
 
@@ -302,7 +300,7 @@ Defined in: [src/engine/ui/controlMapper.ts:92](https://github.com/doughtnerd/Tr
 reset: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L55)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:60](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L60)
 
 ***
 
@@ -312,7 +310,7 @@ Defined in: [src/engine/ui/controlMapper.ts:55](https://github.com/doughtnerd/Tr
 resetDone: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L71)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:76](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L76)
 
 ***
 
@@ -322,7 +320,7 @@ Defined in: [src/engine/ui/controlMapper.ts:71](https://github.com/doughtnerd/Tr
 save: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L56)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L61)
 
 ***
 
@@ -332,7 +330,7 @@ Defined in: [src/engine/ui/controlMapper.ts:56](https://github.com/doughtnerd/Tr
 saved: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L72)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:77](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L77)
 
 ***
 
@@ -342,7 +340,7 @@ Defined in: [src/engine/ui/controlMapper.ts:72](https://github.com/doughtnerd/Tr
 saveFailed: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L73)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L78)
 
 ***
 
@@ -352,7 +350,7 @@ Defined in: [src/engine/ui/controlMapper.ts:73](https://github.com/doughtnerd/Tr
 seconds: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:102](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L102)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:107](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L107)
 
 ***
 
@@ -362,7 +360,7 @@ Defined in: [src/engine/ui/controlMapper.ts:102](https://github.com/doughtnerd/T
 sensitivity: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L88)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L93)
 
 ***
 
@@ -372,7 +370,7 @@ Defined in: [src/engine/ui/controlMapper.ts:88](https://github.com/doughtnerd/Tr
 unbind: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L54)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L59)
 
 The button that unbinds the focused cell, or the one last focused.
 
@@ -384,7 +382,7 @@ The button that unbinds the focused cell, or the one last focused.
 unbound: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L70)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L75)
 
 After unbinding; `{action}` is filled in.
 
@@ -396,7 +394,7 @@ After unbinding; `{action}` is filled in.
 waitingButton: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L62)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L67)
 
 ***
 
@@ -406,7 +404,7 @@ Defined in: [src/engine/ui/controlMapper.ts:62](https://github.com/doughtnerd/Tr
 waitingChordButton: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L84)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L89)
 
 ***
 
@@ -416,7 +414,7 @@ Defined in: [src/engine/ui/controlMapper.ts:84](https://github.com/doughtnerd/Tr
 waitingChordKey: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L83)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L88)
 
 The status line while waiting for a chord; `{cancel}` is the cancel key's label.
 
@@ -428,6 +426,6 @@ The status line while waiting for a chord; `{cancel}` is the cancel key's label.
 waitingKey: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L61)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L66)
 
 The status line while waiting; `{cancel}` is the cancel key's label.

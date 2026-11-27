@@ -4,7 +4,7 @@
 const Assets: object;
 ```
 
-Defined in: [src/engine/scene/Assets.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/Assets.ts#L100)
+Defined in: [src/engine/scene/Assets.ts:104](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/Assets.ts#L104)
 
 ## Type Declaration
 

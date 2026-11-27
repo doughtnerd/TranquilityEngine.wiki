@@ -292,7 +292,7 @@ Linear gain multiplier, default 1.
 ### whenBusy?
 
 ```ts
-whenBusy?: "queue" | "interrupt" | "drop";
+whenBusy?: "drop" | "queue" | "interrupt";
 ```
 
 Defined in: [src/plugins/audio/runtime/dialogue/dialogueSystem.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/dialogue/dialogueSystem.ts#L48)

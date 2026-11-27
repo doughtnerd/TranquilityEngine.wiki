@@ -1,6 +1,6 @@
 # Class: SubtitleDisplay
 
-Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L35)
+Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L48)
 
 A user script. Subclass it, implement lifecycle methods, and attach it to nodes.
 
@@ -40,21 +40,21 @@ new SubtitleDisplay(): SubtitleDisplay;
 captions: boolean = true;
 ```
 
-Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L58)
+Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L69)
 
 Shows captions when the player's setting allows.
 
 ***
 
-### document
+### component
 
 ```ts
-document: string = "";
+component: string = "";
 ```
 
-Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L37)
+Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L50)
 
-A `*.ui.xml` replacing the built-in one: it needs `#subtitles` with a `<Template>` holding `.speaker` and `.line` texts.
+A Svelte component replacing the built-in one; it gets the rows and their placement as props (see the class's notes).
 
 ***
 
@@ -64,7 +64,7 @@ A `*.ui.xml` replacing the built-in one: it needs `#subtitles` with a `<Template
 fadeIn: number = 0.12;
 ```
 
-Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L54)
+Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L65)
 
 Seconds.
 
@@ -76,7 +76,7 @@ Seconds.
 fadeOut: number = 0.2;
 ```
 
-Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L56)
+Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L67)
 
 Seconds.
 
@@ -88,7 +88,7 @@ Seconds.
 margin: number = 8;
 ```
 
-Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L42)
+Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L53)
 
 % of the canvas height from the edge (title-safe).
 
@@ -100,7 +100,7 @@ Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:42](https://github
 maxLines: number = 2;
 ```
 
-Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L46)
+Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L57)
 
 Lines per page before paging.
 
@@ -112,7 +112,7 @@ Lines per page before paging.
 maxStack: number = 3;
 ```
 
-Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L48)
+Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L59)
 
 Rows on screen at once.
 
@@ -124,7 +124,7 @@ Rows on screen at once.
 maxWidth: number = 70;
 ```
 
-Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L44)
+Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L55)
 
 % of the canvas width.
 
@@ -136,7 +136,7 @@ Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:44](https://github
 position: "top" | "bottom" = "bottom";
 ```
 
-Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L40)
+Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L51)
 
 ***
 
@@ -146,7 +146,7 @@ Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:40](https://github
 sizeScale: number = 1;
 ```
 
-Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L50)
+Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L61)
 
 Multiplies the size presets.
 
@@ -158,21 +158,9 @@ Multiplies the size presets.
 speakerNames: SpeakerNameMode = "always";
 ```
 
-Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L52)
+Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L63)
 
 `always`, `whenSeveral` (only while two or more speakers are shown) or `never`.
-
-***
-
-### stylesheet
-
-```ts
-stylesheet: string = "";
-```
-
-Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L39)
-
-A `*.ui.css` applied after the built-in one (themes override its variables).
 
 ***
 
@@ -681,7 +669,7 @@ A CharacterController or CharacterController2D on this node ran into a collider 
 onDestroy(): void;
 ```
 
-Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L103)
+Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:113](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L113)
 
 #### Returns
 
@@ -699,7 +687,7 @@ Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:103](https://githu
 onDisable(): void;
 ```
 
-Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:97](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L97)
+Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:107](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L107)
 
 #### Returns
 
@@ -717,7 +705,7 @@ Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:97](https://github
 onEnable(): void;
 ```
 
-Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L73)
+Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L84)
 
 #### Returns
 
@@ -950,7 +938,7 @@ Defined in: [src/engine/core/Component.ts:153](https://github.com/doughtnerd/Tra
 update(): void;
 ```
 
-Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L109)
+Defined in: [src/plugins/subtitles/runtime/SubtitleDisplay.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/subtitles/runtime/SubtitleDisplay.ts#L119)
 
 #### Returns
 

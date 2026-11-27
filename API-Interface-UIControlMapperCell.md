@@ -1,6 +1,6 @@
 # Interface: UIControlMapperCell
 
-Defined in: [src/engine/ui/controlMapper.ts:153](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L153)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:158](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L158)
 
 One binding cell: what it shows and the button that rebinds it.
 
@@ -12,7 +12,7 @@ One binding cell: what it shows and the button that rebinds it.
 readonly action: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:155](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L155)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:160](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L160)
 
 The action of the cell's row.
 
@@ -24,7 +24,7 @@ The action of the cell's row.
 readonly adds: boolean;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:164](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L164)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:169](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L169)
 
 True when the action has no binding for this device: rebinding the cell adds one.
 
@@ -36,7 +36,7 @@ True when the action has no binding for this device: rebinding the cell adds one
 readonly button: UIButton;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:170](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L170)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:175](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L175)
 
 The button: click it (or focus it and press Enter, Space or the south button) to rebind; focus it and press Delete or Backspace to unbind.
 
@@ -48,7 +48,7 @@ The button: click it (or focus it and press Enter, Space or the south button) to
 readonly chord: boolean;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:166](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L166)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:171](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L171)
 
 A chord (modifiers and a main control): its rebind takes the controls pressed together.
 
@@ -60,7 +60,7 @@ A chord (modifiers and a main control): its rebind takes the controls pressed to
 readonly conflict: boolean;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:168](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L168)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:173](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L173)
 
 True when another listed action's binding for this device uses the same control.
 
@@ -72,7 +72,7 @@ True when another listed action's binding for this device uses the same control.
 readonly device: UIControlMapperDevice;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:156](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L156)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:161](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L161)
 
 ***
 
@@ -82,7 +82,7 @@ Defined in: [src/engine/ui/controlMapper.ts:156](https://github.com/doughtnerd/T
 readonly icons: readonly string[];
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:160](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L160)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:165](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L165)
 
 The glyphs' icon keys.
 
@@ -94,7 +94,7 @@ The glyphs' icon keys.
 readonly label: string;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:158](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L158)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:163](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L163)
 
 The control's label ("Space", "A", "Shift+B"), or the `none` text when the device has no binding.
 
@@ -106,6 +106,6 @@ The control's label ("Space", "A", "Shift+B"), or the `none` text when the devic
 readonly part: string | null;
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:162](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L162)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:167](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L167)
 
 The rebind part (`control`, `up`…), or null when there's no binding to rebind.

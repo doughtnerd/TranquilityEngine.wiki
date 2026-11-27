@@ -4,6 +4,6 @@
 type UIControlMapperDevice = "keyboard" | "gamepad";
 ```
 
-Defined in: [src/engine/ui/controlMapper.ts:150](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/controlMapper.ts#L150)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:155](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L155)
 
 A device column.

@@ -10,4 +10,4 @@ type UIJustify =
   | "space-evenly";
 ```
 
-Defined in: [src/engine/ui/components.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L22)
+Defined in: [src/engine/ui/components.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L28)

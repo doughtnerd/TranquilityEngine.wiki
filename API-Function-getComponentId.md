@@ -4,7 +4,7 @@
 function getComponentId(type): string | undefined;
 ```
 
-Defined in: [src/engine/core/registry.ts:346](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L346)
+Defined in: [src/engine/core/registry.ts:344](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L344)
 
 ## Parameters
 

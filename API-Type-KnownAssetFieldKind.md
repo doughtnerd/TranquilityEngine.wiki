@@ -16,12 +16,11 @@ type KnownAssetFieldKind =
   | "envmap"
   | "tileset"
   | "font"
-  | "uidocument"
   | "navbake"
   | "scene"
   | "prefab";
 ```
 
-Defined in: [src/engine/core/registry.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L90)
+Defined in: [src/engine/core/registry.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L89)
 
 The field kinds the engine's own Components use (ADR 0131).
