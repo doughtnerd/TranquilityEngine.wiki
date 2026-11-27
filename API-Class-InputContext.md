@@ -1,6 +1,6 @@
 # Class: InputContext
 
-Defined in: [src/engine/input/contexts.ts:127](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contexts.ts#L127)
+Defined in: [src/engine/input/contexts.ts:137](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contexts.ts#L137)
 
 Switches an input context on while its node is active in the hierarchy (ADR 0336), at
 `priority`, for one player. Higher priorities are evaluated first, and a performing mapping
@@ -35,7 +35,7 @@ new InputContext(): InputContext;
 context: string = "";
 ```
 
-Defined in: [src/engine/input/contexts.ts:129](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contexts.ts#L129)
+Defined in: [src/engine/input/contexts.ts:139](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contexts.ts#L139)
 
 A context registered with `defineInputContext`, or a `*.input.json` asset path.
 
@@ -47,7 +47,7 @@ A context registered with `defineInputContext`, or a `*.input.json` asset path.
 player: number = -1;
 ```
 
-Defined in: [src/engine/input/contexts.ts:133](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contexts.ts#L133)
+Defined in: [src/engine/input/contexts.ts:143](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contexts.ts#L143)
 
 The player's index; -1: the player controlling this node (the nearest `ControlledBy` up the hierarchy), else player 0.
 
@@ -59,7 +59,7 @@ The player's index; -1: the player controlling this node (the nearest `Controlle
 priority: number = 10;
 ```
 
-Defined in: [src/engine/input/contexts.ts:131](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contexts.ts#L131)
+Defined in: [src/engine/input/contexts.ts:141](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contexts.ts#L141)
 
 Higher runs first and consumes the controls it uses. The default context is at 0.
 

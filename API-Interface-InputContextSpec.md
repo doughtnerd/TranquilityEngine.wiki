@@ -1,6 +1,6 @@
 # Interface: InputContextSpec
 
-Defined in: [src/engine/input/contextTypes.ts:77](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L77)
+Defined in: [src/engine/input/contextTypes.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L88)
 
 A context: a named list of mappings (`*.input.json`).
 
@@ -12,7 +12,7 @@ A context: a named list of mappings (`*.input.json`).
 readonly mappings: readonly MappingSpec[];
 ```
 
-Defined in: [src/engine/input/contextTypes.ts:79](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L79)
+Defined in: [src/engine/input/contextTypes.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L90)
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [src/engine/input/contextTypes.ts:79](https://github.com/doughtnerd/
 readonly name: string;
 ```
 
-Defined in: [src/engine/input/contextTypes.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L78)
+Defined in: [src/engine/input/contextTypes.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L89)

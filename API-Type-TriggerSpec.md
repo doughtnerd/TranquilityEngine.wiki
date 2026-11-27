@@ -15,6 +15,6 @@ type TriggerSpec =
   | CustomTriggerSpec;
 ```
 
-Defined in: [src/engine/input/contextTypes.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L30)
+Defined in: [src/engine/input/contextTypes.ts:36](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L36)
 
 Triggers decide when an action triggers. With none, an action triggers while actuated ("down").

@@ -144,7 +144,10 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [ActionOptions](API-Interface-ActionOptions)
 - [ActionReader](API-Interface-ActionReader)
 - [ActionSetDef](API-Interface-ActionSetDef)
+- [ActionSetFile](API-Interface-ActionSetFile)
+- [ActionSetFileAction](API-Interface-ActionSetFileAction)
 - [ActionSetOptions](API-Interface-ActionSetOptions)
+- [ActionSetProblem](API-Interface-ActionSetProblem)
 - [ActionType](API-Interface-ActionType)
 - [AnimationEvent](API-Interface-AnimationEvent)
 - [AnimationPlayResult](API-Interface-AnimationPlayResult)
@@ -536,6 +539,7 @@ Every class, function, type and value the `myco` module exports (`import { … }
 
 ## Variables
 
+- [ACTION\_SET\_EXTENSION](API-Variable-ACTION_SET_EXTENSION)
 - [ActionEvents](API-Variable-ActionEvents)
 - [ActionPhase](API-Variable-ActionPhase)
 - [AnimationEvents](API-Variable-AnimationEvents)
@@ -556,6 +560,7 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [ControlledBy](API-Variable-ControlledBy)
 - [CUBEMAP\_FORMAT](API-Variable-CUBEMAP_FORMAT)
 - [DEFAULT\_CONTEXT](API-Variable-DEFAULT_CONTEXT)
+- [DEFAULT\_CONTEXT\_PATH](API-Variable-DEFAULT_CONTEXT_PATH)
 - [DEFAULT\_SEND\_CURVE](API-Variable-DEFAULT_SEND_CURVE)
 - [DEG2RAD](API-Variable-DEG2RAD)
 - [DeviceEvents](API-Variable-DeviceEvents)
@@ -608,6 +613,8 @@ Every class, function, type and value the `myco` module exports (`import { … }
 
 ## Functions
 
+- [actionSetFromData](API-Function-actionSetFromData)
+- [actionSetProblems](API-Function-actionSetProblems)
 - [animatorParams](API-Function-animatorParams)
 - [asset](API-Function-asset)
 - [axisOf](API-Function-axisOf)
@@ -616,6 +623,7 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [defaultCloudLayer](API-Function-defaultCloudLayer)
 - [defaultSky](API-Function-defaultSky)
 - [defineActions](API-Function-defineActions)
+- [defineActionsFromData](API-Function-defineActionsFromData)
 - [defineBuffer](API-Function-defineBuffer)
 - [defineComponent](API-Function-defineComponent)
 - [defineInput](API-Function-defineInput)

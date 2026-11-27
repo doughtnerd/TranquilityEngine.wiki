@@ -1,6 +1,6 @@
 # Interface: MappingSpec
 
-Defined in: [src/engine/input/contextTypes.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L54)
+Defined in: [src/engine/input/contextTypes.ts:60](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L60)
 
 One mapping: controls to an action.
 
@@ -12,7 +12,7 @@ One mapping: controls to an action.
 readonly action: string;
 ```
 
-Defined in: [src/engine/input/contextTypes.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L56)
+Defined in: [src/engine/input/contextTypes.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L62)
 
 The action's name; `"set.Id:action"` when two sets have an action of that name.
 
@@ -24,7 +24,7 @@ The action's name; `"set.Id:action"` when two sets have an action of that name.
 readonly composite?: "axis" | "modifier" | "dpad";
 ```
 
-Defined in: [src/engine/input/contextTypes.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L59)
+Defined in: [src/engine/input/contextTypes.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L65)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/engine/input/contextTypes.ts:59](https://github.com/doughtnerd/
 readonly consume?: boolean;
 ```
 
-Defined in: [src/engine/input/contextTypes.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L73)
+Defined in: [src/engine/input/contextTypes.ts:79](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L79)
 
 Override the action's consume setting for this mapping.
 
@@ -46,7 +46,7 @@ Override the action's consume setting for this mapping.
 readonly control?: string;
 ```
 
-Defined in: [src/engine/input/contextTypes.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L58)
+Defined in: [src/engine/input/contextTypes.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L64)
 
 A control path (`<Gamepad>/leftStick`). For `composite: "modifier"`, the main control.
 
@@ -58,7 +58,7 @@ A control path (`<Gamepad>/leftStick`). For `composite: "modifier"`, the main co
 readonly down?: string;
 ```
 
-Defined in: [src/engine/input/contextTypes.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L62)
+Defined in: [src/engine/input/contextTypes.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L68)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [src/engine/input/contextTypes.ts:62](https://github.com/doughtnerd/
 readonly left?: string;
 ```
 
-Defined in: [src/engine/input/contextTypes.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L63)
+Defined in: [src/engine/input/contextTypes.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L69)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [src/engine/input/contextTypes.ts:63](https://github.com/doughtnerd/
 readonly modifier?: string | readonly string[];
 ```
 
-Defined in: [src/engine/input/contextTypes.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L69)
+Defined in: [src/engine/input/contextTypes.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L75)
 
 `modifier`: the control(s) that must be held, as Shift in Shift+B.
 
@@ -90,7 +90,7 @@ Defined in: [src/engine/input/contextTypes.ts:69](https://github.com/doughtnerd/
 readonly modifiers?: readonly ModifierSpec[];
 ```
 
-Defined in: [src/engine/input/contextTypes.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L70)
+Defined in: [src/engine/input/contextTypes.ts:76](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L76)
 
 ***
 
@@ -100,9 +100,22 @@ Defined in: [src/engine/input/contextTypes.ts:70](https://github.com/doughtnerd/
 readonly negative?: string;
 ```
 
-Defined in: [src/engine/input/contextTypes.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L66)
+Defined in: [src/engine/input/contextTypes.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L72)
 
 `axis` parts.
+
+***
+
+### note?
+
+```ts
+readonly note?: string;
+```
+
+Defined in: [src/engine/input/contextTypes.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L84)
+
+A note for whoever edits the context (ADR 0433): why the mapping is there. Editor-only: the Input dialog shows and
+writes it, and the evaluator ignores it.
 
 ***
 
@@ -112,7 +125,7 @@ Defined in: [src/engine/input/contextTypes.ts:66](https://github.com/doughtnerd/
 readonly positive?: string;
 ```
 
-Defined in: [src/engine/input/contextTypes.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L67)
+Defined in: [src/engine/input/contextTypes.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L73)
 
 ***
 
@@ -122,7 +135,7 @@ Defined in: [src/engine/input/contextTypes.ts:67](https://github.com/doughtnerd/
 readonly right?: string;
 ```
 
-Defined in: [src/engine/input/contextTypes.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L64)
+Defined in: [src/engine/input/contextTypes.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L70)
 
 ***
 
@@ -132,7 +145,7 @@ Defined in: [src/engine/input/contextTypes.ts:64](https://github.com/doughtnerd/
 readonly triggers?: readonly TriggerSpec[];
 ```
 
-Defined in: [src/engine/input/contextTypes.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L71)
+Defined in: [src/engine/input/contextTypes.ts:77](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L77)
 
 ***
 
@@ -142,6 +155,6 @@ Defined in: [src/engine/input/contextTypes.ts:71](https://github.com/doughtnerd/
 readonly up?: string;
 ```
 
-Defined in: [src/engine/input/contextTypes.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L61)
+Defined in: [src/engine/input/contextTypes.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/contextTypes.ts#L67)
 
 `dpad` parts.

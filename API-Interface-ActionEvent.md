@@ -1,6 +1,6 @@
 # Interface: ActionEvent
 
-Defined in: [src/engine/input/actions.ts:300](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L300)
+Defined in: [src/engine/input/actions.ts:340](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L340)
 
 One action phase change this frame (`ActionEvents`): a local player's, from the evaluator, or a
 networked pawn's, derived from the tick's phase flags when a server writes a client's actions
@@ -14,7 +14,7 @@ onto it (ADR 0337).
 readonly action: string;
 ```
 
-Defined in: [src/engine/input/actions.ts:308](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L308)
+Defined in: [src/engine/input/actions.ts:348](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L348)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/engine/input/actions.ts:308](https://github.com/doughtnerd/Tran
 readonly index: number;
 ```
 
-Defined in: [src/engine/input/actions.ts:306](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L306)
+Defined in: [src/engine/input/actions.ts:346](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L346)
 
 The local player's index (on a server, the index of the client's local player driving the pawn).
 
@@ -36,7 +36,7 @@ The local player's index (on a server, the index of the client's local player dr
 readonly node: GameObject;
 ```
 
-Defined in: [src/engine/input/actions.ts:304](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L304)
+Defined in: [src/engine/input/actions.ts:344](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L344)
 
 The node whose action set changed: the local player's node, or the server's pawn.
 
@@ -48,7 +48,7 @@ The node whose action set changed: the local player's node, or the server's pawn
 readonly phase: ActionEventPhase;
 ```
 
-Defined in: [src/engine/input/actions.ts:309](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L309)
+Defined in: [src/engine/input/actions.ts:349](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L349)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/engine/input/actions.ts:309](https://github.com/doughtnerd/Tran
 readonly player: GameObject;
 ```
 
-Defined in: [src/engine/input/actions.ts:302](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L302)
+Defined in: [src/engine/input/actions.ts:342](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L342)
 
 The local player's node; for a pawn a network server drives, the owning connection's node (`net.Connection`).
 
@@ -70,7 +70,7 @@ The local player's node; for a pawn a network server drives, the owning connecti
 readonly set: ActionSetDef;
 ```
 
-Defined in: [src/engine/input/actions.ts:307](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L307)
+Defined in: [src/engine/input/actions.ts:347](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L347)
 
 ***
 
@@ -80,7 +80,7 @@ Defined in: [src/engine/input/actions.ts:307](https://github.com/doughtnerd/Tran
 readonly value: number;
 ```
 
-Defined in: [src/engine/input/actions.ts:311](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L311)
+Defined in: [src/engine/input/actions.ts:351](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L351)
 
 The action's value then (a vector's length; `x`, `y`, `z` hold its components).
 
@@ -92,7 +92,7 @@ The action's value then (a vector's length; `x`, `y`, `z` hold its components).
 readonly x: number;
 ```
 
-Defined in: [src/engine/input/actions.ts:312](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L312)
+Defined in: [src/engine/input/actions.ts:352](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L352)
 
 ***
 
@@ -102,7 +102,7 @@ Defined in: [src/engine/input/actions.ts:312](https://github.com/doughtnerd/Tran
 readonly y: number;
 ```
 
-Defined in: [src/engine/input/actions.ts:313](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L313)
+Defined in: [src/engine/input/actions.ts:353](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L353)
 
 ***
 
@@ -112,4 +112,4 @@ Defined in: [src/engine/input/actions.ts:313](https://github.com/doughtnerd/Tran
 readonly z: number;
 ```
 
-Defined in: [src/engine/input/actions.ts:314](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L314)
+Defined in: [src/engine/input/actions.ts:354](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/actions.ts#L354)

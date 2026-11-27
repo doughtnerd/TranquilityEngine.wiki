@@ -24,7 +24,7 @@ Audio mixer buses, snapshots, ducking and the backend (ADR 0097, 0098): `audio.j
 autoload: string[];
 ```
 
-Defined in: [src/engine/core/settings.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L81)
+Defined in: [src/engine/core/settings.ts:86](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L86)
 
 Scene/prefab files instanced under the World root at startup; they persist across scene loads (ADR 0016).
 
@@ -36,7 +36,7 @@ Scene/prefab files instanced under the World root at startup; they persist acros
 bootstrap?: BootstrapSetting;
 ```
 
-Defined in: [src/engine/core/settings.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L83)
+Defined in: [src/engine/core/settings.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L88)
 
 Which Worlds the Engine creates at start (ADR 0032). Omitted: the default bootstrap, one World.
 
@@ -107,6 +107,14 @@ Input players (ADR 0337): how players join, and how many local players there can
 player 0 owns every device; `onePerDevice`: the keyboard and pointer are one player, each gamepad another;
 `pressToJoin`: a device's first press makes it a new player; `manual`: the game joins players (`InputPlayers`).
 
+#### actionSets
+
+```ts
+actionSets: string[];
+```
+
+Action set assets (`*.actions.json`, ADR 0433) defined at boot, in this order.
+
 #### join
 
 ```ts
@@ -127,7 +135,7 @@ maxPlayers: number;
 languages: LanguageSettings;
 ```
 
-Defined in: [src/engine/core/settings.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L93)
+Defined in: [src/engine/core/settings.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L98)
 
 The game's languages for text and audio (ADR 0354 §1, 0356 §3, 0357 §2): codes, reference, default, fallbacks,
 shipping, fonts, direction, voice. Omitted: English only (`localisation/languages.ts`).
@@ -224,7 +232,7 @@ Named collision layers (max 16). Index 0 is the default layer.
 plugins?: PluginSettings;
 ```
 
-Defined in: [src/engine/core/settings.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L88)
+Defined in: [src/engine/core/settings.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L93)
 
 Per-project plugin enabling (ADR 0133): only what's off is stored, so new first-party plugins default on.
 A plugin is also off when one it depends on is. Names are read by the hosts (`resolveEnabledPlugins`).
@@ -272,7 +280,7 @@ Sorting layers from back to front (ADR 0014).
 subtitles: SubtitleProjectSettings;
 ```
 
-Defined in: [src/engine/core/settings.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L95)
+Defined in: [src/engine/core/settings.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L100)
 
 Subtitles (ADR 0357 §5): player defaults, reading speed, speakers. Omitted: the defaults (`localisation/subtitleSettings.ts`).
 
