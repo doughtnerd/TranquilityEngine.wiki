@@ -112,7 +112,7 @@ readonly quick: boolean;
 
 Defined in: [src/engine/net/lobby/protocol.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L93)
 
-Made by quick match: it starts on its own after `quickMatchWait`.
+Made by quick match: it starts on its own after `quickMatchWait`, until a member readies up or the host changes a setting.
 
 ***
 

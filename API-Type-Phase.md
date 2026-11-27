@@ -4,4 +4,4 @@
 type Phase = "input" | "fixedUpdate" | "update" | "lateUpdate";
 ```
 
-Defined in: [src/engine/core/systems.ts:12](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L12)
+Defined in: [src/engine/core/systems.ts:13](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L13)

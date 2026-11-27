@@ -1,6 +1,6 @@
 # Interface: Row
 
-Defined in: [src/engine/core/systems.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L21)
+Defined in: [src/engine/core/systems.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L22)
 
 One row of a system query. Properties are reused between rows: don't keep references to the row itself.
 
@@ -18,7 +18,7 @@ One row of a system query. Properties are reused between rows: don't keep refere
 node: GameObject;
 ```
 
-Defined in: [src/engine/core/systems.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L22)
+Defined in: [src/engine/core/systems.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L23)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [src/engine/core/systems.ts:22](https://github.com/doughtnerd/Tranqu
 transform: Transform;
 ```
 
-Defined in: [src/engine/core/systems.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L23)
+Defined in: [src/engine/core/systems.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L24)

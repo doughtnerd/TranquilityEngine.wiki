@@ -1,6 +1,6 @@
 # Interface: SystemContext
 
-Defined in: [src/engine/core/systems.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L27)
+Defined in: [src/engine/core/systems.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L28)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/core/systems.ts:27](https://github.com/doughtnerd/Tranqu
 readonly dt: number;
 ```
 
-Defined in: [src/engine/core/systems.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L31)
+Defined in: [src/engine/core/systems.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L32)
 
 `fixedDeltaTime` in the fixedUpdate phase, `deltaTime` otherwise.
 
@@ -22,7 +22,7 @@ Defined in: [src/engine/core/systems.ts:31](https://github.com/doughtnerd/Tranqu
 readonly time: TimeState;
 ```
 
-Defined in: [src/engine/core/systems.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L29)
+Defined in: [src/engine/core/systems.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L30)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/engine/core/systems.ts:29](https://github.com/doughtnerd/Tranqu
 readonly world: World;
 ```
 
-Defined in: [src/engine/core/systems.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L28)
+Defined in: [src/engine/core/systems.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L29)
 
 ## Methods
 
@@ -42,7 +42,7 @@ Defined in: [src/engine/core/systems.ts:28](https://github.com/doughtnerd/Tranqu
 single<V>(def): V | null;
 ```
 
-Defined in: [src/engine/core/systems.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L33)
+Defined in: [src/engine/core/systems.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L34)
 
 The view of the first node that has `def`, or null. Handy for singleton state.
 

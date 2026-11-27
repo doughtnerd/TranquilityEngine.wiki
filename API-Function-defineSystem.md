@@ -4,7 +4,7 @@
 function defineSystem(def): SystemDef;
 ```
 
-Defined in: [src/engine/core/systems.ts:123](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L123)
+Defined in: [src/engine/core/systems.ts:124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L124)
 
 Register a user system in the catalog (ADR 0032). It runs in the Worlds whose tags its `worlds`
 filter matches (by default, the default World) and in any World it's added to by name.
