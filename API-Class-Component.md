@@ -13,6 +13,8 @@ GameBehaviors (ADR 0007, 0009). Instances are created by the engine
 - [`SpriteRenderer`](API-Class-SpriteRenderer)
 - [`MeshRenderer`](API-Class-MeshRenderer)
 - [`WaterSurface`](API-Class-WaterSurface)
+- [`CameraShake`](API-Class-CameraShake)
+- [`ShakeImpulseSource`](API-Class-ShakeImpulseSource)
 - [`Decal2D`](API-Class-Decal2D)
 - [`DecalProjector`](API-Class-DecalProjector)
 - [`UIControlMapper`](API-Class-UIControlMapper)
