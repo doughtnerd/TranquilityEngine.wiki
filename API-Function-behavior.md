@@ -4,7 +4,7 @@
 function behavior(id, options?): <T>(value, _context) => void;
 ```
 
-Defined in: [src/engine/core/registry.ts:282](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L282)
+Defined in: [src/engine/core/registry.ts:284](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L284)
 
 Class decorator: register a GameBehavior under a stable id used by scene files.
 

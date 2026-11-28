@@ -1,6 +1,6 @@
 # Interface: InputAccessibility
 
-Defined in: [src/engine/input/profiles.ts:16](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L16)
+Defined in: [src/engine/input/profiles.ts:17](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L17)
 
 Accessibility settings, per player (Rewired's input behaviours). Action names may be `"set.Id:action"` or bare.
 
@@ -12,7 +12,7 @@ Accessibility settings, per player (Rewired's input behaviours). Action names ma
 deadzone?: number;
 ```
 
-Defined in: [src/engine/input/profiles.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L24)
+Defined in: [src/engine/input/profiles.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L25)
 
 Replaces the stick dead zone (default 0.15) on every mapping that reads a stick or stick axis.
 
@@ -24,7 +24,7 @@ Replaces the stick dead zone (default 0.15) on every mapping that reads a stick 
 holdToToggle?: string[];
 ```
 
-Defined in: [src/engine/input/profiles.ts:18](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L18)
+Defined in: [src/engine/input/profiles.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L19)
 
 Button actions that toggle on each press instead of being held.
 
@@ -36,7 +36,7 @@ Button actions that toggle on each press instead of being held.
 invertY?: string[];
 ```
 
-Defined in: [src/engine/input/profiles.ts:20](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L20)
+Defined in: [src/engine/input/profiles.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L21)
 
 Vector or axis actions whose Y (or value) is flipped: look inversion.
 
@@ -48,7 +48,7 @@ Vector or axis actions whose Y (or value) is flipped: look inversion.
 repeat?: object;
 ```
 
-Defined in: [src/engine/input/profiles.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L34)
+Defined in: [src/engine/input/profiles.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L35)
 
 Repeat rate: a button action kept triggered (held, past any hold trigger) performs again
 `delay` seconds after it first performed, then every `interval` seconds while it stays
@@ -84,6 +84,6 @@ interval: number;
 sensitivity?: Record<string, number>;
 ```
 
-Defined in: [src/engine/input/profiles.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L22)
+Defined in: [src/engine/input/profiles.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L23)
 
 Multipliers by action (look sensitivity).

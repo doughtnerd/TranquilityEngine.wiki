@@ -1,6 +1,6 @@
 # Interface: InputProfileRemoval
 
-Defined in: [src/engine/input/profiles.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L38)
+Defined in: [src/engine/input/profiles.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L39)
 
 A mapping the player took out of a context: its index among the context's own mappings, and the action it was for.
 
@@ -12,7 +12,7 @@ A mapping the player took out of a context: its index among the context's own ma
 action: string;
 ```
 
-Defined in: [src/engine/input/profiles.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L40)
+Defined in: [src/engine/input/profiles.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L41)
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [src/engine/input/profiles.ts:40](https://github.com/doughtnerd/Tran
 index: number;
 ```
 
-Defined in: [src/engine/input/profiles.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L39)
+Defined in: [src/engine/input/profiles.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L40)

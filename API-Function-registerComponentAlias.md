@@ -4,7 +4,7 @@
 function registerComponentAlias(oldId, newId): () => void;
 ```
 
-Defined in: [src/engine/core/registry.ts:351](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L351)
+Defined in: [src/engine/core/registry.ts:353](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L353)
 
 Read the component id `oldId` as `newId` (ADR 0439): scenes, prefabs and prefab overrides that name the old id
 load the class registered under the new one, and documents are written with the new id. For renamed

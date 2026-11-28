@@ -4,7 +4,7 @@
 function getComponentClass(id): ComponentClass<unknown> | undefined;
 ```
 
-Defined in: [src/engine/core/registry.ts:378](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L378)
+Defined in: [src/engine/core/registry.ts:380](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L380)
 
 The class registered under `id`, or under the id `id` is an alias of (ADR 0439).
 

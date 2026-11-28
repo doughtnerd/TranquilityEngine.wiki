@@ -1,6 +1,6 @@
 # Interface: FieldEncoding
 
-Defined in: [src/engine/net/codec.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/codec.ts#L49)
+Defined in: [src/engine/net/codec.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/codec.ts#L54)
 
 Per-field encoding options, from `FieldOptions` or a data component's replication settings.
 
@@ -12,6 +12,6 @@ Per-field encoding options, from `FieldOptions` or a data component's replicatio
 quantize?: number;
 ```
 
-Defined in: [src/engine/net/codec.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/codec.ts#L51)
+Defined in: [src/engine/net/codec.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/codec.ts#L56)
 
 Round to this step and send as an integer (e.g. 0.01). Omitted: full precision.

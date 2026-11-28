@@ -6,6 +6,6 @@ const RebindRequest: DataComponentDef<{
 }>;
 ```
 
-Defined in: [src/engine/input/rebind.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L34)
+Defined in: [src/engine/input/rebind.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L35)
 
 A rebind waiting for a press. `token` names it (the request's details are kept beside it).
