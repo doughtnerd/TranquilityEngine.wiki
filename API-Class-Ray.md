@@ -1,6 +1,6 @@
 # Class: Ray
 
-Defined in: [src/engine/core/math.ts:228](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L228)
+Defined in: [src/engine/core/math.ts:230](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L230)
 
 A half-line: `origin` plus `direction` (always normalized) times a distance (ADR 0073).
 
@@ -12,7 +12,7 @@ A half-line: `origin` plus `direction` (always normalized) times a distance (ADR
 new Ray(origin?, direction?): Ray;
 ```
 
-Defined in: [src/engine/core/math.ts:232](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L232)
+Defined in: [src/engine/core/math.ts:234](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L234)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [src/engine/core/math.ts:232](https://github.com/doughtnerd/Tranquil
 readonly direction: Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:230](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L230)
+Defined in: [src/engine/core/math.ts:232](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L232)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [src/engine/core/math.ts:230](https://github.com/doughtnerd/Tranquil
 readonly origin: Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:229](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L229)
+Defined in: [src/engine/core/math.ts:231](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L231)
 
 ## Methods
 
@@ -56,7 +56,7 @@ Defined in: [src/engine/core/math.ts:229](https://github.com/doughtnerd/Tranquil
 at(t): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:238](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L238)
+Defined in: [src/engine/core/math.ts:240](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L240)
 
 The point `t` units along the ray.
 
@@ -78,7 +78,7 @@ The point `t` units along the ray.
 toString(): string;
 ```
 
-Defined in: [src/engine/core/math.ts:246](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L246)
+Defined in: [src/engine/core/math.ts:248](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L248)
 
 #### Returns
 

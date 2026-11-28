@@ -1,6 +1,6 @@
 # Interface: SkySunDisc
 
-Defined in: [src/engine/sky/skyFormat.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L55)
+Defined in: [src/engine/sky/skyFormat.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L57)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/sky/skyFormat.ts:55](https://github.com/doughtnerd/Tranq
 color: string;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L61)
+Defined in: [src/engine/sky/skyFormat.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L63)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/engine/sky/skyFormat.ts:61](https://github.com/doughtnerd/Tranq
 enabled: boolean;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L56)
+Defined in: [src/engine/sky/skyFormat.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L58)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/engine/sky/skyFormat.ts:56](https://github.com/doughtnerd/Tranq
 glow: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:60](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L60)
+Defined in: [src/engine/sky/skyFormat.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L62)
 
 Strength of the halo around the disc, 0–1.
 
@@ -42,7 +42,7 @@ Strength of the halo around the disc, 0–1.
 intensity: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L63)
+Defined in: [src/engine/sky/skyFormat.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L65)
 
 Brightness of the disc relative to the sky.
 
@@ -54,6 +54,6 @@ Brightness of the disc relative to the sky.
 size: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L58)
+Defined in: [src/engine/sky/skyFormat.ts:60](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L60)
 
 Angular diameter in degrees (the real sun is about 0.53).

@@ -4,7 +4,7 @@
 const Audio: object;
 ```
 
-Defined in: [src/plugins/audio/runtime/Audio.ts:255](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/Audio.ts#L255)
+Defined in: [src/plugins/audio/runtime/Audio.ts:256](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/Audio.ts#L256)
 
 One-shot and global audio helpers.
 

@@ -1,6 +1,6 @@
 # Interface: SkyMoon
 
-Defined in: [src/engine/sky/skyFormat.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L66)
+Defined in: [src/engine/sky/skyFormat.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L68)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/sky/skyFormat.ts:66](https://github.com/doughtnerd/Tranq
 autoPhase: boolean;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L74)
+Defined in: [src/engine/sky/skyFormat.ts:76](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L76)
 
 Phase from the day of the year (a 29.5-day cycle) rather than `phase`.
 
@@ -22,7 +22,7 @@ Phase from the day of the year (a 29.5-day cycle) rather than `phase`.
 color: string;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L71)
+Defined in: [src/engine/sky/skyFormat.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L73)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/engine/sky/skyFormat.ts:71](https://github.com/doughtnerd/Tranq
 enabled: boolean;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L67)
+Defined in: [src/engine/sky/skyFormat.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L69)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/engine/sky/skyFormat.ts:67](https://github.com/doughtnerd/Tranq
 glow: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L70)
+Defined in: [src/engine/sky/skyFormat.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L72)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/engine/sky/skyFormat.ts:70](https://github.com/doughtnerd/Tranq
 intensity: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L72)
+Defined in: [src/engine/sky/skyFormat.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L74)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [src/engine/sky/skyFormat.ts:72](https://github.com/doughtnerd/Tranq
 phase: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:76](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L76)
+Defined in: [src/engine/sky/skyFormat.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L78)
 
 0 = new, 0.25 = first quarter, 0.5 = full, 0.75 = last quarter.
 
@@ -74,7 +74,7 @@ Defined in: [src/engine/sky/skyFormat.ts:76](https://github.com/doughtnerd/Tranq
 size: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L69)
+Defined in: [src/engine/sky/skyFormat.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L71)
 
 Angular diameter in degrees.
 
@@ -86,6 +86,6 @@ Angular diameter in degrees.
 texture: string;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L78)
+Defined in: [src/engine/sky/skyFormat.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L80)
 
 An optional image wrapped on the disc (asset path); empty for a plain disc.

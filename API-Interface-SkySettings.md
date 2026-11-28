@@ -1,6 +1,6 @@
 # Interface: SkySettings
 
-Defined in: [src/engine/sky/skyFormat.ts:136](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L136)
+Defined in: [src/engine/sky/skyFormat.ts:138](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L138)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/sky/skyFormat.ts:136](https://github.com/doughtnerd/Tran
 atmosphere: SkyAtmosphere;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:139](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L139)
+Defined in: [src/engine/sky/skyFormat.ts:141](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L141)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/engine/sky/skyFormat.ts:139](https://github.com/doughtnerd/Tran
 clouds: SkyCloudLayer[];
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:143](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L143)
+Defined in: [src/engine/sky/skyFormat.ts:145](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L145)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/engine/sky/skyFormat.ts:143](https://github.com/doughtnerd/Tran
 exposure: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:147](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L147)
+Defined in: [src/engine/sky/skyFormat.ts:149](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L149)
 
 Exposure in stops (0 = unchanged, +1 = twice as bright).
 
@@ -42,7 +42,7 @@ Exposure in stops (0 = unchanged, +1 = twice as bright).
 gradient: SkyGradient;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:140](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L140)
+Defined in: [src/engine/sky/skyFormat.ts:142](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L142)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/engine/sky/skyFormat.ts:140](https://github.com/doughtnerd/Tran
 horizon: SkyHorizon;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:145](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L145)
+Defined in: [src/engine/sky/skyFormat.ts:147](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L147)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [src/engine/sky/skyFormat.ts:145](https://github.com/doughtnerd/Tran
 lighting: SkyLighting;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:148](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L148)
+Defined in: [src/engine/sky/skyFormat.ts:150](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L150)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [src/engine/sky/skyFormat.ts:148](https://github.com/doughtnerd/Tran
 mode: SkyMode;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:137](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L137)
+Defined in: [src/engine/sky/skyFormat.ts:139](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L139)
 
 ***
 
@@ -82,7 +82,7 @@ Defined in: [src/engine/sky/skyFormat.ts:137](https://github.com/doughtnerd/Tran
 moon: SkyMoon;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:142](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L142)
+Defined in: [src/engine/sky/skyFormat.ts:144](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L144)
 
 ***
 
@@ -92,7 +92,7 @@ Defined in: [src/engine/sky/skyFormat.ts:142](https://github.com/doughtnerd/Tran
 stars: SkyStars;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:144](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L144)
+Defined in: [src/engine/sky/skyFormat.ts:146](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L146)
 
 ***
 
@@ -102,7 +102,7 @@ Defined in: [src/engine/sky/skyFormat.ts:144](https://github.com/doughtnerd/Tran
 sun: SkySun;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:138](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L138)
+Defined in: [src/engine/sky/skyFormat.ts:140](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L140)
 
 ***
 
@@ -112,4 +112,4 @@ Defined in: [src/engine/sky/skyFormat.ts:138](https://github.com/doughtnerd/Tran
 sunDisc: SkySunDisc;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:141](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L141)
+Defined in: [src/engine/sky/skyFormat.ts:143](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L143)

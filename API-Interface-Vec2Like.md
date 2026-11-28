@@ -1,6 +1,6 @@
 # Interface: Vec2Like
 
-Defined in: [src/engine/core/math.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L41)
+Defined in: [src/engine/core/math.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L43)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/core/math.ts:41](https://github.com/doughtnerd/Tranquili
 x: number;
 ```
 
-Defined in: [src/engine/core/math.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L42)
+Defined in: [src/engine/core/math.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L44)
 
 ***
 
@@ -20,4 +20,4 @@ Defined in: [src/engine/core/math.ts:42](https://github.com/doughtnerd/Tranquili
 y: number;
 ```
 
-Defined in: [src/engine/core/math.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L43)
+Defined in: [src/engine/core/math.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L45)

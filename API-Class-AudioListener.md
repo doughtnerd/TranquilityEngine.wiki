@@ -1,6 +1,6 @@
 # Class: AudioListener
 
-Defined in: [src/plugins/audio/runtime/AudioListener.ts:12](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioListener.ts#L12)
+Defined in: [src/plugins/audio/runtime/AudioListener.ts:14](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioListener.ts#L14)
 
 Base class for everything attached to a node: built-in engine components and user
 GameBehaviors (ADR 0007, 0009). Instances are created by the engine
@@ -208,7 +208,7 @@ The Transform of the node this component is on, if it has one.
 get velocity(): Vector3;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioListener.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioListener.ts#L22)
+Defined in: [src/plugins/audio/runtime/AudioListener.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioListener.ts#L24)
 
 ADR 0162 §1.4: the listener's velocity in world units per second, from the node's motion (or `setVelocity`'s value).
 Doppler uses it. Read-only: change it with `setVelocity`.
@@ -282,7 +282,7 @@ World throws.
 setVelocity(v): void;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioListener.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioListener.ts#L30)
+Defined in: [src/plugins/audio/runtime/AudioListener.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioListener.ts#L32)
 
 ADR 0162 §1.4: drive the listener's velocity from physics (world units per second), or set zero across a camera cut;
 null goes back to estimating it from the node's motion.

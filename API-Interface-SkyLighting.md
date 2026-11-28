@@ -1,6 +1,6 @@
 # Interface: SkyLighting
 
-Defined in: [src/engine/sky/skyFormat.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L119)
+Defined in: [src/engine/sky/skyFormat.ts:121](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L121)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/sky/skyFormat.ts:119](https://github.com/doughtnerd/Tran
 bake: boolean;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:127](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L127)
+Defined in: [src/engine/sky/skyFormat.ts:129](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L129)
 
 Bake the sky to a cubemap for image-based lighting and reflections.
 
@@ -22,7 +22,7 @@ Bake the sky to a cubemap for image-based lighting and reflections.
 bakeSize: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:129](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L129)
+Defined in: [src/engine/sky/skyFormat.ts:131](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L131)
 
 Pixels per side of each cube face of the bake: 32–512.
 
@@ -34,7 +34,7 @@ Pixels per side of each cube face of the bake: 32–512.
 driveSunLight: boolean;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:121](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L121)
+Defined in: [src/engine/sky/skyFormat.ts:123](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L123)
 
 Point the World's main directional light along the sun (the moon at night), with its colour.
 
@@ -46,7 +46,7 @@ Point the World's main directional light along the sun (the moon at night), with
 moonIntensity: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:125](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L125)
+Defined in: [src/engine/sky/skyFormat.ts:127](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L127)
 
 The driven light's intensity under a full moon.
 
@@ -58,7 +58,7 @@ The driven light's intensity under a full moon.
 rebakeHours: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:131](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L131)
+Defined in: [src/engine/sky/skyFormat.ts:133](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L133)
 
 Rebake when the time of day has moved this many hours since the last bake.
 
@@ -70,7 +70,7 @@ Rebake when the time of day has moved this many hours since the last bake.
 rebakeInterval: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:133](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L133)
+Defined in: [src/engine/sky/skyFormat.ts:135](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L135)
 
 At most one rebake per this many seconds while settings change.
 
@@ -82,6 +82,6 @@ At most one rebake per this many seconds while settings change.
 sunIntensity: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:123](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L123)
+Defined in: [src/engine/sky/skyFormat.ts:125](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L125)
 
 The driven light's intensity at noon on a clear day.

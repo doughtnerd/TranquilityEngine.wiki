@@ -8,7 +8,7 @@ function defineInput<S>(
 ): InputDef<S>;
 ```
 
-Defined in: [src/engine/net/input.ts:163](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/input.ts#L163)
+Defined in: [src/engine/net/input.ts:157](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/input.ts#L157)
 
 Declare an input stream. Both ends of a connection must define the same streams, with the same
 schemas (the handshake checks), before they connect.

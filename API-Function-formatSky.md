@@ -4,7 +4,7 @@
 function formatSky(settings): string;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:273](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L273)
+Defined in: [src/engine/sky/skyFormat.ts:275](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L275)
 
 The file text for a sky asset: stable key order, two-space indent, trailing newline.
 

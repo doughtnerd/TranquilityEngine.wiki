@@ -6,7 +6,7 @@ const ConnectionPlayer: DataComponentDef<{
 }>;
 ```
 
-Defined in: [src/engine/input/inputNet.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/inputNet.ts#L39)
+Defined in: [src/engine/input/inputNet.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/inputNet.ts#L38)
 
 On a networked pawn: which of its owning connection's local players drives it (ADR 0337), for a
 client that sends several local players' actions over one connection (local co-op online). The

@@ -1,6 +1,6 @@
 # Class: AudioSpeaker
 
-Defined in: [src/plugins/audio/runtime/dialogue/AudioSpeaker.ts:18](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/dialogue/AudioSpeaker.ts#L18)
+Defined in: [src/plugins/audio/runtime/dialogue/AudioSpeaker.ts:17](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/dialogue/AudioSpeaker.ts#L17)
 
 Base class for everything attached to a node: built-in engine components and user
 GameBehaviors (ADR 0007, 0009). Instances are created by the engine
@@ -34,7 +34,7 @@ new AudioSpeaker(): AudioSpeaker;
 speaker: string = "";
 ```
 
-Defined in: [src/plugins/audio/runtime/dialogue/AudioSpeaker.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/dialogue/AudioSpeaker.ts#L19)
+Defined in: [src/plugins/audio/runtime/dialogue/AudioSpeaker.ts:18](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/dialogue/AudioSpeaker.ts#L18)
 
 ## Accessors
 
@@ -273,7 +273,7 @@ World throws.
 say(event, options?): AudioLineHandle;
 ```
 
-Defined in: [src/plugins/audio/runtime/dialogue/AudioSpeaker.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/dialogue/AudioSpeaker.ts#L22)
+Defined in: [src/plugins/audio/runtime/dialogue/AudioSpeaker.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/dialogue/AudioSpeaker.ts#L21)
 
 Says a dialogue event from this node (`Audio.say` with `node` set, and the `speaker` argument when the event has one).
 

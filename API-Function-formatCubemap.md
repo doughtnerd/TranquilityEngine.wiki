@@ -4,7 +4,7 @@
 function formatCubemap(faces): string;
 ```
 
-Defined in: [src/engine/sky/cubemapFormat.ts:36](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/cubemapFormat.ts#L36)
+Defined in: [src/engine/sky/cubemapFormat.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/cubemapFormat.ts#L37)
 
 The file text for a cubemap asset.
 

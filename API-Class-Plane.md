@@ -1,6 +1,6 @@
 # Class: Plane
 
-Defined in: [src/engine/core/math.ts:254](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L254)
+Defined in: [src/engine/core/math.ts:256](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L256)
 
 An infinite plane (ADR 0073): the points `p` where `normal . p + distance = 0`, like Unity's
 `Plane`. `normal` is kept normalized; `distance` is the signed distance from the origin to the
@@ -14,7 +14,7 @@ plane, measured against the normal (`Plane.fromNormalAndPoint(up, [0, 2, 0])` ha
 new Plane(normal?, distance?): Plane;
 ```
 
-Defined in: [src/engine/core/math.ts:258](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L258)
+Defined in: [src/engine/core/math.ts:260](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L260)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [src/engine/core/math.ts:258](https://github.com/doughtnerd/Tranquil
 distance: number;
 ```
 
-Defined in: [src/engine/core/math.ts:256](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L256)
+Defined in: [src/engine/core/math.ts:258](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L258)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/engine/core/math.ts:256](https://github.com/doughtnerd/Tranquil
 readonly normal: Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:255](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L255)
+Defined in: [src/engine/core/math.ts:257](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L257)
 
 ## Methods
 
@@ -58,7 +58,7 @@ Defined in: [src/engine/core/math.ts:255](https://github.com/doughtnerd/Tranquil
 distanceToPoint(point): number;
 ```
 
-Defined in: [src/engine/core/math.ts:269](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L269)
+Defined in: [src/engine/core/math.ts:271](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L271)
 
 Signed distance from the plane to `point`: positive on the side the normal faces.
 
@@ -80,7 +80,7 @@ Signed distance from the plane to `point`: positive on the side the normal faces
 raycast(ray): number | null;
 ```
 
-Defined in: [src/engine/core/math.ts:274](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L274)
+Defined in: [src/engine/core/math.ts:276](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L276)
 
 The distance along `ray` to the plane, or null if the ray is parallel to it or points away.
 
@@ -102,7 +102,7 @@ The distance along `ray` to the plane, or null if the ray is parallel to it or p
 static fromNormalAndPoint(normal, point): Plane;
 ```
 
-Defined in: [src/engine/core/math.ts:263](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L263)
+Defined in: [src/engine/core/math.ts:265](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L265)
 
 #### Parameters
 

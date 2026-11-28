@@ -7,6 +7,6 @@ type Vec2Input =
   | readonly number[];
 ```
 
-Defined in: [src/engine/core/math.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L53)
+Defined in: [src/engine/core/math.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L55)
 
 Accepts `[x, y]`, `{x, y}` or a Vector2.

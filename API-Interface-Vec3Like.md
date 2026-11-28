@@ -1,6 +1,6 @@
 # Interface: Vec3Like
 
-Defined in: [src/engine/core/math.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L46)
+Defined in: [src/engine/core/math.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L48)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/core/math.ts:46](https://github.com/doughtnerd/Tranquili
 x: number;
 ```
 
-Defined in: [src/engine/core/math.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L47)
+Defined in: [src/engine/core/math.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L49)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/engine/core/math.ts:47](https://github.com/doughtnerd/Tranquili
 y: number;
 ```
 
-Defined in: [src/engine/core/math.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L48)
+Defined in: [src/engine/core/math.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L50)
 
 ***
 
@@ -30,4 +30,4 @@ Defined in: [src/engine/core/math.ts:48](https://github.com/doughtnerd/Tranquili
 z: number;
 ```
 
-Defined in: [src/engine/core/math.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L49)
+Defined in: [src/engine/core/math.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L51)

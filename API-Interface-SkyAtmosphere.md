@@ -1,6 +1,6 @@
 # Interface: SkyAtmosphere
 
-Defined in: [src/engine/sky/skyFormat.ts:36](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L36)
+Defined in: [src/engine/sky/skyFormat.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L38)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/sky/skyFormat.ts:36](https://github.com/doughtnerd/Tranq
 groundColor: string;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L44)
+Defined in: [src/engine/sky/skyFormat.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L46)
 
 The ground below the horizon.
 
@@ -22,7 +22,7 @@ The ground below the horizon.
 mie: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L40)
+Defined in: [src/engine/sky/skyFormat.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L42)
 
 Haze (Mie) scattering, relative to a clear day's (1): more is whiter and hazier around the sun.
 
@@ -34,7 +34,7 @@ Haze (Mie) scattering, relative to a clear day's (1): more is whiter and hazier 
 mieAnisotropy: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L42)
+Defined in: [src/engine/sky/skyFormat.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L44)
 
 How forward the haze scatters, 0–0.99 (0.76 = typical).
 
@@ -46,6 +46,6 @@ How forward the haze scatters, 0–0.99 (0.76 = typical).
 rayleigh: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L38)
+Defined in: [src/engine/sky/skyFormat.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L40)
 
 Air (Rayleigh) scattering, relative to Earth's (1): more is bluer by day and redder at sunset.

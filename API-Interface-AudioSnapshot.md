@@ -1,6 +1,6 @@
 # Interface: AudioSnapshot
 
-Defined in: [src/plugins/audio/runtime/Audio.ts:212](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/Audio.ts#L212)
+Defined in: [src/plugins/audio/runtime/Audio.ts:213](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/Audio.ts#L213)
 
 ADR 0344: a snapshot of the project's mix, as game code reaches it (`Audio.snapshot(name)`).
 
@@ -12,7 +12,7 @@ ADR 0344: a snapshot of the project's mix, as game code reaches it (`Audio.snaps
 readonly active: boolean;
 ```
 
-Defined in: [src/plugins/audio/runtime/Audio.ts:217](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/Audio.ts#L217)
+Defined in: [src/plugins/audio/runtime/Audio.ts:218](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/Audio.ts#L218)
 
 It is on now: fading in, on, held, or fading out.
 
@@ -24,7 +24,7 @@ It is on now: fading in, on, held, or fading out.
 readonly exists: boolean;
 ```
 
-Defined in: [src/plugins/audio/runtime/Audio.ts:215](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/Audio.ts#L215)
+Defined in: [src/plugins/audio/runtime/Audio.ts:216](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/Audio.ts#L216)
 
 The project has a snapshot by this name.
 
@@ -36,7 +36,7 @@ The project has a snapshot by this name.
 readonly name: string;
 ```
 
-Defined in: [src/plugins/audio/runtime/Audio.ts:213](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/Audio.ts#L213)
+Defined in: [src/plugins/audio/runtime/Audio.ts:214](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/Audio.ts#L214)
 
 ## Methods
 
@@ -46,7 +46,7 @@ Defined in: [src/plugins/audio/runtime/Audio.ts:213](https://github.com/doughtne
 start(fadeSeconds?): void;
 ```
 
-Defined in: [src/plugins/audio/runtime/Audio.ts:219](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/Audio.ts#L219)
+Defined in: [src/plugins/audio/runtime/Audio.ts:220](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/Audio.ts#L220)
 
 Fade it in over its fade-in time (or `fadeSeconds`); the snapshots already on stay on and blend with it.
 
@@ -68,7 +68,7 @@ Fade it in over its fade-in time (or `fadeSeconds`); the snapshots already on st
 stop(fadeSeconds?): void;
 ```
 
-Defined in: [src/plugins/audio/runtime/Audio.ts:221](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/Audio.ts#L221)
+Defined in: [src/plugins/audio/runtime/Audio.ts:222](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/Audio.ts#L222)
 
 Fade it out over its fade-out time (or `fadeSeconds`), once its hold time is over. A base snapshot is always on.
 

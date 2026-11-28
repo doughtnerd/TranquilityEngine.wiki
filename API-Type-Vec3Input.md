@@ -7,6 +7,6 @@ type Vec3Input =
   | readonly number[];
 ```
 
-Defined in: [src/engine/core/math.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L55)
+Defined in: [src/engine/core/math.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L57)
 
 Accepts `[x, y, z]`, `{x, y, z}` or a Vector3.

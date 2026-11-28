@@ -4,7 +4,7 @@
 const Mathf: object;
 ```
 
-Defined in: [src/engine/core/math.ts:12](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L12)
+Defined in: [src/engine/core/math.ts:14](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L14)
 
 ## Type Declaration
 

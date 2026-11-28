@@ -1,6 +1,6 @@
 # Interface: AudioCaptionEvent
 
-Defined in: [src/plugins/audio/runtime/localisation/captions.ts:18](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/captions.ts#L18)
+Defined in: [src/plugins/audio/runtime/localisation/captions.ts:16](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/captions.ts#L16)
 
 `Audio.onCaption`'s event.
 
@@ -12,7 +12,7 @@ Defined in: [src/plugins/audio/runtime/localisation/captions.ts:18](https://gith
 duration: number | null;
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/captions.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/captions.ts#L28)
+Defined in: [src/plugins/audio/runtime/localisation/captions.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/captions.ts#L26)
 
 Seconds; null for a looping or open-ended instance.
 
@@ -24,7 +24,7 @@ Seconds; null for a looping or open-ended instance.
 key: string;
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/captions.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/captions.ts#L22)
+Defined in: [src/plugins/audio/runtime/localisation/captions.ts:20](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/captions.ts#L20)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/plugins/audio/runtime/localisation/captions.ts:22](https://gith
 pan: number | null;
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/captions.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/captions.ts#L30)
+Defined in: [src/plugins/audio/runtime/localisation/captions.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/captions.ts#L28)
 
 -1..1 relative to the listener for a positioned instance, else null.
 
@@ -46,7 +46,7 @@ Defined in: [src/plugins/audio/runtime/localisation/captions.ts:30](https://gith
 phase: "start" | "end";
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/captions.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/captions.ts#L19)
+Defined in: [src/plugins/audio/runtime/localisation/captions.ts:17](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/captions.ts#L17)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/plugins/audio/runtime/localisation/captions.ts:19](https://gith
 playlist: string;
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/captions.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/captions.ts#L21)
+Defined in: [src/plugins/audio/runtime/localisation/captions.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/captions.ts#L19)
 
 The playlist's project path.
 
@@ -68,7 +68,7 @@ The playlist's project path.
 text: string | null;
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/captions.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/captions.ts#L24)
+Defined in: [src/plugins/audio/runtime/localisation/captions.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/captions.ts#L22)
 
 In the subtitle language; null when the captions table has no text for the key.
 
@@ -80,6 +80,6 @@ In the subtitle language; null when the captions table has no text for the key.
 time: number;
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/captions.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/captions.ts#L26)
+Defined in: [src/plugins/audio/runtime/localisation/captions.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/captions.ts#L24)
 
 Heard time (`Audio.time`'s base).

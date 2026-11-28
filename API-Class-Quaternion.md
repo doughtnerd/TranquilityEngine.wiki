@@ -1,6 +1,6 @@
 # Class: Quaternion
 
-Defined in: [src/engine/core/math.ts:307](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L307)
+Defined in: [src/engine/core/math.ts:309](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L309)
 
 A rotation, stored as a unit quaternion `(x, y, z, w)`: the data a Transform holds, as Unity ECS's
 `LocalTransform.Rotation` (ADR 0163). Euler angles (radians, as Unity.Mathematics, ADR 0164) only build or
@@ -21,7 +21,7 @@ new Quaternion(
 ): Quaternion;
 ```
 
-Defined in: [src/engine/core/math.ts:312](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L312)
+Defined in: [src/engine/core/math.ts:314](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L314)
 
 #### Parameters
 
@@ -55,7 +55,7 @@ Defined in: [src/engine/core/math.ts:312](https://github.com/doughtnerd/Tranquil
 get angle2D(): number;
 ```
 
-Defined in: [src/engine/core/math.ts:547](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L547)
+Defined in: [src/engine/core/math.ts:549](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L549)
 
 Rotation around Z in radians (-π..π), assuming a 2D (Z-only) rotation.
 
@@ -73,7 +73,7 @@ Rotation around Z in radians (-π..π), assuming a 2D (Z-only) rotation.
 get eulerAngles(): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:537](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L537)
+Defined in: [src/engine/core/math.ts:539](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L539)
 
 Euler angles in radians, order `"ZXY"`, each in [0, 2π). Returns a new Vector3; assigning sets the
 rotation from them.
@@ -88,7 +88,7 @@ rotation from them.
 set eulerAngles(v): void;
 ```
 
-Defined in: [src/engine/core/math.ts:541](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L541)
+Defined in: [src/engine/core/math.ts:543](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L543)
 
 ##### Parameters
 
@@ -110,7 +110,7 @@ Defined in: [src/engine/core/math.ts:541](https://github.com/doughtnerd/Tranquil
 get w(): number;
 ```
 
-Defined in: [src/engine/core/math.ts:474](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L474)
+Defined in: [src/engine/core/math.ts:476](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L476)
 
 ##### Returns
 
@@ -122,7 +122,7 @@ Defined in: [src/engine/core/math.ts:474](https://github.com/doughtnerd/Tranquil
 set w(v): void;
 ```
 
-Defined in: [src/engine/core/math.ts:475](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L475)
+Defined in: [src/engine/core/math.ts:477](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L477)
 
 ##### Parameters
 
@@ -144,7 +144,7 @@ Defined in: [src/engine/core/math.ts:475](https://github.com/doughtnerd/Tranquil
 get x(): number;
 ```
 
-Defined in: [src/engine/core/math.ts:468](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L468)
+Defined in: [src/engine/core/math.ts:470](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L470)
 
 ##### Returns
 
@@ -156,7 +156,7 @@ Defined in: [src/engine/core/math.ts:468](https://github.com/doughtnerd/Tranquil
 set x(v): void;
 ```
 
-Defined in: [src/engine/core/math.ts:469](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L469)
+Defined in: [src/engine/core/math.ts:471](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L471)
 
 ##### Parameters
 
@@ -178,7 +178,7 @@ Defined in: [src/engine/core/math.ts:469](https://github.com/doughtnerd/Tranquil
 get y(): number;
 ```
 
-Defined in: [src/engine/core/math.ts:470](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L470)
+Defined in: [src/engine/core/math.ts:472](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L472)
 
 ##### Returns
 
@@ -190,7 +190,7 @@ Defined in: [src/engine/core/math.ts:470](https://github.com/doughtnerd/Tranquil
 set y(v): void;
 ```
 
-Defined in: [src/engine/core/math.ts:471](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L471)
+Defined in: [src/engine/core/math.ts:473](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L473)
 
 ##### Parameters
 
@@ -212,7 +212,7 @@ Defined in: [src/engine/core/math.ts:471](https://github.com/doughtnerd/Tranquil
 get z(): number;
 ```
 
-Defined in: [src/engine/core/math.ts:472](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L472)
+Defined in: [src/engine/core/math.ts:474](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L474)
 
 ##### Returns
 
@@ -224,7 +224,7 @@ Defined in: [src/engine/core/math.ts:472](https://github.com/doughtnerd/Tranquil
 set z(v): void;
 ```
 
-Defined in: [src/engine/core/math.ts:473](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L473)
+Defined in: [src/engine/core/math.ts:475](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L475)
 
 ##### Parameters
 
@@ -246,7 +246,7 @@ Defined in: [src/engine/core/math.ts:473](https://github.com/doughtnerd/Tranquil
 get static identity(): Quaternion;
 ```
 
-Defined in: [src/engine/core/math.ts:327](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L327)
+Defined in: [src/engine/core/math.ts:329](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L329)
 
 ##### Returns
 
@@ -260,7 +260,7 @@ Defined in: [src/engine/core/math.ts:327](https://github.com/doughtnerd/Tranquil
 clone(): Quaternion;
 ```
 
-Defined in: [src/engine/core/math.ts:485](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L485)
+Defined in: [src/engine/core/math.ts:487](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L487)
 
 #### Returns
 
@@ -274,7 +274,7 @@ Defined in: [src/engine/core/math.ts:485](https://github.com/doughtnerd/Tranquil
 copy(q): this;
 ```
 
-Defined in: [src/engine/core/math.ts:484](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L484)
+Defined in: [src/engine/core/math.ts:486](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L486)
 
 #### Parameters
 
@@ -294,7 +294,7 @@ Defined in: [src/engine/core/math.ts:484](https://github.com/doughtnerd/Tranquil
 equals(q, epsilon?): boolean;
 ```
 
-Defined in: [src/engine/core/math.ts:587](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L587)
+Defined in: [src/engine/core/math.ts:589](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L589)
 
 True when both describe the same rotation within `epsilon` (q and -q are the same rotation).
 
@@ -320,7 +320,7 @@ True when both describe the same rotation within `epsilon` (q and -q are the sam
 invert(): this;
 ```
 
-Defined in: [src/engine/core/math.ts:577](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L577)
+Defined in: [src/engine/core/math.ts:579](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L579)
 
 Invert this unit quaternion in place.
 
@@ -336,7 +336,7 @@ Invert this unit quaternion in place.
 multiply(q): this;
 ```
 
-Defined in: [src/engine/core/math.ts:553](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L553)
+Defined in: [src/engine/core/math.ts:555](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L555)
 
 `this = this · q`: turn by `q` about this rotation's own axes.
 
@@ -358,7 +358,7 @@ Defined in: [src/engine/core/math.ts:553](https://github.com/doughtnerd/Tranquil
 normalize(): this;
 ```
 
-Defined in: [src/engine/core/math.ts:581](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L581)
+Defined in: [src/engine/core/math.ts:583](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L583)
 
 #### Returns
 
@@ -372,7 +372,7 @@ Defined in: [src/engine/core/math.ts:581](https://github.com/doughtnerd/Tranquil
 premultiply(q): this;
 ```
 
-Defined in: [src/engine/core/math.ts:565](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L565)
+Defined in: [src/engine/core/math.ts:567](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L567)
 
 `this = q · this`: turn by `q` about the parent's (fixed) axes.
 
@@ -399,7 +399,7 @@ set(
 ): this;
 ```
 
-Defined in: [src/engine/core/math.ts:477](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L477)
+Defined in: [src/engine/core/math.ts:479](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L479)
 
 #### Parameters
 
@@ -436,7 +436,7 @@ setFromEuler(
 ): this;
 ```
 
-Defined in: [src/engine/core/math.ts:488](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L488)
+Defined in: [src/engine/core/math.ts:490](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L490)
 
 Set from Euler angles in radians, applied in `order` (default `"ZXY"`, see [Quaternion.euler](#euler)).
 
@@ -470,7 +470,7 @@ Set from Euler angles in radians, applied in `order` (default `"ZXY"`, see [Quat
 toArray(): [number, number, number, number];
 ```
 
-Defined in: [src/engine/core/math.ts:591](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L591)
+Defined in: [src/engine/core/math.ts:593](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L593)
 
 #### Returns
 
@@ -484,7 +484,7 @@ Defined in: [src/engine/core/math.ts:591](https://github.com/doughtnerd/Tranquil
 toEuler(order?): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:509](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L509)
+Defined in: [src/engine/core/math.ts:511](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L511)
 
 Euler angles in radians that rebuild this rotation in `order` (default `"ZXY"`). The middle axis of the
 order (X for `"ZXY"`) is in -π/2..π/2, the others in -π..π. Returns a new Vector3.
@@ -507,7 +507,7 @@ order (X for `"ZXY"`) is in -π/2..π/2, the others in -π..π. Returns a new Ve
 toJSON(): [number, number, number, number];
 ```
 
-Defined in: [src/engine/core/math.ts:594](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L594)
+Defined in: [src/engine/core/math.ts:596](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L596)
 
 `[x, y, z, w]`: scene files store rotations as quaternions (ADR 0163).
 
@@ -523,7 +523,7 @@ Defined in: [src/engine/core/math.ts:594](https://github.com/doughtnerd/Tranquil
 toString(): string;
 ```
 
-Defined in: [src/engine/core/math.ts:598](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L598)
+Defined in: [src/engine/core/math.ts:600](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L600)
 
 #### Returns
 
@@ -537,7 +537,7 @@ Defined in: [src/engine/core/math.ts:598](https://github.com/doughtnerd/Tranquil
 static angle(a, b): number;
 ```
 
-Defined in: [src/engine/core/math.ts:435](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L435)
+Defined in: [src/engine/core/math.ts:437](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L437)
 
 The angle in radians between two rotations (0..π).
 
@@ -563,7 +563,7 @@ The angle in radians between two rotations (0..π).
 static axisAngle(axis, angle): Quaternion;
 ```
 
-Defined in: [src/engine/core/math.ts:373](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L373)
+Defined in: [src/engine/core/math.ts:375](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L375)
 
 A turn of `angle` radians about `axis` (normalized here; a zero axis gives the identity).
 
@@ -589,7 +589,7 @@ A turn of `angle` radians about `axis` (normalized here; a zero axis gives the i
 static dot(a, b): number;
 ```
 
-Defined in: [src/engine/core/math.ts:430](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L430)
+Defined in: [src/engine/core/math.ts:432](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L432)
 
 Dot product of two quaternions (1 or -1: the same rotation).
 
@@ -622,7 +622,7 @@ static euler(
 ): Quaternion;
 ```
 
-Defined in: [src/engine/core/math.ts:347](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L347)
+Defined in: [src/engine/core/math.ts:349](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L349)
 
 From Euler angles in radians, applied in `order` (default `"ZXY"`: roll about Z, then pitch about X,
 then yaw about Y, as Unity's `quaternion.Euler` and `Quaternion.Euler`). Takes three numbers or a vector.
@@ -655,7 +655,7 @@ then yaw about Y, as Unity's `quaternion.Euler` and `Quaternion.Euler`). Takes t
 static euler(angles, order?): Quaternion;
 ```
 
-Defined in: [src/engine/core/math.ts:348](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L348)
+Defined in: [src/engine/core/math.ts:350](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L350)
 
 From Euler angles in radians, applied in `order` (default `"ZXY"`: roll about Z, then pitch about X,
 then yaw about Y, as Unity's `quaternion.Euler` and `Quaternion.Euler`). Takes three numbers or a vector.
@@ -682,7 +682,7 @@ then yaw about Y, as Unity's `quaternion.Euler` and `Quaternion.Euler`). Takes t
 static from(value, order?): Quaternion;
 ```
 
-Defined in: [src/engine/core/math.ts:333](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L333)
+Defined in: [src/engine/core/math.ts:335](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L335)
 
 A quaternion from `[x, y, z, w]` (a raw quaternion, as scene files store rotations), Euler radians
 `[x, y, z]` (in `order`), or another Quaternion (copied).
@@ -709,7 +709,7 @@ readonly `number`[] \| `Quaternion` \| `QuatLike`
 static fromAngle2D(angle): Quaternion;
 ```
 
-Defined in: [src/engine/core/math.ts:368](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L368)
+Defined in: [src/engine/core/math.ts:370](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L370)
 
 Rotation of `angle` radians around the Z axis (the 2D rotation axis).
 
@@ -736,7 +736,7 @@ static fromEuler(
 ): Quaternion;
 ```
 
-Defined in: [src/engine/core/math.ts:356](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L356)
+Defined in: [src/engine/core/math.ts:358](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L358)
 
 Same as [Quaternion.euler](#euler) with three numbers (default order `"ZXY"`).
 
@@ -770,7 +770,7 @@ Same as [Quaternion.euler](#euler) with three numbers (default order `"ZXY"`).
 static inverse(q): Quaternion;
 ```
 
-Defined in: [src/engine/core/math.ts:425](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L425)
+Defined in: [src/engine/core/math.ts:427](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L427)
 
 The inverse rotation of a unit quaternion (a new Quaternion).
 
@@ -792,7 +792,7 @@ The inverse rotation of a unit quaternion (a new Quaternion).
 static lookRotation(forward, up?): Quaternion;
 ```
 
-Defined in: [src/engine/core/math.ts:386](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L386)
+Defined in: [src/engine/core/math.ts:388](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L388)
 
 The rotation that points a node's forward (+Z, where cameras look) along `forward`, with its up (+Y)
 as close to `up` as it can be. Both need not be unit length; they must not be parallel or zero
@@ -820,7 +820,7 @@ as close to `up` as it can be. Both need not be unit length; they must not be pa
 static lookRotationSafe(forward, up?): Quaternion;
 ```
 
-Defined in: [src/engine/core/math.ts:404](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L404)
+Defined in: [src/engine/core/math.ts:406](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L406)
 
 As [Quaternion.lookRotation](#lookrotation), but safe for any input: a zero `forward` gives the identity, and
 a `forward` parallel to `up` picks another up.
@@ -847,7 +847,7 @@ a `forward` parallel to `up` picks another up.
 static mul(a, b): Quaternion;
 ```
 
-Defined in: [src/engine/core/math.ts:420](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L420)
+Defined in: [src/engine/core/math.ts:422](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L422)
 
 `a · b`: the rotation `b` followed by `a` (a new Quaternion).
 
@@ -877,7 +877,7 @@ static nlerp(
 ): Quaternion;
 ```
 
-Defined in: [src/engine/core/math.ts:447](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L447)
+Defined in: [src/engine/core/math.ts:449](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L449)
 
 Normalized linear interpolation (the shorter way round), cheaper than `slerp`.
 
@@ -907,7 +907,7 @@ Normalized linear interpolation (the shorter way round), cheaper than `slerp`.
 static rotate(q, v): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:441](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L441)
+Defined in: [src/engine/core/math.ts:443](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L443)
 
 `v` turned by `q` (a new Vector3).
 
@@ -933,7 +933,7 @@ Defined in: [src/engine/core/math.ts:441](https://github.com/doughtnerd/Tranquil
 static rotateX(angle): Quaternion;
 ```
 
-Defined in: [src/engine/core/math.ts:361](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L361)
+Defined in: [src/engine/core/math.ts:363](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L363)
 
 A turn of `angle` radians about the X axis (positive pitches forward down).
 
@@ -955,7 +955,7 @@ A turn of `angle` radians about the X axis (positive pitches forward down).
 static rotateY(angle): Quaternion;
 ```
 
-Defined in: [src/engine/core/math.ts:363](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L363)
+Defined in: [src/engine/core/math.ts:365](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L365)
 
 A turn of `angle` radians about the Y axis (positive yaws right).
 
@@ -977,7 +977,7 @@ A turn of `angle` radians about the Y axis (positive yaws right).
 static rotateZ(angle): Quaternion;
 ```
 
-Defined in: [src/engine/core/math.ts:365](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L365)
+Defined in: [src/engine/core/math.ts:367](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L367)
 
 A turn of `angle` radians about the Z axis (positive is counter-clockwise on screen).
 
@@ -1003,7 +1003,7 @@ static slerp(
 ): Quaternion;
 ```
 
-Defined in: [src/engine/core/math.ts:458](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L458)
+Defined in: [src/engine/core/math.ts:460](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L460)
 
 Spherical interpolation (the shorter way round) from `a` (t = 0) to `b` (t = 1).
 
