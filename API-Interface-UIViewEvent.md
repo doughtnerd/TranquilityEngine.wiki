@@ -1,6 +1,6 @@
 # Interface: UIViewEvent
 
-Defined in: [src/engine/ui/host/UIHost.ts:197](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L197)
+Defined in: [src/engine/ui/host/UIHost.ts:198](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L198)
 
 A UI event on a hosted element (ADR 0423): what an `onclick`, `oninput`… handler gets. ADR 0426: the DOM's
 propagation and cancellation members and pointer, wheel and keyboard fields (`UIEventBase`).
@@ -31,7 +31,7 @@ Defined in: [src/engine/ui/events.ts:209](https://github.com/doughtnerd/Tranquil
 readonly animationName: string;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:208](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L208)
+Defined in: [src/engine/ui/host/UIHost.ts:209](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L209)
 
 Animation events: the animation's name; "" otherwise.
 
@@ -239,7 +239,7 @@ Defined in: [src/engine/ui/events.ts:208](https://github.com/doughtnerd/Tranquil
 currentTarget: unknown;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:200](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L200)
+Defined in: [src/engine/ui/host/UIHost.ts:201](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L201)
 
 What the handler is listening on; a renderer sets it to its own node (as the DOM's `currentTarget`).
 
@@ -335,7 +335,7 @@ Defined in: [src/engine/ui/events.ts:197](https://github.com/doughtnerd/Tranquil
 readonly elapsedTime: number;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:210](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L210)
+Defined in: [src/engine/ui/host/UIHost.ts:211](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L211)
 
 Transition and animation events: seconds it had run, its delay not counted; 0 otherwise.
 
@@ -347,7 +347,7 @@ Transition and animation events: seconds it had run, its delay not counted; 0 ot
 readonly element: UIViewElement;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:215](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L215)
+Defined in: [src/engine/ui/host/UIHost.ts:216](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L216)
 
 The hosted element the event happened on.
 
@@ -557,7 +557,7 @@ Defined in: [src/engine/ui/events.ts:214](https://github.com/doughtnerd/Tranquil
 readonly propertyName: string;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:206](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L206)
+Defined in: [src/engine/ui/host/UIHost.ts:207](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L207)
 
 `transitionend` (ADR 0422 wave 4): the property whose transition finished (kebab-case); "" otherwise.
 
@@ -569,7 +569,7 @@ Defined in: [src/engine/ui/host/UIHost.ts:206](https://github.com/doughtnerd/Tra
 relatedTarget: unknown;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:204](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L204)
+Defined in: [src/engine/ui/host/UIHost.ts:205](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L205)
 
 The other element of pointer over/out/enter/leave, focus changes and drag enter/leave: a hosted element (a renderer sets its node), or null.
 
@@ -609,7 +609,7 @@ Defined in: [src/engine/ui/events.ts:207](https://github.com/doughtnerd/Tranquil
 target: unknown;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:202](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L202)
+Defined in: [src/engine/ui/host/UIHost.ts:203](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L203)
 
 The element the event happened on; a renderer sets it to its own node (as the DOM's `target`).
 
@@ -635,7 +635,7 @@ Defined in: [src/engine/ui/events.ts:182](https://github.com/doughtnerd/Tranquil
 readonly type: UIHostEventType;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:198](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L198)
+Defined in: [src/engine/ui/host/UIHost.ts:199](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L199)
 
 #### Overrides
 
@@ -867,7 +867,7 @@ Defined in: [src/engine/ui/events.ts:275](https://github.com/doughtnerd/Tranquil
 get value(): string | null;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:233](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L233)
+Defined in: [src/engine/ui/host/UIHost.ts:234](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L234)
 
 An input field's text (null for other elements).
 

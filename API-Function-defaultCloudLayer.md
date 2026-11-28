@@ -4,7 +4,7 @@
 function defaultCloudLayer(): SkyCloudLayer;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:153](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L153)
+Defined in: [src/engine/sky/skyFormat.ts:154](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L154)
 
 ## Returns
 

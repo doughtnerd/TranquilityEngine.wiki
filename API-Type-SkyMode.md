@@ -4,4 +4,4 @@
 type SkyMode = "atmosphere" | "gradient";
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:18](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L18)
+Defined in: [src/engine/sky/skyFormat.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L19)

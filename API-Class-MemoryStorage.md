@@ -36,7 +36,7 @@ Defined in: [src/engine/platform/Storage.ts:25](https://github.com/doughtnerd/Tr
 get root(): string | undefined;
 ```
 
-Defined in: [src/engine/platform/storageScope.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/platform/storageScope.ts#L83)
+Defined in: [src/engine/platform/storageScope.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/platform/storageScope.ts#L84)
 
 The folder this storage writes its files under, where it writes files (Tauri: the scope's folder).
 
@@ -56,7 +56,7 @@ The folder this storage writes its files under, where it writes files (Tauri: th
 delete(ns, key): Promise<void>;
 ```
 
-Defined in: [src/engine/platform/storageScope.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/platform/storageScope.ts#L96)
+Defined in: [src/engine/platform/storageScope.ts:97](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/platform/storageScope.ts#L97)
 
 #### Parameters
 
@@ -84,7 +84,7 @@ Defined in: [src/engine/platform/storageScope.ts:96](https://github.com/doughtne
 list(ns): Promise<string[]>;
 ```
 
-Defined in: [src/engine/platform/storageScope.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/platform/storageScope.ts#L100)
+Defined in: [src/engine/platform/storageScope.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/platform/storageScope.ts#L101)
 
 #### Parameters
 
@@ -108,7 +108,7 @@ Defined in: [src/engine/platform/storageScope.ts:100](https://github.com/doughtn
 load(ns, key): Promise<unknown>;
 ```
 
-Defined in: [src/engine/platform/storageScope.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/platform/storageScope.ts#L91)
+Defined in: [src/engine/platform/storageScope.ts:92](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/platform/storageScope.ts#L92)
 
 #### Parameters
 
@@ -140,7 +140,7 @@ save(
 ): Promise<void>;
 ```
 
-Defined in: [src/engine/platform/storageScope.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/platform/storageScope.ts#L87)
+Defined in: [src/engine/platform/storageScope.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/platform/storageScope.ts#L88)
 
 #### Parameters
 

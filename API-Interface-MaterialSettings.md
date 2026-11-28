@@ -1,6 +1,6 @@
 # Interface: MaterialSettings
 
-Defined in: [src/engine/scene/material.ts:118](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L118)
+Defined in: [src/engine/scene/material.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L119)
 
 A material asset's settings.
 
@@ -16,7 +16,7 @@ A material asset's settings.
 alphaCutoff: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:140](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L140)
+Defined in: [src/engine/scene/material.ts:141](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L141)
 
 `mask`: alpha below this is cut out.
 
@@ -28,7 +28,7 @@ Defined in: [src/engine/scene/material.ts:140](https://github.com/doughtnerd/Tra
 alphaMode: MaterialAlphaMode;
 ```
 
-Defined in: [src/engine/scene/material.ts:138](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L138)
+Defined in: [src/engine/scene/material.ts:139](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L139)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [src/engine/scene/material.ts:138](https://github.com/doughtnerd/Tra
 anisotropy: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:164](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L164)
+Defined in: [src/engine/scene/material.ts:165](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L165)
 
 Physical only: brushed-metal stretch 0–1 and its rotation in degrees.
 
@@ -62,7 +62,7 @@ anisotropyMap: string;
 anisotropyRotation: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:165](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L165)
+Defined in: [src/engine/scene/material.ts:166](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L166)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [src/engine/scene/material.ts:165](https://github.com/doughtnerd/Tra
 attenuationColor: Color;
 ```
 
-Defined in: [src/engine/scene/material.ts:144](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L144)
+Defined in: [src/engine/scene/material.ts:145](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L145)
 
 Physical only: the colour light inside a transmissive volume turns after `attenuationDistance` metres (0: no tint).
 
@@ -84,7 +84,7 @@ Physical only: the colour light inside a transmissive volume turns after `attenu
 attenuationDistance: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:145](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L145)
+Defined in: [src/engine/scene/material.ts:146](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L146)
 
 ***
 
@@ -94,7 +94,7 @@ Defined in: [src/engine/scene/material.ts:145](https://github.com/doughtnerd/Tra
 clearcoat: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:150](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L150)
+Defined in: [src/engine/scene/material.ts:151](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L151)
 
 Physical only: clear lacquer layer strength, 0–1, and its roughness.
 
@@ -130,7 +130,7 @@ clearcoatNormalMap: string;
 clearcoatNormalScale: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:142](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L142)
+Defined in: [src/engine/scene/material.ts:143](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L143)
 
 The clearcoat normal map's strength. Physical only.
 
@@ -142,7 +142,7 @@ The clearcoat normal map's strength. Physical only.
 clearcoatRoughness: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:151](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L151)
+Defined in: [src/engine/scene/material.ts:152](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L152)
 
 ***
 
@@ -164,7 +164,7 @@ clearcoatRoughnessMap: string;
 color: Color;
 ```
 
-Defined in: [src/engine/scene/material.ts:121](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L121)
+Defined in: [src/engine/scene/material.ts:122](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L122)
 
 Base colour; its alpha below 1 makes the material see-through.
 
@@ -176,7 +176,7 @@ Base colour; its alpha below 1 makes the material see-through.
 doubleSided: boolean;
 ```
 
-Defined in: [src/engine/scene/material.ts:169](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L169)
+Defined in: [src/engine/scene/material.ts:170](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L170)
 
 ***
 
@@ -186,7 +186,7 @@ Defined in: [src/engine/scene/material.ts:169](https://github.com/doughtnerd/Tra
 emission: Color;
 ```
 
-Defined in: [src/engine/scene/material.ts:131](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L131)
+Defined in: [src/engine/scene/material.ts:132](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L132)
 
 Emitted colour (black: none). Lit only.
 
@@ -198,7 +198,7 @@ Emitted colour (black: none). Lit only.
 emissionIntensity: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:133](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L133)
+Defined in: [src/engine/scene/material.ts:134](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L134)
 
 Multiplies the emission (above 1 for HDR glow, as glTF's emissive strength). Lit only.
 
@@ -222,7 +222,7 @@ emissionMap: string;
 fog: boolean;
 ```
 
-Defined in: [src/engine/scene/material.ts:171](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L171)
+Defined in: [src/engine/scene/material.ts:172](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L172)
 
 Take the World's Fog (ADR 0071).
 
@@ -234,7 +234,7 @@ Take the World's Fog (ADR 0071).
 instancing: MaterialInstancing;
 ```
 
-Defined in: [src/engine/scene/material.ts:177](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L177)
+Defined in: [src/engine/scene/material.ts:178](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L178)
 
 How renderers drawing this material batch (ADR 0108): instanced (default), one thin-instance buffer, or one mesh each.
 
@@ -246,7 +246,7 @@ How renderers drawing this material batch (ADR 0108): instanced (default), one t
 ior: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:159](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L159)
+Defined in: [src/engine/scene/material.ts:160](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L160)
 
 ***
 
@@ -256,7 +256,7 @@ Defined in: [src/engine/scene/material.ts:159](https://github.com/doughtnerd/Tra
 iridescence: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:161](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L161)
+Defined in: [src/engine/scene/material.ts:162](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L162)
 
 Physical only: thin-film rainbow 0–1 and the film's index of refraction (1–2.333).
 
@@ -268,7 +268,7 @@ Physical only: thin-film rainbow 0–1 and the film's index of refraction (1–2
 iridescenceIOR: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:162](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L162)
+Defined in: [src/engine/scene/material.ts:163](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L163)
 
 ***
 
@@ -302,7 +302,7 @@ iridescenceThicknessMap: string;
 iridescenceThicknessMax: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:148](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L148)
+Defined in: [src/engine/scene/material.ts:149](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L149)
 
 ***
 
@@ -312,7 +312,7 @@ Defined in: [src/engine/scene/material.ts:148](https://github.com/doughtnerd/Tra
 iridescenceThicknessMin: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:147](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L147)
+Defined in: [src/engine/scene/material.ts:148](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L148)
 
 Physical only: iridescence film thickness range in nanometres (the thickness map picks between them).
 
@@ -324,7 +324,7 @@ Physical only: iridescence film thickness range in nanometres (the thickness map
 keywords: Record<string, KeywordValue>;
 ```
 
-Defined in: [src/engine/scene/material.ts:175](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L175)
+Defined in: [src/engine/scene/material.ts:176](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L176)
 
 Shader graph and shader asset materials: keyword values by name (the rest use their defaults, ADR 0106).
 
@@ -336,7 +336,7 @@ Shader graph and shader asset materials: keyword values by name (the rest use th
 metalness: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:128](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L128)
+Defined in: [src/engine/scene/material.ts:129](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L129)
 
 ***
 
@@ -358,7 +358,7 @@ metalRoughMap: string;
 normalMap: string;
 ```
 
-Defined in: [src/engine/scene/material.ts:127](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L127)
+Defined in: [src/engine/scene/material.ts:128](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L128)
 
 Tangent-space normal map (`asset:` path), or empty for none. Lit only.
 
@@ -370,7 +370,7 @@ Tangent-space normal map (`asset:` path), or empty for none. Lit only.
 normalScale: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:135](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L135)
+Defined in: [src/engine/scene/material.ts:136](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L136)
 
 The normal map's strength.
 
@@ -394,7 +394,7 @@ occlusionMap: string;
 occlusionStrength: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:137](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L137)
+Defined in: [src/engine/scene/material.ts:138](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L138)
 
 The occlusion map's strength, 0–1.
 
@@ -406,7 +406,7 @@ The occlusion map's strength, 0–1.
 properties: Record<string, GraphValue>;
 ```
 
-Defined in: [src/engine/scene/material.ts:173](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L173)
+Defined in: [src/engine/scene/material.ts:174](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L174)
 
 Shader graph materials: values for the graph's properties, by name (the rest use the graph's defaults).
 
@@ -418,7 +418,7 @@ Shader graph materials: values for the graph's properties, by name (the rest use
 roughness: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:129](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L129)
+Defined in: [src/engine/scene/material.ts:130](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L130)
 
 ***
 
@@ -428,7 +428,7 @@ Defined in: [src/engine/scene/material.ts:129](https://github.com/doughtnerd/Tra
 shader: MaterialShader;
 ```
 
-Defined in: [src/engine/scene/material.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L119)
+Defined in: [src/engine/scene/material.ts:120](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L120)
 
 ***
 
@@ -438,7 +438,7 @@ Defined in: [src/engine/scene/material.ts:119](https://github.com/doughtnerd/Tra
 sheen: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:153](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L153)
+Defined in: [src/engine/scene/material.ts:154](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L154)
 
 Physical only: cloth-like sheen strength 0–1, its tint and roughness.
 
@@ -450,7 +450,7 @@ Physical only: cloth-like sheen strength 0–1, its tint and roughness.
 sheenColor: Color;
 ```
 
-Defined in: [src/engine/scene/material.ts:154](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L154)
+Defined in: [src/engine/scene/material.ts:155](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L155)
 
 ***
 
@@ -472,7 +472,7 @@ sheenColorMap: string;
 sheenRoughness: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:155](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L155)
+Defined in: [src/engine/scene/material.ts:156](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L156)
 
 ***
 
@@ -494,7 +494,7 @@ sheenRoughnessMap: string;
 specularColor: Color;
 ```
 
-Defined in: [src/engine/scene/material.ts:168](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L168)
+Defined in: [src/engine/scene/material.ts:169](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L169)
 
 ***
 
@@ -516,7 +516,7 @@ specularColorMap: string;
 specularIntensity: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:167](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L167)
+Defined in: [src/engine/scene/material.ts:168](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L168)
 
 Physical only: strength 0–1 and tint of the specular reflection.
 
@@ -540,7 +540,7 @@ specularIntensityMap: string;
 texture: string;
 ```
 
-Defined in: [src/engine/scene/material.ts:123](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L123)
+Defined in: [src/engine/scene/material.ts:124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L124)
 
 Base colour texture (`asset:` path), or empty for none.
 
@@ -552,7 +552,7 @@ Base colour texture (`asset:` path), or empty for none.
 thickness: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:158](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L158)
+Defined in: [src/engine/scene/material.ts:159](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L159)
 
 ***
 
@@ -574,7 +574,7 @@ thicknessMap: string;
 tiling: [number, number];
 ```
 
-Defined in: [src/engine/scene/material.ts:125](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L125)
+Defined in: [src/engine/scene/material.ts:126](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L126)
 
 Texture repeats across the mesh's UVs, `[x, y]`.
 
@@ -586,7 +586,7 @@ Texture repeats across the mesh's UVs, `[x, y]`.
 transmission: number;
 ```
 
-Defined in: [src/engine/scene/material.ts:157](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L157)
+Defined in: [src/engine/scene/material.ts:158](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L158)
 
 Physical only: how see-through (glass) 0–1, the volume's thickness (>= 0) and index of refraction (1–2.333).
 

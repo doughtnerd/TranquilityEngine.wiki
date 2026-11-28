@@ -4,7 +4,7 @@
 function defaultSky(): SkySettings;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:158](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L158)
+Defined in: [src/engine/sky/skyFormat.ts:159](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L159)
 
 A clear midsummer morning at mid latitudes.
 

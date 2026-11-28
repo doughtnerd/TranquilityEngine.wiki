@@ -1,6 +1,6 @@
 # Interface: SkySun
 
-Defined in: [src/engine/sky/skyFormat.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L21)
+Defined in: [src/engine/sky/skyFormat.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L22)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/sky/skyFormat.ts:21](https://github.com/doughtnerd/Tranq
 azimuth: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L35)
+Defined in: [src/engine/sky/skyFormat.ts:36](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L36)
 
 `manual` placement: degrees clockwise from north, seen from above.
 
@@ -22,7 +22,7 @@ Defined in: [src/engine/sky/skyFormat.ts:35](https://github.com/doughtnerd/Tranq
 dayOfYear: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L29)
+Defined in: [src/engine/sky/skyFormat.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L30)
 
 Day of the year, 1–365 (172 ≈ the June solstice). Sets the sun's height through the year and the moon's phase.
 
@@ -34,7 +34,7 @@ Day of the year, 1–365 (172 ≈ the June solstice). Sets the sun's height thro
 elevation: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L33)
+Defined in: [src/engine/sky/skyFormat.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L34)
 
 `manual` placement: degrees above the horizon, -90–90.
 
@@ -46,7 +46,7 @@ Defined in: [src/engine/sky/skyFormat.ts:33](https://github.com/doughtnerd/Tranq
 latitude: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L27)
+Defined in: [src/engine/sky/skyFormat.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L28)
 
 Degrees north (positive) or south of the equator, -90–90.
 
@@ -58,7 +58,7 @@ Degrees north (positive) or south of the equator, -90–90.
 northOffset: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L31)
+Defined in: [src/engine/sky/skyFormat.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L32)
 
 Rotates the compass: degrees from the World's +Z axis to north, clockwise seen from above.
 
@@ -70,7 +70,7 @@ Rotates the compass: degrees from the World's +Z axis to north, clockwise seen f
 placement: SunPlacement;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L23)
+Defined in: [src/engine/sky/skyFormat.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L24)
 
 `timeOfDay` places the sun from the clock, latitude and date; `manual` from elevation and azimuth.
 
@@ -82,6 +82,6 @@ Defined in: [src/engine/sky/skyFormat.ts:23](https://github.com/doughtnerd/Tranq
 timeOfDay: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L25)
+Defined in: [src/engine/sky/skyFormat.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L26)
 
 Local solar time in hours, 0–24 (12 = noon).
