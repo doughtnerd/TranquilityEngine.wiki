@@ -1,6 +1,6 @@
 # Interface: WaterSample
 
-Defined in: [src/engine/render/water/WaterSurface.ts:13](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L13)
+Defined in: [src/engine/render/water/WaterSurface.ts:14](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L14)
 
 The water surface at a point, in world space.
 
@@ -12,7 +12,7 @@ The water surface at a point, in world space.
 height: number;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:15](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L15)
+Defined in: [src/engine/render/water/WaterSurface.ts:16](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L16)
 
 World-space height of the surface above (x, z).
 
@@ -24,6 +24,6 @@ World-space height of the surface above (x, z).
 normal: Vector3;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:17](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L17)
+Defined in: [src/engine/render/water/WaterSurface.ts:18](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L18)
 
 World-space unit normal of the surface there.

@@ -140,6 +140,7 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [Waits](API-Class-Waits)
 - [Water](API-Class-Water)
 - [WaterSurface](API-Class-WaterSurface)
+- [WaterWake](API-Class-WaterWake)
 
 ## Interfaces
 
@@ -552,6 +553,7 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [UIWordBreak](API-Type-UIWordBreak)
 - [Vec2Input](API-Type-Vec2Input)
 - [Vec3Input](API-Type-Vec3Input)
+- [WaterWakeMode](API-Type-WaterWakeMode)
 - [WorldKind](API-Type-WorldKind)
 - [WorldTag](API-Type-WorldTag)
 

@@ -42,6 +42,7 @@ GameBehaviors (ADR 0007, 0009). Instances are created by the engine
 - [`Tilemap`](API-Class-Tilemap)
 - [`MapObject`](API-Class-MapObject)
 - [`WaterSurface`](API-Class-WaterSurface)
+- [`WaterWake`](API-Class-WaterWake)
 - [`Decal2D`](API-Class-Decal2D)
 - [`DecalProjector`](API-Class-DecalProjector)
 - [`UIControlMapper`](API-Class-UIControlMapper)
