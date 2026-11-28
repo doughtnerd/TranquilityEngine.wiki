@@ -126,6 +126,22 @@ Ride kinematic and dynamic bodies it stands on (moving platforms), moving with t
 
 ***
 
+### oneWay
+
+```ts
+oneWay: boolean = false;
+```
+
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L49)
+
+A character controller is never a one-way platform itself; it honours other colliders' `oneWay` (ADR 0439).
+
+#### Overrides
+
+[`Collider2D`](API-Class-Collider2D).[`oneWay`](API-Class-Collider2D#oneway)
+
+***
+
 ### pushBodies
 
 ```ts
@@ -202,7 +218,7 @@ The highest step it climbs, in units (0: none).
 get attachedRigidbody(): RigidBody2D | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L68)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L70)
 
 The body this collider is attached to: the nearest active RigidBody2D on this node or an ancestor.
 
@@ -224,7 +240,7 @@ The body this collider is attached to: the nearest active RigidBody2D on this no
 get collisionFlags(): CollisionFlags;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L59)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L61)
 
 Which sides touched something during the last `move`.
 
@@ -324,7 +340,7 @@ True when enabled, the node is active in the hierarchy, and the node is in a loa
 get isGrounded(): boolean;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L54)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L56)
 
 True if the last `move` ended on the ground.
 
@@ -432,7 +448,7 @@ The Transform of the node this component is on, if it has one.
 get velocity(): Vector2;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L64)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L66)
 
 The velocity of the last `move` (distance moved over the frame's `deltaTime`). Returns a copy.
 
@@ -465,6 +481,24 @@ Throws for a World no Engine owns.
 [`Collider2D`](API-Class-Collider2D).[`world`](API-Class-Collider2D#world)
 
 ## Methods
+
+### dropThrough()
+
+```ts
+dropThrough(): void;
+```
+
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L98)
+
+Pass down through every one-way collider it stands on or overlaps now (ADR 0439): Down + Jump on a plank. One-way
+colliders reached later still hold it, so the next platform below catches it; solid colliders always do. Does
+nothing on a backend without one-way platforms.
+
+#### Returns
+
+`void`
+
+***
 
 ### instantiate()
 
@@ -505,7 +539,7 @@ World throws.
 move(motion): CollisionFlags;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L73)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L75)
 
 Move by `motion`, sliding along what it hits. The node moves at once. See CharacterController.move.
 
@@ -527,7 +561,7 @@ Move by `motion`, sliding along what it hits. The node moves at once. See Charac
 simpleMove(speed): boolean;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:92](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L92)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L103)
 
 Walk at `speed.x` units per second for this frame, falling with gravity when not grounded. Returns `isGrounded`.
 

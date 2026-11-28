@@ -26,7 +26,19 @@ collision: boolean;
 
 Defined in: [src/plugins/tilemaps/runtime/format.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/format.ts#L46)
 
-Whether this layer's tiles make colliders (with a TilemapCollider2D).
+Whether this layer's tiles make colliders (with a ShapeCollider2D).
+
+***
+
+### locked?
+
+```ts
+locked?: boolean;
+```
+
+Defined in: [src/plugins/tilemaps/runtime/format.ts:60](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/format.ts#L60)
+
+ADR 0441: the editor's brushes skip it. Absent: false.
 
 ***
 
@@ -37,6 +49,18 @@ name: string;
 ```
 
 Defined in: [src/plugins/tilemaps/runtime/format.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/format.ts#L40)
+
+***
+
+### offset?
+
+```ts
+offset?: [number, number];
+```
+
+Defined in: [src/plugins/tilemaps/runtime/format.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/format.ts#L56)
+
+ADR 0441: shifts the layer's drawing and collision, in local units. Absent: `[0, 0]`.
 
 ***
 
@@ -71,6 +95,18 @@ palette: Record<string, string>;
 Defined in: [src/plugins/tilemaps/runtime/format.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/format.ts#L52)
 
 The layer's tile numbers (the cell values' low bits, as strings) → the tileset tiles' uuids (ADR 0392).
+
+***
+
+### parallax?
+
+```ts
+parallax?: [number, number];
+```
+
+Defined in: [src/plugins/tilemaps/runtime/format.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/format.ts#L58)
+
+ADR 0441: how much the layer moves with the view camera (Tiled's parallax factor), visual only. Absent: `[1, 1]`.
 
 ***
 

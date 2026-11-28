@@ -1,6 +1,6 @@
 # Interface: TileChange
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L44)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L47)
 
 One changed cell, in `TilemapChanges` and `onTileChanged` listeners.
 
@@ -12,7 +12,7 @@ One changed cell, in `TilemapChanges` and `onTileChanged` listeners.
 readonly layer: number;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L46)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L49)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:46](https://github.com/doug
 readonly previous: number;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L50)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L53)
 
 The cell's previous value (tile id plus flip flags; 0 empty).
 
@@ -34,7 +34,7 @@ The cell's previous value (tile id plus flip flags; 0 empty).
 readonly tilemap: Tilemap;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L45)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L48)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:45](https://github.com/doug
 readonly value: number;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L51)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L54)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:51](https://github.com/doug
 readonly x: number;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L47)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L50)
 
 ***
 
@@ -64,4 +64,4 @@ Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:47](https://github.com/doug
 readonly y: number;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L48)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L51)

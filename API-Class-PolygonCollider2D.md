@@ -1,6 +1,6 @@
 # Class: PolygonCollider2D
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L75)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L81)
 
 A polygon collider (ADR 0039): the outline through `points`, in order, closed back to the first.
 Points are in local units, scaled, rotated and offset (`center`) with the node like the other
@@ -51,7 +51,7 @@ Offset from the node's origin, in local units.
 fromSprite: boolean = false;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L89)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L95)
 
 Collide along the node's SpriteRenderer outline instead of `points` (ADR 0415): its slice's traced outline (the
 Sprite Editor's, ADR 0414; the largest loop when it has several), else its rectangle. It follows the sprite, its
@@ -106,13 +106,31 @@ Defined in: [src/plugins/physics/runtime/Collider2D.ts:26](https://github.com/do
 
 ***
 
+### oneWay
+
+```ts
+oneWay: boolean = false;
+```
+
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L32)
+
+Collide only with bodies coming down onto it from above, along the node's +Y (turned and mirrored with the node):
+bodies and character controllers pass up through it and land on top (ADR 0439). Triggers ignore it. On a
+ShapeCollider2D every shape it builds is one-way. A backend without one-way platforms keeps it solid.
+
+#### Inherited from
+
+[`Collider2D`](API-Class-Collider2D).[`oneWay`](API-Class-Collider2D#oneway)
+
+***
+
 ### points
 
 ```ts
 points: ColliderPoint2D[];
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:77](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L77)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L83)
 
 The outline's vertices, at least 3. Changes (even in place) rebuild the shape on the next physics step.
 
@@ -126,7 +144,7 @@ The outline's vertices, at least 3. Changes (even in place) rebuild the shape on
 get attachedRigidbody(): RigidBody2D | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L31)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L37)
 
 The body this collider is attached to: the nearest active RigidBody2D on this node or an ancestor.
 

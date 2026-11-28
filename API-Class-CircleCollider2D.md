@@ -1,6 +1,6 @@
 # Class: CircleCollider2D
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L57)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L63)
 
 Base class for 2D colliders (ADR 0005). Without a RigidBody2D on the node or an ancestor, a collider is static.
 
@@ -88,13 +88,31 @@ Defined in: [src/plugins/physics/runtime/Collider2D.ts:26](https://github.com/do
 
 ***
 
+### oneWay
+
+```ts
+oneWay: boolean = false;
+```
+
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L32)
+
+Collide only with bodies coming down onto it from above, along the node's +Y (turned and mirrored with the node):
+bodies and character controllers pass up through it and land on top (ADR 0439). Triggers ignore it. On a
+ShapeCollider2D every shape it builds is one-way. A backend without one-way platforms keeps it solid.
+
+#### Inherited from
+
+[`Collider2D`](API-Class-Collider2D).[`oneWay`](API-Class-Collider2D#oneway)
+
+***
+
 ### radius
 
 ```ts
 radius: number = 0.5;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L58)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L64)
 
 ## Accessors
 
@@ -106,7 +124,7 @@ Defined in: [src/plugins/physics/runtime/Collider2D.ts:58](https://github.com/do
 get attachedRigidbody(): RigidBody2D | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L31)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L37)
 
 The body this collider is attached to: the nearest active RigidBody2D on this node or an ancestor.
 

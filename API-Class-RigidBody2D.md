@@ -445,6 +445,24 @@ Apply a torque for the next fixed step, or an angular impulse.
 
 ***
 
+### dropThrough()
+
+```ts
+dropThrough(): void;
+```
+
+Defined in: [src/plugins/physics/runtime/RigidBody2D.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/RigidBody2D.ts#L81)
+
+Pass down through every one-way collider (ADR 0439) the body stands on or overlaps now. One-way colliders reached
+later still hold it, so the next platform below catches it; solid colliders always do. Does nothing on a backend
+without one-way platforms.
+
+#### Returns
+
+`void`
+
+***
+
 ### instantiate()
 
 ```ts

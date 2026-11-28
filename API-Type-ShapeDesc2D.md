@@ -34,6 +34,11 @@ type ShapeDesc2D =
   fixInternalEdges?: boolean;
   kind: "compound";
   parts: readonly object[];
+}
+  | {
+  cells: Int32Array;
+  kind: "voxels";
+  size: PhysicsVec2;
 };
 ```
 
@@ -132,3 +137,19 @@ A line through the points; closed shapes repeat the first point. Oriented lines 
 ```
 
 Several shapes as one collider; `fixInternalEdges` keeps bodies sliding over the seams from catching.
+
+***
+
+### Type Literal
+
+```ts
+{
+  cells: Int32Array;
+  kind: "voxels";
+  size: PhysicsVec2;
+}
+```
+
+Capability `voxelColliders` (ADR 0444): grid cells, each `size` (positive) on a side. `cells` holds the filled
+cells' integer coordinates as (x, y) pairs; cell (x, y) covers x·size.x .. (x+1)·size.x (and the same in y) in the
+collider's frame. Edited in place with `setVoxels`; never a compound's part.

@@ -1,14 +1,15 @@
-# Class: TilemapCollider2D
+# Class: ShapeCollider2D
 
-Defined in: [src/plugins/physics/runtime/TilemapCollider2D.ts:20](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/TilemapCollider2D.ts#L20)
+Defined in: [src/plugins/physics/runtime/ShapeCollider2D.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/ShapeCollider2D.ts#L21)
 
-Collision built from the 2D shapes another Component on the same node offers (ADR 0105, 0136): any
+Collision built from the 2D shapes another Component on the same node offers (ADR 0105, 0136, 0439): any
 `CollisionShapeSource2D`, such as a Tilemap (each tile's collision from its tileset: `"full"`,
 `"oneWay"` or a polygon; layers with `collision: false` skipped). Whole-cell shapes merge into a few
 rectangles (`"rectangles"`, solid, the default) or into outlines around each solid region
 (`"outline"`, hollow: only the edges collide); seams between merged parts don't snag sliding bodies.
-One-way shapes let bodies pass up through them and land on top. With no shape source on the node it
-builds nothing. Without a RigidBody2D on the node or an ancestor the colliders are static.
+One-way shapes let bodies pass up through them and land on top; `oneWay` makes every shape one-way.
+With no shape source on the node it builds nothing. Without a RigidBody2D on the node or an ancestor the
+colliders are static. Until ADR 0439 it was `TilemapCollider2D` (`engine.TilemapCollider2D`, read as this).
 
 ## Extends
 
@@ -19,12 +20,12 @@ builds nothing. Without a RigidBody2D on the node or an ancestor the colliders a
 ### Constructor
 
 ```ts
-new TilemapCollider2D(): TilemapCollider2D;
+new ShapeCollider2D(): ShapeCollider2D;
 ```
 
 #### Returns
 
-`TilemapCollider2D`
+`ShapeCollider2D`
 
 #### Inherited from
 
@@ -100,7 +101,25 @@ Defined in: [src/plugins/physics/runtime/Collider2D.ts:26](https://github.com/do
 mode: ShapeMerge2D = "rectangles";
 ```
 
-Defined in: [src/plugins/physics/runtime/TilemapCollider2D.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/TilemapCollider2D.ts#L21)
+Defined in: [src/plugins/physics/runtime/ShapeCollider2D.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/ShapeCollider2D.ts#L22)
+
+***
+
+### oneWay
+
+```ts
+oneWay: boolean = false;
+```
+
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L32)
+
+Collide only with bodies coming down onto it from above, along the node's +Y (turned and mirrored with the node):
+bodies and character controllers pass up through it and land on top (ADR 0439). Triggers ignore it. On a
+ShapeCollider2D every shape it builds is one-way. A backend without one-way platforms keeps it solid.
+
+#### Inherited from
+
+[`Collider2D`](API-Class-Collider2D).[`oneWay`](API-Class-Collider2D#oneway)
 
 ## Accessors
 
@@ -112,7 +131,7 @@ Defined in: [src/plugins/physics/runtime/TilemapCollider2D.ts:21](https://github
 get attachedRigidbody(): RigidBody2D | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L31)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L37)
 
 The body this collider is attached to: the nearest active RigidBody2D on this node or an ancestor.
 
@@ -261,7 +280,7 @@ node when this component lives on a component node (ADR 0009).
 get source(): Component & CollisionShapeSource2D | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/TilemapCollider2D.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/TilemapCollider2D.ts#L26)
+Defined in: [src/plugins/physics/runtime/ShapeCollider2D.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/ShapeCollider2D.ts#L27)
 
 The Component whose shapes collide: the first on this node that offers 2D collision shapes (a Tilemap, say), or null.
 

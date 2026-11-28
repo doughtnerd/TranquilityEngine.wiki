@@ -15,7 +15,7 @@ Base class for 2D colliders (ADR 0005). Without a RigidBody2D on the node or an 
 - [`EdgeCollider2D`](API-Class-EdgeCollider2D)
 - [`PolygonCollider2D`](API-Class-PolygonCollider2D)
 - [`CharacterController2D`](API-Class-CharacterController2D)
-- [`TilemapCollider2D`](API-Class-TilemapCollider2D)
+- [`ShapeCollider2D`](API-Class-ShapeCollider2D)
 
 ## Constructors
 
@@ -79,6 +79,20 @@ material: PhysicsMaterial;
 
 Defined in: [src/plugins/physics/runtime/Collider2D.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L26)
 
+***
+
+### oneWay
+
+```ts
+oneWay: boolean = false;
+```
+
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L32)
+
+Collide only with bodies coming down onto it from above, along the node's +Y (turned and mirrored with the node):
+bodies and character controllers pass up through it and land on top (ADR 0439). Triggers ignore it. On a
+ShapeCollider2D every shape it builds is one-way. A backend without one-way platforms keeps it solid.
+
 ## Accessors
 
 ### attachedRigidbody
@@ -89,7 +103,7 @@ Defined in: [src/plugins/physics/runtime/Collider2D.ts:26](https://github.com/do
 get attachedRigidbody(): RigidBody2D | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L31)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L37)
 
 The body this collider is attached to: the nearest active RigidBody2D on this node or an ancestor.
 

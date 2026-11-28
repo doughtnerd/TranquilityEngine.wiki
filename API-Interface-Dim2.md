@@ -1,6 +1,6 @@
 # Interface: Dim2
 
-Defined in: [src/plugins/physics/runtime/backend.ts:106](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L106)
+Defined in: [src/plugins/physics/runtime/backend.ts:112](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L112)
 
 The types that differ between 2D and 3D, so one interface describes both backends.
 
@@ -16,7 +16,7 @@ The types that differ between 2D and 3D, so one interface describes both backend
 ang: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L109)
+Defined in: [src/plugins/physics/runtime/backend.ts:115](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L115)
 
 Angular velocity and torque: radians per second around z (2D), or around each axis (3D).
 
@@ -32,7 +32,7 @@ Angular velocity and torque: radians per second around z (2D), or around each ax
 jointKind: JointKind2D;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:112](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L112)
+Defined in: [src/plugins/physics/runtime/backend.ts:118](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L118)
 
 #### Overrides
 
@@ -46,7 +46,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:112](https://github.com/doug
 queryShape: QueryShape2D;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:111](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L111)
+Defined in: [src/plugins/physics/runtime/backend.ts:117](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L117)
 
 #### Overrides
 
@@ -60,7 +60,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:111](https://github.com/doug
 rot: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:108](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L108)
+Defined in: [src/plugins/physics/runtime/backend.ts:114](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L114)
 
 #### Overrides
 
@@ -74,7 +74,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:108](https://github.com/doug
 shape: ShapeDesc2D;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:110](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L110)
+Defined in: [src/plugins/physics/runtime/backend.ts:116](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L116)
 
 #### Overrides
 
@@ -88,7 +88,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:110](https://github.com/doug
 vec: PhysicsVec2;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:107](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L107)
+Defined in: [src/plugins/physics/runtime/backend.ts:113](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L113)
 
 #### Overrides
 

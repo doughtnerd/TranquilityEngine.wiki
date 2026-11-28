@@ -1,6 +1,6 @@
 # Class: EdgeCollider2D
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:125](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L125)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:131](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L131)
 
 An edge collider (ADR 0039): an open polyline through `points`, in local units. It has no
 inside, so it suits ground, walls and slopes.
@@ -89,13 +89,31 @@ Defined in: [src/plugins/physics/runtime/Collider2D.ts:26](https://github.com/do
 
 ***
 
+### oneWay
+
+```ts
+oneWay: boolean = false;
+```
+
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L32)
+
+Collide only with bodies coming down onto it from above, along the node's +Y (turned and mirrored with the node):
+bodies and character controllers pass up through it and land on top (ADR 0439). Triggers ignore it. On a
+ShapeCollider2D every shape it builds is one-way. A backend without one-way platforms keeps it solid.
+
+#### Inherited from
+
+[`Collider2D`](API-Class-Collider2D).[`oneWay`](API-Class-Collider2D#oneway)
+
+***
+
 ### points
 
 ```ts
 points: ColliderPoint2D[];
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:127](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L127)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:133](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L133)
 
 The line's vertices, at least 2. Changes (even in place) rebuild the shape on the next physics step.
 
@@ -109,7 +127,7 @@ The line's vertices, at least 2. Changes (even in place) rebuild the shape on th
 get attachedRigidbody(): RigidBody2D | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L31)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L37)
 
 The body this collider is attached to: the nearest active RigidBody2D on this node or an ancestor.
 

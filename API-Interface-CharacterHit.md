@@ -1,6 +1,6 @@
 # Interface: CharacterHit\<D\>
 
-Defined in: [src/plugins/physics/runtime/backend.ts:230](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L230)
+Defined in: [src/plugins/physics/runtime/backend.ts:240](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L240)
 
 ## Type Parameters
 
@@ -16,7 +16,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:230](https://github.com/doug
 readonly applied: D["vec"];
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:235](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L235)
+Defined in: [src/plugins/physics/runtime/backend.ts:245](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L245)
 
 How far the move had gone when it hit.
 
@@ -28,7 +28,7 @@ How far the move had gone when it hit.
 readonly collider: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:231](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L231)
+Defined in: [src/plugins/physics/runtime/backend.ts:241](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L241)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:231](https://github.com/doug
 readonly normal: D["vec"];
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:233](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L233)
+Defined in: [src/plugins/physics/runtime/backend.ts:243](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L243)
 
 ***
 
@@ -48,4 +48,4 @@ Defined in: [src/plugins/physics/runtime/backend.ts:233](https://github.com/doug
 readonly point: D["vec"];
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:232](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L232)
+Defined in: [src/plugins/physics/runtime/backend.ts:242](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L242)

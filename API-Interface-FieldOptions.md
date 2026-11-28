@@ -12,7 +12,7 @@ Options on a declared field (ADR 0033, 0038, 0131).
 animatable?: boolean | readonly string[];
 ```
 
-Defined in: [src/engine/core/registry.ts:152](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L152)
+Defined in: [src/engine/core/registry.ts:159](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L159)
 
 Whether an animation clip, timeline or tween may drive this field (ADR 0371, completing 0159); the Inspector
 offers key buttons only on animatable fields. Default: true for `Number`, `Vector2`, `Vector3`, `Quaternion`,
@@ -45,7 +45,7 @@ The values this field (or each item of a list field) may take; the editor shows 
 description?: string;
 ```
 
-Defined in: [src/engine/core/registry.ts:139](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L139)
+Defined in: [src/engine/core/registry.ts:146](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L146)
 
 One or two plain sentences saying what the field is for (ADR 0159). The editor shows it as the
 field's tooltip. Metadata only: not saved in scenes, not replicated, ignored at run time. A list
@@ -117,12 +117,37 @@ Replicate this field from server to clients on replicated nodes (T11).
 
 ***
 
+### shownWhen?
+
+```ts
+shownWhen?: (values) => boolean;
+```
+
+Defined in: [src/engine/core/registry.ts:140](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L140)
+
+Show the field in the Inspector only while this returns true, given the component's field values by name
+(`shownWhen: (t) => t.gridShape === "hexagonal"`): for fields that mean something only for some values of
+another. With several nodes selected, the field shows if it holds for any of them. Editor-only: the field is
+still saved, loaded and replicated as usual, whatever this returns. Should be a cheap, pure test.
+
+#### Parameters
+
+##### values
+
+`Readonly`\<`Record`\<`string`, `unknown`\>\>
+
+#### Returns
+
+`boolean`
+
+***
+
 ### view?
 
 ```ts
 view?: "radians" | "degrees" | "quaternion";
 ```
 
-Defined in: [src/engine/core/registry.ts:154](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L154)
+Defined in: [src/engine/core/registry.ts:161](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L161)
 
 For a `Quaternion` field: how the Inspector shows it (ADR 0165; default: the editor's preference). Editor-only.

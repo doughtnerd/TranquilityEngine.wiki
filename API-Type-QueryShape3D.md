@@ -17,4 +17,4 @@ type QueryShape3D =
 };
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L68)
+Defined in: [src/plugins/physics/runtime/backend.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L74)

@@ -1,6 +1,6 @@
 # Interface: PhysicsCapabilities
 
-Defined in: [src/plugins/physics/runtime/backend.ts:261](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L261)
+Defined in: [src/plugins/physics/runtime/backend.ts:271](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L271)
 
 What a backend world can do beyond the basics. The core warns once and does without where one is missing.
 
@@ -12,7 +12,7 @@ What a backend world can do beyond the basics. The core warns once and does with
 readonly characterController: boolean;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:262](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L262)
+Defined in: [src/plugins/physics/runtime/backend.ts:272](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L272)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:262](https://github.com/doug
 readonly continuousCollision: boolean;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:264](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L264)
+Defined in: [src/plugins/physics/runtime/backend.ts:274](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L274)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:264](https://github.com/doug
 readonly jointMotors: boolean;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:263](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L263)
+Defined in: [src/plugins/physics/runtime/backend.ts:273](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L273)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:263](https://github.com/doug
 readonly meshColliders: boolean;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:268](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L268)
+Defined in: [src/plugins/physics/runtime/backend.ts:278](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L278)
 
 3D triangle-mesh colliders.
 
@@ -54,6 +54,19 @@ Defined in: [src/plugins/physics/runtime/backend.ts:268](https://github.com/doug
 readonly oneWayPlatforms: boolean;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:266](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L266)
+Defined in: [src/plugins/physics/runtime/backend.ts:276](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L276)
 
-2D one-way platforms (tilemap one-way tiles).
+2D one-way colliders (one-way tiles, any 2D collider's `oneWay`) and `dropThrough` (ADR 0105, 0439).
+
+***
+
+### voxelColliders?
+
+```ts
+readonly voxelColliders?: boolean;
+```
+
+Defined in: [src/plugins/physics/runtime/backend.ts:283](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L283)
+
+2D voxel colliders (ADR 0444): the `voxels` shape, `setVoxels` and `linkVoxels`, so square tile maps are edited
+cell by cell instead of rebuilt. Absent is false.

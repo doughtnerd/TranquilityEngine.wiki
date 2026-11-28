@@ -1,6 +1,6 @@
 # Interface: Pose\<D\>
 
-Defined in: [src/plugins/physics/runtime/backend.ts:123](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L123)
+Defined in: [src/plugins/physics/runtime/backend.ts:129](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L129)
 
 ## Type Parameters
 
@@ -16,7 +16,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:123](https://github.com/doug
 readonly position: D["vec"];
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L124)
+Defined in: [src/plugins/physics/runtime/backend.ts:130](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L130)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [src/plugins/physics/runtime/backend.ts:124](https://github.com/doug
 readonly rotation: D["rot"];
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:125](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L125)
+Defined in: [src/plugins/physics/runtime/backend.ts:131](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L131)

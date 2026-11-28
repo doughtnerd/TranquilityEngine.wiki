@@ -17,6 +17,6 @@ type QueryShape2D =
 };
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L67)
+Defined in: [src/plugins/physics/runtime/backend.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L73)
 
 Shapes for casts and overlap queries.

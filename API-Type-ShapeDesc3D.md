@@ -24,7 +24,7 @@ type ShapeDesc3D =
 };
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L56)
+Defined in: [src/plugins/physics/runtime/backend.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L62)
 
 3D shapes, in the collider's frame.
 

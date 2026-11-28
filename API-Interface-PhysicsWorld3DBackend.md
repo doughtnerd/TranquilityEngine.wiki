@@ -1,6 +1,6 @@
 # Interface: PhysicsWorld3DBackend
 
-Defined in: [src/plugins/physics/runtime/backend.ts:314](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L314)
+Defined in: [src/plugins/physics/runtime/backend.ts:360](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L360)
 
 One World's simulation in a backend.
 
@@ -16,7 +16,7 @@ One World's simulation in a backend.
 gravity: PhysicsVec3;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:273](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L273)
+Defined in: [src/plugins/physics/runtime/backend.ts:288](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L288)
 
 #### Inherited from
 
@@ -41,7 +41,7 @@ castCollider(
   | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:295](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L295)
+Defined in: [src/plugins/physics/runtime/backend.ts:310](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L310)
 
 Sweep `collider` (ignoring sensors, itself and `exclude`); the hit collider's body, if any.
 
@@ -94,7 +94,7 @@ castShape(
 ): RayHit<Dim3> | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:293](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L293)
+Defined in: [src/plugins/physics/runtime/backend.ts:308](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L308)
 
 #### Parameters
 
@@ -138,7 +138,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:293](https://github.com/doug
 contactImpulses(collider): object[];
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:289](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L289)
+Defined in: [src/plugins/physics/runtime/backend.ts:304](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L304)
 
 The impulses the last step's contacts gave `collider`'s body, each where it acted when known.
 
@@ -168,7 +168,7 @@ createBody(
 ): BackendBody<Dim3>;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:277](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L277)
+Defined in: [src/plugins/physics/runtime/backend.ts:292](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L292)
 
 #### Parameters
 
@@ -200,7 +200,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:277](https://github.com/doug
 createCharacter(): BackendCharacter<Dim3>;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:283](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L283)
+Defined in: [src/plugins/physics/runtime/backend.ts:298](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L298)
 
 #### Returns
 
@@ -218,7 +218,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:283](https://github.com/doug
 createCollider(desc): BackendCollider<Dim3>;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:279](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L279)
+Defined in: [src/plugins/physics/runtime/backend.ts:294](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L294)
 
 #### Parameters
 
@@ -242,7 +242,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:279](https://github.com/doug
 createJoint(desc): BackendJoint;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:281](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L281)
+Defined in: [src/plugins/physics/runtime/backend.ts:296](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L296)
 
 #### Parameters
 
@@ -266,7 +266,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:281](https://github.com/doug
 drainCollisionEvents(fn): void;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:287](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L287)
+Defined in: [src/plugins/physics/runtime/backend.ts:302](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L302)
 
 Contact pairs that started or stopped since the last drain (triggers included).
 
@@ -292,7 +292,7 @@ Contact pairs that started or stopped since the last drain (triggers included).
 free(): void;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:275](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L275)
+Defined in: [src/plugins/physics/runtime/backend.ts:290](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L290)
 
 #### Returns
 
@@ -315,7 +315,7 @@ overlap(
 ): number[];
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:296](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L296)
+Defined in: [src/plugins/physics/runtime/backend.ts:311](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L311)
 
 #### Parameters
 
@@ -351,7 +351,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:296](https://github.com/doug
 overlapPoint(point, groups?): number[];
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:297](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L297)
+Defined in: [src/plugins/physics/runtime/backend.ts:312](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L312)
 
 #### Parameters
 
@@ -384,7 +384,7 @@ raycast(
 ): RayHit<Dim3> | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:292](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L292)
+Defined in: [src/plugins/physics/runtime/backend.ts:307](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L307)
 
 `direction` is unit length; `groups` filters by layer (undefined: every collider).
 
@@ -430,7 +430,7 @@ raycastInto(
 ): boolean;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:321](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L321)
+Defined in: [src/plugins/physics/runtime/backend.ts:367](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L367)
 
 The first collider a ray hits that `accept` allows and that isn't a sensor (when `excludeSensors`), written
 into `out`; false on a miss. `direction` is unit length. `accept` is applied inside the query (Rapier: the
@@ -479,7 +479,7 @@ predicate filter), so a rejected collider never hides one behind it. The backend
 removeBody(body): void;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:278](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L278)
+Defined in: [src/plugins/physics/runtime/backend.ts:293](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L293)
 
 #### Parameters
 
@@ -503,7 +503,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:278](https://github.com/doug
 removeCharacter(character): void;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:284](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L284)
+Defined in: [src/plugins/physics/runtime/backend.ts:299](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L299)
 
 #### Parameters
 
@@ -527,7 +527,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:284](https://github.com/doug
 removeCollider(collider): void;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:280](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L280)
+Defined in: [src/plugins/physics/runtime/backend.ts:295](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L295)
 
 #### Parameters
 
@@ -551,7 +551,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:280](https://github.com/doug
 removeJoint(joint): void;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:282](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L282)
+Defined in: [src/plugins/physics/runtime/backend.ts:297](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L297)
 
 #### Parameters
 
@@ -575,7 +575,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:282](https://github.com/doug
 step(dt): void;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:274](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L274)
+Defined in: [src/plugins/physics/runtime/backend.ts:289](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L289)
 
 #### Parameters
 

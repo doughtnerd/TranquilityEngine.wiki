@@ -1,6 +1,6 @@
 # Interface: NodeEntry
 
-Defined in: [src/engine/scene/SceneLoader.ts:79](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L79)
+Defined in: [src/engine/scene/SceneLoader.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L80)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:79](https://github.com/doughtnerd/T
 active?: boolean;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L83)
+Defined in: [src/engine/scene/SceneLoader.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L84)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:83](https://github.com/doughtnerd/T
 componentNode?: boolean;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:85](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L85)
+Defined in: [src/engine/scene/SceneLoader.ts:86](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L86)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:85](https://github.com/doughtnerd/T
 components?: ComponentEntry[];
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L88)
+Defined in: [src/engine/scene/SceneLoader.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L89)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:88](https://github.com/doughtnerd/T
 id: string;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L80)
+Defined in: [src/engine/scene/SceneLoader.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L81)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:80](https://github.com/doughtnerd/T
 name?: string;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L81)
+Defined in: [src/engine/scene/SceneLoader.ts:82](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L82)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:81](https://github.com/doughtnerd/T
 overrides?: OverrideEntry[];
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L90)
+Defined in: [src/engine/scene/SceneLoader.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L91)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:90](https://github.com/doughtnerd/T
 parent?: string | null;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:82](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L82)
+Defined in: [src/engine/scene/SceneLoader.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L83)
 
 ***
 
@@ -80,7 +80,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:82](https://github.com/doughtnerd/T
 prefab?: string;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L89)
+Defined in: [src/engine/scene/SceneLoader.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L90)
 
 ***
 
@@ -90,7 +90,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:89](https://github.com/doughtnerd/T
 tags?: string[];
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L84)
+Defined in: [src/engine/scene/SceneLoader.ts:85](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L85)
 
 ***
 
@@ -100,6 +100,6 @@ Defined in: [src/engine/scene/SceneLoader.ts:84](https://github.com/doughtnerd/T
 transform?: boolean;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L87)
+Defined in: [src/engine/scene/SceneLoader.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L88)
 
 Set to false for nodes without a Transform (pure logic or grouping nodes).

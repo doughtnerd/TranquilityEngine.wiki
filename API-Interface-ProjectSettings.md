@@ -12,7 +12,7 @@ Project settings, normally loaded from the game's `project.json`.
 audio: AudioSettings;
 ```
 
-Defined in: [src/engine/core/settings.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L73)
+Defined in: [src/engine/core/settings.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L78)
 
 Audio mixer buses, snapshots, ducking and the backend (ADR 0097, 0098): `audio.json`'s runtime view (ADR 0344), never a `project.json` section. Omitted: Master with Music, SFX, UI and Voice.
 
@@ -24,7 +24,7 @@ Audio mixer buses, snapshots, ducking and the backend (ADR 0097, 0098): `audio.j
 autoload: string[];
 ```
 
-Defined in: [src/engine/core/settings.ts:86](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L86)
+Defined in: [src/engine/core/settings.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L91)
 
 Scene/prefab files instanced under the World root at startup; they persist across scene loads (ADR 0016).
 
@@ -36,7 +36,7 @@ Scene/prefab files instanced under the World root at startup; they persist acros
 bootstrap?: BootstrapSetting;
 ```
 
-Defined in: [src/engine/core/settings.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L88)
+Defined in: [src/engine/core/settings.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L93)
 
 Which Worlds the Engine creates at start (ADR 0032). Omitted: the default bootstrap, one World.
 
@@ -89,7 +89,7 @@ Reference resolution. The canvas keeps this aspect ratio and scales to fit its c
 graphics: GraphicsSettings;
 ```
 
-Defined in: [src/engine/core/settings.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L67)
+Defined in: [src/engine/core/settings.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L72)
 
 Graphics quality tiers (ADR 0050). Omitted: Low, Medium, High and Ultra, defaulting to High.
 
@@ -101,7 +101,7 @@ Graphics quality tiers (ADR 0050). Omitted: Low, Medium, High and Ultra, default
 input: object;
 ```
 
-Defined in: [src/engine/core/settings.ts:79](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L79)
+Defined in: [src/engine/core/settings.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L84)
 
 Input players (ADR 0337): how players join, and how many local players there can be. `single` (default):
 player 0 owns every device; `onePerDevice`: the keyboard and pointer are one player, each gamepad another;
@@ -135,7 +135,7 @@ maxPlayers: number;
 languages: LanguageSettings;
 ```
 
-Defined in: [src/engine/core/settings.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L98)
+Defined in: [src/engine/core/settings.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L103)
 
 The game's languages for text and audio (ADR 0354 §1, 0356 §3, 0357 §2): codes, reference, default, fallbacks,
 shipping, fonts, direction, voice. Omitted: English only (`localisation/languages.ts`).
@@ -148,7 +148,7 @@ shipping, fonts, direction, voice. Omitted: English only (`localisation/language
 lighting2D: Lighting2DSettings;
 ```
 
-Defined in: [src/engine/core/settings.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L69)
+Defined in: [src/engine/core/settings.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L74)
 
 2D lighting (ADR 0399): the light blend styles. Omitted: one, Multiply.
 
@@ -170,7 +170,7 @@ Defined in: [src/engine/core/settings.ts:19](https://github.com/doughtnerd/Tranq
 navigation: NavigationSettings;
 ```
 
-Defined in: [src/engine/core/settings.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L71)
+Defined in: [src/engine/core/settings.ts:76](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L76)
 
 Built-in navigation (ADR 0065): agent types, areas, voxel sizes, runtime budgets. Omitted: one person-sized walker.
 
@@ -232,7 +232,7 @@ Named collision layers (max 16). Index 0 is the default layer.
 plugins?: PluginSettings;
 ```
 
-Defined in: [src/engine/core/settings.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L93)
+Defined in: [src/engine/core/settings.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L98)
 
 Per-project plugin enabling (ADR 0133): only what's off is stored, so new first-party plugins default on.
 A plugin is also off when one it depends on is. Names are read by the hosts (`resolveEnabledPlugins`).
@@ -272,6 +272,15 @@ sortingLayers: string[];
 
 Sorting layers from back to front (ADR 0014).
 
+#### ySortedLayers
+
+```ts
+ySortedLayers: string[];
+```
+
+The sorting layers that are y-sorted (ADR 0440): draws with the same order in layer sort by their sort point's world
+height, higher first. Names from `sortingLayers`. Optional in `project.json`: none.
+
 ***
 
 ### subtitles
@@ -280,7 +289,7 @@ Sorting layers from back to front (ADR 0014).
 subtitles: SubtitleProjectSettings;
 ```
 
-Defined in: [src/engine/core/settings.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L100)
+Defined in: [src/engine/core/settings.ts:105](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L105)
 
 Subtitles (ADR 0357 §5): player defaults, reading speed, speakers. Omitted: the defaults (`localisation/subtitleSettings.ts`).
 

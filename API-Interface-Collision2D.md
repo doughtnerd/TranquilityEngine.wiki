@@ -1,6 +1,6 @@
 # Interface: Collision2D
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:138](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L138)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:144](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L144)
 
 Passed to onCollisionEnter/Exit.
 
@@ -12,7 +12,7 @@ Passed to onCollisionEnter/Exit.
 readonly collider: Collider2D;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:140](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L140)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:146](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L146)
 
 The other collider.
 
@@ -24,7 +24,7 @@ The other collider.
 readonly gameObject: GameObject;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:144](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L144)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:150](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L150)
 
 The other collider's owner node.
 
@@ -36,7 +36,7 @@ The other collider's owner node.
 readonly otherCollider: Collider2D;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:142](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L142)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:148](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L148)
 
 This side's collider.
 
@@ -48,4 +48,4 @@ This side's collider.
 readonly rigidbody: RigidBody2D | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider2D.ts:145](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L145)
+Defined in: [src/plugins/physics/runtime/Collider2D.ts:151](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider2D.ts#L151)

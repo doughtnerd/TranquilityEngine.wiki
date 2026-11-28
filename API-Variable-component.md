@@ -4,7 +4,7 @@
 const component: (id, options?) => <T>(value, _context) => void = behavior;
 ```
 
-Defined in: [src/engine/core/registry.ts:282](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L282)
+Defined in: [src/engine/core/registry.ts:289](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L289)
 
 Class decorator for built-in engine components. Same as `@behavior`.
 

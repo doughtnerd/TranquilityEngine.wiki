@@ -10,6 +10,7 @@ GameBehaviors (ADR 0007, 0009). Instances are created by the engine
 
 - [`Sky`](API-Class-Sky)
 - [`Tilemap`](API-Class-Tilemap)
+- [`MapObject`](API-Class-MapObject)
 - [`SpriteRenderer`](API-Class-SpriteRenderer)
 - [`MeshRenderer`](API-Class-MeshRenderer)
 - [`WaterSurface`](API-Class-WaterSurface)
