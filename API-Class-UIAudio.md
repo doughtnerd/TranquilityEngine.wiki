@@ -2301,9 +2301,10 @@ Defined in: [src/engine/ui/components.ts:711](https://github.com/doughtnerd/Tran
 
 ##### type
 
+  \| `"waiting"`
+  \| `"playing"`
   \| `"error"`
   \| `"play"`
-  \| `"playing"`
   \| `"pause"`
   \| `"ended"`
   \| `"timeupdate"`
@@ -2316,7 +2317,6 @@ Defined in: [src/engine/ui/components.ts:711](https://github.com/doughtnerd/Tran
   \| `"ratechange"`
   \| `"seeking"`
   \| `"seeked"`
-  \| `"waiting"`
   \| `"progress"`
   \| `"emptied"`
 
@@ -2342,9 +2342,10 @@ Defined in: [src/engine/ui/components.ts:707](https://github.com/doughtnerd/Tran
 
 ##### type
 
+  \| `"waiting"`
+  \| `"playing"`
   \| `"error"`
   \| `"play"`
-  \| `"playing"`
   \| `"pause"`
   \| `"ended"`
   \| `"timeupdate"`
@@ -2357,7 +2358,6 @@ Defined in: [src/engine/ui/components.ts:707](https://github.com/doughtnerd/Tran
   \| `"ratechange"`
   \| `"seeking"`
   \| `"seeked"`
-  \| `"waiting"`
   \| `"progress"`
   \| `"emptied"`
 

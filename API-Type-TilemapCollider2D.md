@@ -4,7 +4,7 @@
 type TilemapCollider2D = ShapeCollider2D;
 ```
 
-Defined in: [src/myco.ts:226](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/myco.ts#L226)
+Defined in: [src/plugins/physics/runtime/public.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/public.ts#L25)
 
 ## Deprecated
 

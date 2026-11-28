@@ -9,7 +9,7 @@ One bone's body, joint and muscle (ADR 0375). Frames are the body's: the bone's 
 ### axis
 
 ```ts
-axis: "x" | "y" | "z";
+axis: "y" | "z" | "x";
 ```
 
 Defined in: [src/plugins/ragdoll/runtime/Ragdoll.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ragdoll/runtime/Ragdoll.ts#L48)

@@ -542,7 +542,7 @@ Move by `delta`, in local (parent) space by default or world space.
 
 ##### space?
 
-`"world"` \| `"local"` = `"local"`
+`"local"` \| `"world"` = `"local"`
 
 #### Returns
 

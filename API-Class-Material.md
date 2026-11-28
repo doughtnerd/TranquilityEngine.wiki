@@ -214,9 +214,9 @@ Defined in: [src/engine/render/Material.ts:108](https://github.com/doughtnerd/Tr
 
 ```ts
 getVector(name): 
+  | readonly number[]
   | Vector3
   | Vector2
-  | readonly number[]
   | undefined;
 ```
 
@@ -230,9 +230,9 @@ Defined in: [src/engine/render/Material.ts:104](https://github.com/doughtnerd/Tr
 
 #### Returns
 
+  \| readonly `number`[]
   \| [`Vector3`](API-Class-Vector3)
   \| [`Vector2`](API-Class-Vector2)
-  \| readonly `number`[]
   \| `undefined`
 
 ***
@@ -401,7 +401,7 @@ A vector property: a `Vector2`, `Vector3`, or 2–4 numbers (a vector4).
 
 ##### value
 
-[`Vector3`](API-Class-Vector3) \| [`Vector2`](API-Class-Vector2) \| readonly `number`[]
+readonly `number`[] \| [`Vector3`](API-Class-Vector3) \| [`Vector2`](API-Class-Vector2)
 
 #### Returns
 

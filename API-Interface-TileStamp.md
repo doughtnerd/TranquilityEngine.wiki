@@ -52,7 +52,7 @@ saved before ADR 0444) its cells land cell for cell in offset coordinates.
 #### axis
 
 ```ts
-axis: "x" | "y";
+axis: "y" | "x";
 ```
 
 #### shifted

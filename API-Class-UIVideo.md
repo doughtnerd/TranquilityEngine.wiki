@@ -2082,9 +2082,10 @@ Defined in: [src/engine/ui/components.ts:623](https://github.com/doughtnerd/Tran
 
 ##### type
 
+  \| `"waiting"`
+  \| `"playing"`
   \| `"error"`
   \| `"play"`
-  \| `"playing"`
   \| `"pause"`
   \| `"ended"`
   \| `"timeupdate"`
@@ -2097,7 +2098,6 @@ Defined in: [src/engine/ui/components.ts:623](https://github.com/doughtnerd/Tran
   \| `"ratechange"`
   \| `"seeking"`
   \| `"seeked"`
-  \| `"waiting"`
   \| `"progress"`
   \| `"emptied"`
 
@@ -2125,9 +2125,10 @@ Listen to a media event (`play`, `pause`, `ended`, `timeupdate`, `volumechange`,
 
 ##### type
 
+  \| `"waiting"`
+  \| `"playing"`
   \| `"error"`
   \| `"play"`
-  \| `"playing"`
   \| `"pause"`
   \| `"ended"`
   \| `"timeupdate"`
@@ -2140,7 +2141,6 @@ Listen to a media event (`play`, `pause`, `ended`, `timeupdate`, `volumechange`,
   \| `"ratechange"`
   \| `"seeking"`
   \| `"seeked"`
-  \| `"waiting"`
   \| `"progress"`
   \| `"emptied"`
 

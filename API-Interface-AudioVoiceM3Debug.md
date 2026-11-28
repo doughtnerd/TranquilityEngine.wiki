@@ -63,8 +63,8 @@ highpassHz: number;
 
 ```ts
 lowpassBy: 
-  | "occlusion"
   | "parent"
+  | "occlusion"
   | "event"
   | "automation"
   | "bus"

@@ -78,7 +78,7 @@ Defined in: [src/engine/scene/sceneBuilder.ts:159](https://github.com/doughtnerd
 
 ###### physics?
 
-`"none"` \| `"3d"` \| `"2d"`
+`"none"` \| `"2d"` \| `"3d"`
 
 ###### preload?
 

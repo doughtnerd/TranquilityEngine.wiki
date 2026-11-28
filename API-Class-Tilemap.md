@@ -108,7 +108,7 @@ A sprite material asset for every layer (ADR 0399: Sprite Lit or Sprite Unlit). 
 ### staggerAxis
 
 ```ts
-staggerAxis: "x" | "y" = "y";
+staggerAxis: "y" | "x" = "y";
 ```
 
 Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:161](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L161)
@@ -246,7 +246,7 @@ True when enabled, the node is active in the hierarchy, and the node is in a loa
 get layerCount(): number;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:486](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L486)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:485](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L485)
 
 How many layers there are.
 
@@ -401,7 +401,7 @@ cellBounds(layer?):
   | null;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:743](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L743)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:742](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L742)
 
 The smallest rectangle of cells holding every tile of a layer (or all layers), or null if empty.
 
@@ -429,7 +429,7 @@ The smallest rectangle of cells holding every tile of a layer (or all layers), o
 cellNeighbours(x, y): Vector2[];
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:792](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L792)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:791](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L791)
 
 A cell's neighbours (ADR 0437): 8 on square, isometric and staggered grids (N NE E SE S SW W NW of the grid's own
 axes, so an isometric "N" is up-left on screen), 6 on hexagonal ones (clockwise from the first side at or clockwise
@@ -457,7 +457,7 @@ of north). Auto-tiling patterns name them in this order.
 cellOutline(x, y): Vector2[];
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:797](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L797)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:796](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L796)
 
 A cell's corners in the node's local space, counter-clockwise (a square, a diamond or a hexagon).
 
@@ -483,7 +483,7 @@ A cell's corners in the node's local space, counter-clockwise (a square, a diamo
 cellToLocal(x, y): Vector2;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:782](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L782)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:781](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L781)
 
 A cell's centre in the node's local space.
 
@@ -509,7 +509,7 @@ A cell's centre in the node's local space.
 cellToWorld(x, y): Vector3;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:809](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L809)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:808](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L808)
 
 A cell's centre in world space.
 
@@ -535,7 +535,7 @@ A cell's centre in world space.
 clearAll(layer?): void;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:680](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L680)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:679](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L679)
 
 Remove every tile from a layer (or every layer).
 
@@ -561,7 +561,7 @@ clearTile(
 ): boolean;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:605](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L605)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:604](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L604)
 
 Empty a cell.
 
@@ -598,7 +598,7 @@ fillRect(
 ): void;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:648](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L648)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:647](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L647)
 
 Fill a rectangle of cells with tile `id` (0 clears). With several ids, each cell picks one by the tiles' weights,
 the pick drawn from the cell and `variantSeed` (ADR 0400), so the same call fills the same way; change the seed
@@ -646,7 +646,7 @@ getCell(
 ): number;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:576](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L576)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:575](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L575)
 
 The cell's raw value: tile id plus flip flags (`FLIP_X`, `FLIP_Y`, `FLIP_DIAGONAL`).
 
@@ -680,7 +680,7 @@ getTile(
 ): number;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:571](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L571)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:570](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L570)
 
 The tile id at a cell (0 when empty or the layer doesn't exist).
 
@@ -714,7 +714,7 @@ getTileData<T>(
 ): T | undefined;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:590](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L590)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:589](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L589)
 
 The custom data of the tile at a cell (from the tileset), or undefined.
 
@@ -754,7 +754,7 @@ getTileDef(
 ): Readonly<TileDef> | undefined;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:584](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L584)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:583](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L583)
 
 The tileset's definition of the tile at a cell.
 
@@ -788,7 +788,7 @@ hasTile(
 ): boolean;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:595](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L595)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:594](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L594)
 
 True if the cell has a tile.
 
@@ -851,7 +851,7 @@ World throws.
 layerIndex(name): number;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:491](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L491)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:490](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L490)
 
 A layer's index by name, or -1.
 
@@ -873,7 +873,7 @@ A layer's index by name, or -1.
 layerOffset(layer): Vector2;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:512](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L512)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:511](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L511)
 
 ADR 0441: how far a layer's drawing and collision are shifted, in local units ((0, 0) for a missing layer).
 
@@ -895,7 +895,7 @@ ADR 0441: how far a layer's drawing and collision are shifted, in local units ((
 layerParallax(layer): Vector2;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:534](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L534)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:533](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L533)
 
 ADR 0441: how much a layer moves with the view camera, per axis ((1, 1) moves with the map; for a missing layer too).
 
@@ -917,7 +917,7 @@ ADR 0441: how much a layer moves with the view camera, per axis ((1, 1) moves wi
 localToCell(p, layer?): Vector2;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:775](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L775)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:774](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L774)
 
 The cell holding a point in the node's local space (on any grid shape). With `layer`, the cell of that layer drawn
 there: its offset (ADR 0441) is taken off first (parallax is visual only and ignored).
@@ -944,7 +944,7 @@ there: its offset (ADR 0441) is taken off first (parallax is visual only and ign
 onTileChanged(listener): () => void;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:761](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L761)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:760](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L760)
 
 Call `listener` for every changed cell (script edits); returns a function that stops it.
 
@@ -970,7 +970,7 @@ paintTerrain(
 ): [number, number][];
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:690](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L690)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:689](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L689)
 
 Paint a terrain into cells and re-pick the terrain tiles around them to fit (auto-tiling), or
 erase the terrain with `terrain` null. Returns the cells that changed.
@@ -1005,7 +1005,7 @@ replaceTile(
 ): number;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:666](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L666)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:665](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L665)
 
 Replace every cell of tile `fromId` with tile `toId` (0 clears them), keeping each cell's flip flags, in one layer
 or every layer (ADR 0442). Returns how many cells changed. Changes are reported like other script edits
@@ -1037,7 +1037,7 @@ or every layer (ADR 0442). Returns how many cells changed. Changes are reported 
 retileTerrain(layer?): [number, number][];
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:702](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L702)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:701](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L701)
 
 Re-pick every terrain cell of a layer (or every layer) for its neighbours, with `variantSeed` choosing among
 equally fitting variants (ADR 0400): after changing the seed, to re-roll the variants, or after the tileset's
@@ -1067,7 +1067,7 @@ setCell(
 ): boolean;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:611](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L611)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:610](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L610)
 
 Set a cell's raw value (tile id plus flip flags). Returns whether the cell changed. Throws for a missing layer, a
 coordinate that isn't a finite number, or a tile id the tileset doesn't have.
@@ -1106,7 +1106,7 @@ setLayerOffset(
 ): void;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:522](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L522)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:521](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L521)
 
 ADR 0441: shift a layer's drawing and collision by (x, y) local units. Cells keep their coordinates (`worldToCell`
 with the layer reads them under the offset). Changes the runtime layer only, like other script edits
@@ -1142,7 +1142,7 @@ setLayerParallax(
 ): void;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:544](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L544)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:543](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L543)
 
 ADR 0441: a layer's parallax factor (Tiled's): 1 moves with the map, 0 stays with the view camera, 0.5 scrolls at
 half speed. Visual only: collision and `worldToCell` ignore it. Changes the runtime layer only, like other script
@@ -1180,7 +1180,7 @@ setTile(
 ): boolean;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:600](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L600)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:599](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L599)
 
 Put tile `id` (0 clears) in a cell, with optional flip flags. Returns whether the cell changed.
 
@@ -1224,7 +1224,7 @@ tiles(layer?): Generator<{
 }>;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:721](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L721)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:720](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L720)
 
 Every non-empty cell of a layer (a cell whose tile the tileset no longer has reads as empty).
 
@@ -1269,7 +1269,7 @@ cells as its tile numbers, and its palette with the numbers its cells use (unuse
 worldToCell(p, layer?): Vector2;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:802](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L802)
+Defined in: [src/plugins/tilemaps/runtime/Tilemap.ts:801](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/Tilemap.ts#L801)
 
 The cell holding a world point. With `layer`, the cell of that layer drawn there, under its offset (ADR 0441).
 
@@ -1277,8 +1277,8 @@ The cell holding a world point. With `layer`, the cell of that layer drawn there
 
 ##### p
 
-  \| [`Vec2Like`](API-Interface-Vec2Like)
   \| [`Vec3Like`](API-Interface-Vec3Like)
+  \| [`Vec2Like`](API-Interface-Vec2Like)
 
 ##### layer?
 

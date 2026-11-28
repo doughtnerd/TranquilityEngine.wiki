@@ -107,7 +107,7 @@ Its own time scale (default 1).
 ### time?
 
 ```ts
-readonly time?: "scaled" | "unscaled" | "fixed";
+readonly time?: "fixed" | "scaled" | "unscaled";
 ```
 
 Defined in: [src/plugins/animation/runtime/types.ts:270](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/types.ts#L270)

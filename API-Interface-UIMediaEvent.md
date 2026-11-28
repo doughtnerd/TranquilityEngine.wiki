@@ -22,9 +22,10 @@ The element's component.
 
 ```ts
 readonly type: 
+  | "waiting"
+  | "playing"
   | "error"
   | "play"
-  | "playing"
   | "pause"
   | "ended"
   | "timeupdate"
@@ -37,7 +38,6 @@ readonly type:
   | "ratechange"
   | "seeking"
   | "seeked"
-  | "waiting"
   | "progress"
   | "emptied";
 ```

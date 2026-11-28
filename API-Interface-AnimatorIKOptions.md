@@ -10,8 +10,8 @@ Options of `AnimatorIKTarget.target` (ADR 0372).
 
 ```ts
 readonly hint?: 
-  | Vector3
-  | GameObject;
+  | GameObject
+  | Vector3;
 ```
 
 Defined in: [src/plugins/animation/runtime/types.ts:181](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/types.ts#L181)

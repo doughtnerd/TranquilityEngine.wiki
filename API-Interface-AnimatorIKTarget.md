@@ -33,8 +33,8 @@ the graph's own target or binding. Returns this handle.
 
 ##### target
 
-  \| [`Vector3`](API-Class-Vector3)
   \| [`GameObject`](API-Class-GameObject)
+  \| [`Vector3`](API-Class-Vector3)
   \| `null`
 
 ##### options?

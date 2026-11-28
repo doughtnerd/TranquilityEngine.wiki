@@ -8,6 +8,21 @@ Defined in: [src/plugins/manifest.ts:2](https://github.com/doughtnerd/Tranquilit
 
 ## Properties
 
+### componentCategories?
+
+```ts
+readonly componentCategories?: Readonly<Record<string, readonly string[]>>;
+```
+
+Defined in: [src/plugins/manifest.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/manifest.ts#L26)
+
+The Add Component menu's submenu for the Components this plugin registers (ADR 0447): submenu label → Component
+type ids, e.g. `{ Rendering: ["engine.CameraShake"] }`. The engine's submenus ("Rendering", "Physics 2D",
+"Physics 3D", "Navigation", "Audio", "UI", "Animation", "Networking", "Input") keep their order; a new label adds a
+submenu after them. A Component left out lands in "Other". Read by the editor only, never runs code.
+
+***
+
 ### dependencies?
 
 ```ts

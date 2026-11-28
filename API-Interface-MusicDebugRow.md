@@ -81,7 +81,7 @@ primed: number;
 #### state
 
 ```ts
-state: "playing" | "priming" | "ending" | "admitted" | "stamped" | "held";
+state: "playing" | "held" | "priming" | "ending" | "admitted" | "stamped";
 ```
 
 ***

@@ -9,7 +9,7 @@ What the promise of `Animator.travel` resolves with: it never rejects, and never
 ### reason
 
 ```ts
-readonly reason: "interrupted" | "arrived" | "unreachable";
+readonly reason: "arrived" | "interrupted" | "unreachable";
 ```
 
 Defined in: [src/plugins/animation/runtime/types.ts:144](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/types.ts#L144)

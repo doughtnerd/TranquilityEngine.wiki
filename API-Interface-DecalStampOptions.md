@@ -72,11 +72,11 @@ Defined in: [src/plugins/decals/runtime/Decals.ts:67](https://github.com/doughtn
 
 ```ts
 readonly position: 
-  | readonly number[]
-  | readonly [number, number]
-  | Vec2Like
   | Vec3Like
-  | readonly [number, number, number];
+  | readonly [number, number, number]
+  | readonly number[]
+  | Vec2Like
+  | readonly [number, number];
 ```
 
 Defined in: [src/plugins/decals/runtime/Decals.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L57)

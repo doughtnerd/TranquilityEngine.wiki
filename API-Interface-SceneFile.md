@@ -37,7 +37,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:97](https://github.com/doughtnerd/T
 #### physics?
 
 ```ts
-physics?: "none" | "3d" | "2d";
+physics?: "none" | "2d" | "3d";
 ```
 
 #### preload?

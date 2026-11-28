@@ -45,7 +45,7 @@ Speech subtitles.
 ### size
 
 ```ts
-size: "small" | "medium" | "large" | "extraLarge";
+size: "medium" | "small" | "large" | "extraLarge";
 ```
 
 Defined in: [src/engine/localisation/subtitleSettings.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/subtitleSettings.ts#L27)

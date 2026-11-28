@@ -41,7 +41,7 @@ ADR 0162 (K0) adds `bed` (the bus's `bed` setting), `bedHost` (the bus whose bed
 #### bed?
 
 ```ts
-bed?: "none" | "own" | "parent";
+bed?: "none" | "parent" | "own";
 ```
 
 #### bedHost?
