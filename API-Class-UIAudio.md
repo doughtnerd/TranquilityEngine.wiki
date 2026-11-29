@@ -1,6 +1,6 @@
 # Class: UIAudio
 
-Defined in: [src/engine/ui/components.ts:649](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L649)
+Defined in: [src/engine/ui/components.ts:645](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L645)
 
 ADR 0430: a sound (`<audio>` in Svelte UI). Not drawn (`display: none`, as an `<audio>` without controls). It plays
 through the audio plugin: an `AudioSource` on its node, made the first time it plays, its mixer bus Master. The media
@@ -23,7 +23,7 @@ API is `UIVideo`'s; a script may hand `media` any media element instead (an `HTM
 new UIAudio(): UIAudio;
 ```
 
-Defined in: [src/engine/ui/components.ts:662](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L662)
+Defined in: [src/engine/ui/components.ts:658](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L658)
 
 #### Returns
 
@@ -103,7 +103,7 @@ Width divided by height, kept when only one of them is set (`aspect-ratio: 16 / 
 autoplay: boolean = false;
 ```
 
-Defined in: [src/engine/ui/components.ts:652](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L652)
+Defined in: [src/engine/ui/components.ts:648](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L648)
 
 #### Implementation of
 
@@ -990,7 +990,7 @@ Defined in: [src/engine/ui/components.ts:163](https://github.com/doughtnerd/Tran
 loop: boolean = false;
 ```
 
-Defined in: [src/engine/ui/components.ts:653](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L653)
+Defined in: [src/engine/ui/components.ts:649](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L649)
 
 #### Implementation of
 
@@ -1138,7 +1138,7 @@ The smallest size layout gives it: pixels, a percentage of the parent, or `"auto
 muted: boolean = false;
 ```
 
-Defined in: [src/engine/ui/components.ts:654](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L654)
+Defined in: [src/engine/ui/components.ts:650](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L650)
 
 #### Implementation of
 
@@ -1311,7 +1311,7 @@ CSS). Null (the default): `padding`, the all-sides value.
 playbackRate: number = 1;
 ```
 
-Defined in: [src/engine/ui/components.ts:657](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L657)
+Defined in: [src/engine/ui/components.ts:653](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L653)
 
 1: normal speed. Through the engine's audio it changes the pitch too.
 
@@ -1738,7 +1738,7 @@ Defined in: [src/engine/ui/components.ts:253](https://github.com/doughtnerd/Tran
 src: string = "";
 ```
 
-Defined in: [src/engine/ui/components.ts:651](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L651)
+Defined in: [src/engine/ui/components.ts:647](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L647)
 
 The sound: a clip in the project (`asset:sounds/theme.ogg`).
 
@@ -1885,7 +1885,7 @@ False hides the element and its children but keeps its space (a disabled compone
 volume: number = 1;
 ```
 
-Defined in: [src/engine/ui/components.ts:655](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L655)
+Defined in: [src/engine/ui/components.ts:651](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L651)
 
 #### Implementation of
 
@@ -1934,7 +1934,7 @@ draws the element and its children together, ordered within it.
 get currentTime(): number;
 ```
 
-Defined in: [src/engine/ui/components.ts:692](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L692)
+Defined in: [src/engine/ui/components.ts:688](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L688)
 
 ##### Returns
 
@@ -1946,7 +1946,7 @@ Defined in: [src/engine/ui/components.ts:692](https://github.com/doughtnerd/Tran
 set currentTime(seconds): void;
 ```
 
-Defined in: [src/engine/ui/components.ts:696](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L696)
+Defined in: [src/engine/ui/components.ts:692](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L692)
 
 ##### Parameters
 
@@ -1968,7 +1968,7 @@ Defined in: [src/engine/ui/components.ts:696](https://github.com/doughtnerd/Tran
 get duration(): number;
 ```
 
-Defined in: [src/engine/ui/components.ts:701](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L701)
+Defined in: [src/engine/ui/components.ts:696](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L696)
 
 ##### Returns
 
@@ -2022,7 +2022,7 @@ Defined in: [src/engine/core/Component.ts:66](https://github.com/doughtnerd/Tran
 get ended(): boolean;
 ```
 
-Defined in: [src/engine/ui/components.ts:688](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L688)
+Defined in: [src/engine/ui/components.ts:684](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L684)
 
 ##### Returns
 
@@ -2082,7 +2082,7 @@ True when enabled, the node is active in the hierarchy, and the node is in a loa
 get media(): UIMediaSource | null;
 ```
 
-Defined in: [src/engine/ui/components.ts:668](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L668)
+Defined in: [src/engine/ui/components.ts:664](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L664)
 
 ##### Returns
 
@@ -2094,7 +2094,7 @@ Defined in: [src/engine/ui/components.ts:668](https://github.com/doughtnerd/Tran
 set media(source): void;
 ```
 
-Defined in: [src/engine/ui/components.ts:672](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L672)
+Defined in: [src/engine/ui/components.ts:668](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L668)
 
 ##### Parameters
 
@@ -2161,7 +2161,7 @@ node when this component lives on a component node (ADR 0009).
 get paused(): boolean;
 ```
 
-Defined in: [src/engine/ui/components.ts:684](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L684)
+Defined in: [src/engine/ui/components.ts:680](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L680)
 
 ##### Returns
 
@@ -2244,7 +2244,7 @@ Throws for a World no Engine owns.
 _onDetach(): void;
 ```
 
-Defined in: [src/engine/ui/components.ts:724](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L724)
+Defined in: [src/engine/ui/components.ts:718](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L718)
 
 #### Returns
 
@@ -2295,7 +2295,7 @@ World throws.
 off(type, listener): void;
 ```
 
-Defined in: [src/engine/ui/components.ts:709](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L709)
+Defined in: [src/engine/ui/components.ts:704](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L704)
 
 #### Parameters
 
@@ -2336,7 +2336,7 @@ Defined in: [src/engine/ui/components.ts:709](https://github.com/doughtnerd/Tran
 on(type, listener): void;
 ```
 
-Defined in: [src/engine/ui/components.ts:705](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L705)
+Defined in: [src/engine/ui/components.ts:700](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L700)
 
 #### Parameters
 
@@ -2377,7 +2377,7 @@ Defined in: [src/engine/ui/components.ts:705](https://github.com/doughtnerd/Tran
 pause(): void;
 ```
 
-Defined in: [src/engine/ui/components.ts:680](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L680)
+Defined in: [src/engine/ui/components.ts:676](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L676)
 
 #### Returns
 
@@ -2391,7 +2391,7 @@ Defined in: [src/engine/ui/components.ts:680](https://github.com/doughtnerd/Tran
 play(): Promise<void>;
 ```
 
-Defined in: [src/engine/ui/components.ts:676](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L676)
+Defined in: [src/engine/ui/components.ts:672](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L672)
 
 #### Returns
 

@@ -1,6 +1,6 @@
 # Class: UIVideo
 
-Defined in: [src/engine/ui/components.ts:561](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L561)
+Defined in: [src/engine/ui/components.ts:560](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L560)
 
 ADR 0430: a video (`<video>` in Svelte UI): an image whose picture is a video's current frame, drawn each frame while
 it plays. Its source is an `HTMLVideoElement` made from `src` in a browser, or any media element a script hands to
@@ -103,7 +103,7 @@ Width divided by height, kept when only one of them is set (`aspect-ratio: 16 / 
 autoplay: boolean = false;
 ```
 
-Defined in: [src/engine/ui/components.ts:565](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L565)
+Defined in: [src/engine/ui/components.ts:564](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L564)
 
 Start playing once it's shown (browsers allow only muted video to start without a gesture).
 
@@ -763,7 +763,7 @@ Defined in: [src/engine/ui/components.ts:163](https://github.com/doughtnerd/Tran
 loop: boolean = false;
 ```
 
-Defined in: [src/engine/ui/components.ts:566](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L566)
+Defined in: [src/engine/ui/components.ts:565](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L565)
 
 #### Implementation of
 
@@ -911,7 +911,7 @@ The smallest size layout gives it: pixels, a percentage of the parent, or `"auto
 muted: boolean = false;
 ```
 
-Defined in: [src/engine/ui/components.ts:567](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L567)
+Defined in: [src/engine/ui/components.ts:566](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L566)
 
 #### Implementation of
 
@@ -1084,7 +1084,7 @@ CSS). Null (the default): `padding`, the all-sides value.
 playbackRate: number = 1;
 ```
 
-Defined in: [src/engine/ui/components.ts:571](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L571)
+Defined in: [src/engine/ui/components.ts:570](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L570)
 
 1: normal speed.
 
@@ -1511,7 +1511,7 @@ Defined in: [src/engine/ui/components.ts:253](https://github.com/doughtnerd/Tran
 src: string = "";
 ```
 
-Defined in: [src/engine/ui/components.ts:563](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L563)
+Defined in: [src/engine/ui/components.ts:562](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L562)
 
 The video: a file in the project (`asset:videos/intro.webm`) or a URL.
 
@@ -1658,7 +1658,7 @@ False hides the element and its children but keeps its space (a disabled compone
 volume: number = 1;
 ```
 
-Defined in: [src/engine/ui/components.ts:569](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L569)
+Defined in: [src/engine/ui/components.ts:568](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L568)
 
 0..1.
 
@@ -1709,7 +1709,7 @@ draws the element and its children together, ordered within it.
 get currentTime(): number;
 ```
 
-Defined in: [src/engine/ui/components.ts:602](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L602)
+Defined in: [src/engine/ui/components.ts:601](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L601)
 
 Seconds; set it to seek.
 
@@ -1723,7 +1723,7 @@ Seconds; set it to seek.
 set currentTime(seconds): void;
 ```
 
-Defined in: [src/engine/ui/components.ts:606](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L606)
+Defined in: [src/engine/ui/components.ts:605](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L605)
 
 ##### Parameters
 
@@ -1745,7 +1745,7 @@ Defined in: [src/engine/ui/components.ts:606](https://github.com/doughtnerd/Tran
 get duration(): number;
 ```
 
-Defined in: [src/engine/ui/components.ts:612](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L612)
+Defined in: [src/engine/ui/components.ts:610](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L610)
 
 Seconds; NaN until known.
 
@@ -1801,7 +1801,7 @@ Defined in: [src/engine/core/Component.ts:66](https://github.com/doughtnerd/Tran
 get ended(): boolean;
 ```
 
-Defined in: [src/engine/ui/components.ts:597](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L597)
+Defined in: [src/engine/ui/components.ts:596](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L596)
 
 ##### Returns
 
@@ -1861,7 +1861,7 @@ True when enabled, the node is active in the hierarchy, and the node is in a loa
 get media(): UIMediaSource | null;
 ```
 
-Defined in: [src/engine/ui/components.ts:577](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L577)
+Defined in: [src/engine/ui/components.ts:576](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L576)
 
 The media element it shows: one made from `src` in a browser (null headless until one is set), or one a script set.
 
@@ -1875,7 +1875,7 @@ The media element it shows: one made from `src` in a browser (null headless unti
 set media(source): void;
 ```
 
-Defined in: [src/engine/ui/components.ts:581](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L581)
+Defined in: [src/engine/ui/components.ts:580](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L580)
 
 ##### Parameters
 
@@ -1942,7 +1942,7 @@ node when this component lives on a component node (ADR 0009).
 get paused(): boolean;
 ```
 
-Defined in: [src/engine/ui/components.ts:593](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L593)
+Defined in: [src/engine/ui/components.ts:592](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L592)
 
 ##### Returns
 
@@ -2025,7 +2025,7 @@ Throws for a World no Engine owns.
 _onDetach(): void;
 ```
 
-Defined in: [src/engine/ui/components.ts:636](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L636)
+Defined in: [src/engine/ui/components.ts:633](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L633)
 
 #### Returns
 
@@ -2076,7 +2076,7 @@ World throws.
 off(type, listener): void;
 ```
 
-Defined in: [src/engine/ui/components.ts:621](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L621)
+Defined in: [src/engine/ui/components.ts:619](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L619)
 
 #### Parameters
 
@@ -2117,7 +2117,7 @@ Defined in: [src/engine/ui/components.ts:621](https://github.com/doughtnerd/Tran
 on(type, listener): void;
 ```
 
-Defined in: [src/engine/ui/components.ts:617](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L617)
+Defined in: [src/engine/ui/components.ts:615](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L615)
 
 Listen to a media event (`play`, `pause`, `ended`, `timeupdate`, `volumechange`, `durationchange`…).
 
@@ -2160,7 +2160,7 @@ Listen to a media event (`play`, `pause`, `ended`, `timeupdate`, `volumechange`,
 pause(): void;
 ```
 
-Defined in: [src/engine/ui/components.ts:589](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L589)
+Defined in: [src/engine/ui/components.ts:588](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L588)
 
 #### Returns
 
@@ -2174,7 +2174,7 @@ Defined in: [src/engine/ui/components.ts:589](https://github.com/doughtnerd/Tran
 play(): Promise<void>;
 ```
 
-Defined in: [src/engine/ui/components.ts:585](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L585)
+Defined in: [src/engine/ui/components.ts:584](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L584)
 
 #### Returns
 

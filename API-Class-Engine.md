@@ -1,6 +1,6 @@
 # Class: Engine
 
-Defined in: [src/engine/boot/Engine.ts:94](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L94)
+Defined in: [src/engine/boot/Engine.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L95)
 
 Owns the Worlds and drives them frame by frame (ADR 0011, 0032). A bootstrap creates the
 start-up Worlds; game code creates more at runtime through handles. `engine.world` is the
@@ -25,7 +25,7 @@ engine.start();
 readonly settings: ProjectSettings;
 ```
 
-Defined in: [src/engine/boot/Engine.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L95)
+Defined in: [src/engine/boot/Engine.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L96)
 
 #### Implementation of
 
@@ -41,7 +41,7 @@ Defined in: [src/engine/boot/Engine.ts:95](https://github.com/doughtnerd/Tranqui
 get isRunning(): boolean;
 ```
 
-Defined in: [src/engine/boot/Engine.ts:411](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L411)
+Defined in: [src/engine/boot/Engine.ts:412](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L412)
 
 True while the requestAnimationFrame loop is running.
 
@@ -59,7 +59,7 @@ True while the requestAnimationFrame loop is running.
 get world(): World;
 ```
 
-Defined in: [src/engine/boot/Engine.ts:192](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L192)
+Defined in: [src/engine/boot/Engine.ts:193](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L193)
 
 The default World: the first one the bootstrap created (the next one, if that's destroyed).
 
@@ -75,7 +75,7 @@ The default World: the first one the bootstrap created (the next one, if that's 
 createWorld(config): WorldHandle;
 ```
 
-Defined in: [src/engine/boot/Engine.ts:220](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L220)
+Defined in: [src/engine/boot/Engine.ts:221](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L221)
 
 Create a World in this Engine. See `Engine.createWorld`. Its scenes load in the background
 (`Engine.create` waits for the start-up Worlds'), and it steps from the next frame on.
@@ -102,7 +102,7 @@ Create a World in this Engine. See `Engine.createWorld`. Its scenes load in the 
 dispose(): void;
 ```
 
-Defined in: [src/engine/boot/Engine.ts:516](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L516)
+Defined in: [src/engine/boot/Engine.ts:517](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L517)
 
 Stop the loop, destroy every World's nodes (scripts get onDestroy, audio stops), release GPU resources, then
 release the project context (ADR 0319): the asset sources it was given go, and storage goes back to the backend
@@ -120,7 +120,7 @@ of the Engine created before it that's still alive (the editor's, after Play), o
 findWorld(name): WorldHandle | null;
 ```
 
-Defined in: [src/engine/boot/Engine.ts:292](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L292)
+Defined in: [src/engine/boot/Engine.ts:293](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L293)
 
 A handle on one of this Engine's Worlds, by name, or null.
 
@@ -146,7 +146,7 @@ A handle on one of this Engine's Worlds, by name, or null.
 start(): void;
 ```
 
-Defined in: [src/engine/boot/Engine.ts:416](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L416)
+Defined in: [src/engine/boot/Engine.ts:417](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L417)
 
 Start the requestAnimationFrame loop.
 
@@ -162,7 +162,7 @@ Start the requestAnimationFrame loop.
 step(dt): void;
 ```
 
-Defined in: [src/engine/boot/Engine.ts:441](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L441)
+Defined in: [src/engine/boot/Engine.ts:442](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L442)
 
 Advance one frame by `dt` real seconds. Used by the loop; call it directly in tests.
 As in Unity's player loop, every unpaused World steps once, in creation order, each on its
@@ -186,7 +186,7 @@ own clock (ADR 0032). Afterwards the default World is current again.
 stop(): void;
 ```
 
-Defined in: [src/engine/boot/Engine.ts:430](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L430)
+Defined in: [src/engine/boot/Engine.ts:431](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L431)
 
 #### Returns
 
@@ -200,7 +200,7 @@ Defined in: [src/engine/boot/Engine.ts:430](https://github.com/doughtnerd/Tranqu
 worlds(): readonly WorldHandle[];
 ```
 
-Defined in: [src/engine/boot/Engine.ts:303](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L303)
+Defined in: [src/engine/boot/Engine.ts:304](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L304)
 
 Handles on every World, in creation (and step) order. For the editor and bootstraps, not game scripts.
 
@@ -220,7 +220,7 @@ readonly [`WorldHandle`](API-Interface-WorldHandle)[]
 static create(options?): Promise<Engine>;
 ```
 
-Defined in: [src/engine/boot/Engine.ts:155](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L155)
+Defined in: [src/engine/boot/Engine.ts:156](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L156)
 
 #### Parameters
 
@@ -240,7 +240,7 @@ Defined in: [src/engine/boot/Engine.ts:155](https://github.com/doughtnerd/Tranqu
 static createWorld(config): WorldHandle;
 ```
 
-Defined in: [src/engine/boot/Engine.ts:201](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L201)
+Defined in: [src/engine/boot/Engine.ts:202](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L202)
 
 Create a World in the Engine that's running the current World (ADR 0032), e.g. from a menu's
 "Host" button. `config` is a WorldConfig or the name of a bootstrap template.
@@ -263,7 +263,7 @@ Create a World in the Engine that's running the current World (ADR 0032), e.g. f
 static findWorld(name): WorldHandle | null;
 ```
 
-Defined in: [src/engine/boot/Engine.ts:206](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L206)
+Defined in: [src/engine/boot/Engine.ts:207](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L207)
 
 A handle on a World of the current World's Engine, by name, or null.
 

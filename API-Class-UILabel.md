@@ -1,6 +1,6 @@
 # Class: UILabel
 
-Defined in: [src/engine/ui/components.ts:1107](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1107)
+Defined in: [src/engine/ui/components.ts:1100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1100)
 
 ADR 0428: a label (HTML's `<label>`): a panel whose text children label a control. A click on it focuses or
 activates the control `for` names (the id of an element in its canvas: its node's name), else the first control
@@ -18,7 +18,7 @@ inside it: a checkbox toggles, a radio checks, a button clicks, others take focu
 new UILabel(): UILabel;
 ```
 
-Defined in: [src/engine/ui/components.ts:1111](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1111)
+Defined in: [src/engine/ui/components.ts:1104](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1104)
 
 #### Returns
 
@@ -895,7 +895,7 @@ Whether children that don't fit on one line wrap onto more (`wrap-reverse`: new 
 for: string = "";
 ```
 
-Defined in: [src/engine/ui/components.ts:1109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1109)
+Defined in: [src/engine/ui/components.ts:1102](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1102)
 
 The id of the control it labels; empty: the first control inside it.
 

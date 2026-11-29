@@ -1,6 +1,6 @@
 # Interface: AudioCapture
 
-Defined in: [src/plugins/audio/runtime/capture/capture.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L65)
+Defined in: [src/plugins/audio/runtime/capture/capture.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L66)
 
 `Audio.capture` (§1.2).
 
@@ -12,7 +12,7 @@ Defined in: [src/plugins/audio/runtime/capture/capture.ts:65](https://github.com
 readonly bytes: number;
 ```
 
-Defined in: [src/plugins/audio/runtime/capture/capture.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L70)
+Defined in: [src/plugins/audio/runtime/capture/capture.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L71)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/plugins/audio/runtime/capture/capture.ts:70](https://github.com
 readonly seconds: number;
 ```
 
-Defined in: [src/plugins/audio/runtime/capture/capture.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L69)
+Defined in: [src/plugins/audio/runtime/capture/capture.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L70)
 
 The ring's content, seconds; 0 while idle.
 
@@ -34,7 +34,7 @@ The ring's content, seconds; 0 while idle.
 readonly state: AudioCaptureState;
 ```
 
-Defined in: [src/plugins/audio/runtime/capture/capture.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L67)
+Defined in: [src/plugins/audio/runtime/capture/capture.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L68)
 
 "idle" -> "loading" (recorder chunk fetching) -> "recording" -> "stopped" (a take exists to save).
 
@@ -46,7 +46,7 @@ Defined in: [src/plugins/audio/runtime/capture/capture.ts:67](https://github.com
 readonly truncated: boolean;
 ```
 
-Defined in: [src/plugins/audio/runtime/capture/capture.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L72)
+Defined in: [src/plugins/audio/runtime/capture/capture.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L73)
 
 True when the ring wrapped over the take's start: the file begins at a later keyframe and is marked truncated.
 
@@ -58,7 +58,7 @@ True when the ring wrapped over the take's start: the file begins at a later key
 mark(text): void;
 ```
 
-Defined in: [src/plugins/audio/runtime/capture/capture.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L78)
+Defined in: [src/plugins/audio/runtime/capture/capture.ts:79](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L79)
 
 A timeline marker at the current frame, cut to `CAPTURE_MARKER_MAX_BYTES` (120) UTF-8 bytes. No-op while no ring runs.
 
@@ -80,7 +80,7 @@ A timeline marker at the current frame, cut to `CAPTURE_MARKER_MAX_BYTES` (120) 
 save(name?): Promise<string>;
 ```
 
-Defined in: [src/plugins/audio/runtime/capture/capture.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L80)
+Defined in: [src/plugins/audio/runtime/capture/capture.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L81)
 
 Compress and save the take; resolves with the web file name or the app-data path. Rejects with "nothing recorded: call Audio.capture.start() first" when there is no take.
 
@@ -102,7 +102,7 @@ Compress and save the take; resolves with the web file name or the app-data path
 start(): Promise<void>;
 ```
 
-Defined in: [src/plugins/audio/runtime/capture/capture.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L74)
+Defined in: [src/plugins/audio/runtime/capture/capture.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L75)
 
 Load the recorder (a lazy chunk) and begin a take. Resolves once recording; rejects with a message if the chunk or the core is unavailable. A second call while recording joins it, writes a marker and resolves at once.
 
@@ -118,7 +118,7 @@ Load the recorder (a lazy chunk) and begin a take. Resolves once recording; reje
 stop(): void;
 ```
 
-Defined in: [src/plugins/audio/runtime/capture/capture.ts:76](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L76)
+Defined in: [src/plugins/audio/runtime/capture/capture.ts:77](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L77)
 
 End the caller's hold. The ring keeps recording while the Profiler panel is open (one ring, shared).
 

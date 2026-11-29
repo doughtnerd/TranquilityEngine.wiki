@@ -1,6 +1,6 @@
 # Class: UIMeter
 
-Defined in: [src/engine/ui/components.ts:1083](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1083)
+Defined in: [src/engine/ui/components.ts:1076](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1076)
 
 ADR 0428: a gauge (HTML's `<meter>`): `value` between `min` and `max`, its fill green where `value` is in the
 optimum region `low`/`high`/`optimum` mark out, yellow one region away and red two away (HTML's rules).
@@ -17,7 +17,7 @@ optimum region `low`/`high`/`optimum` mark out, yellow one region away and red t
 new UIMeter(): UIMeter;
 ```
 
-Defined in: [src/engine/ui/components.ts:1092](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1092)
+Defined in: [src/engine/ui/components.ts:1085](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1085)
 
 #### Returns
 
@@ -924,7 +924,7 @@ Defined in: [src/engine/ui/components.ts:157](https://github.com/doughtnerd/Tran
 high: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:1089](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1089)
+Defined in: [src/engine/ui/components.ts:1082](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1082)
 
 ***
 
@@ -980,7 +980,7 @@ Defined in: [src/engine/ui/components.ts:163](https://github.com/doughtnerd/Tran
 low: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:1088](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1088)
+Defined in: [src/engine/ui/components.ts:1081](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1081)
 
 Null: `min` (`low`), `max` (`high`), their middle (`optimum`).
 
@@ -1066,7 +1066,7 @@ Space around the element on one side (`margin-top` …; the `margin` shorthand t
 max: number = 1;
 ```
 
-Defined in: [src/engine/ui/components.ts:1086](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1086)
+Defined in: [src/engine/ui/components.ts:1079](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1079)
 
 ***
 
@@ -1106,7 +1106,7 @@ The largest size layout gives it: pixels, a percentage of the parent, or `"none"
 min: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:1085](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1085)
+Defined in: [src/engine/ui/components.ts:1078](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1078)
 
 ***
 
@@ -1162,7 +1162,7 @@ Defined in: [src/engine/ui/components.ts:167](https://github.com/doughtnerd/Tran
 optimum: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:1090](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1090)
+Defined in: [src/engine/ui/components.ts:1083](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1083)
 
 ***
 
@@ -1823,7 +1823,7 @@ How far it's drawn moved down: pixels, or a percentage of its own height.
 value: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:1084](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1084)
+Defined in: [src/engine/ui/components.ts:1077](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1077)
 
 ***
 

@@ -1,6 +1,6 @@
 # Class: UIButton
 
-Defined in: [src/engine/ui/components.ts:794](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L794)
+Defined in: [src/engine/ui/components.ts:787](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L787)
 
 A panel that takes the pointer. Its children (usually a `UIText`, which has the font) are its label. Read its state
 from scripts: `hovered`, `pressed`, and `clicked`, true for the frame a click finished, like
@@ -23,7 +23,7 @@ UI core's (its interaction log, ADR 0309).
 new UIButton(): UIButton;
 ```
 
-Defined in: [src/engine/ui/components.ts:803](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L803)
+Defined in: [src/engine/ui/components.ts:796](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L796)
 
 #### Returns
 
@@ -900,7 +900,7 @@ Whether children that don't fit on one line wrap onto more (`wrap-reverse`: new 
 focusable: boolean = true;
 ```
 
-Defined in: [src/engine/ui/components.ts:738](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L738)
+Defined in: [src/engine/ui/components.ts:731](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L731)
 
 False takes it out of focus: navigation skips it and a click doesn't focus it.
 
@@ -916,7 +916,7 @@ False takes it out of focus: navigation skips it and a click doesn't focus it.
 focusColor: Color;
 ```
 
-Defined in: [src/engine/ui/components.ts:745](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L745)
+Defined in: [src/engine/ui/components.ts:738](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L738)
 
 Drawn while it has focus and the last UI input was navigation, not the pointer.
 
@@ -962,7 +962,7 @@ Defined in: [src/engine/ui/components.ts:157](https://github.com/doughtnerd/Tran
 hoverColor: Color;
 ```
 
-Defined in: [src/engine/ui/components.ts:795](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L795)
+Defined in: [src/engine/ui/components.ts:788](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L788)
 
 ***
 
@@ -990,7 +990,7 @@ Svelte's outros set it on outroing elements.
 interactable: boolean = true;
 ```
 
-Defined in: [src/engine/ui/components.ts:743](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L743)
+Defined in: [src/engine/ui/components.ts:736](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L736)
 
 False: it ignores the pointer (it still blocks it from the game), can't take focus, and matches `:disabled` (HTML's
 `disabled` attribute sets it false). ADR 0428: every control has it (buttons, fields, checkboxes, sliders, selects…).
@@ -1169,7 +1169,7 @@ The smallest size layout gives it: pixels, a percentage of the parent, or `"auto
 navDown: GameObject | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:750](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L750)
+Defined in: [src/engine/ui/components.ts:743](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L743)
 
 #### Inherited from
 
@@ -1183,7 +1183,7 @@ Defined in: [src/engine/ui/components.ts:750](https://github.com/doughtnerd/Tran
 navigation: UINavigationMode = "auto";
 ```
 
-Defined in: [src/engine/ui/components.ts:747](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L747)
+Defined in: [src/engine/ui/components.ts:740](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L740)
 
 `auto`: explicit neighbours, else the nearest element that way; `explicit`: neighbours only; `none`: `navigate` doesn't leave it.
 
@@ -1199,7 +1199,7 @@ Defined in: [src/engine/ui/components.ts:747](https://github.com/doughtnerd/Tran
 navLeft: GameObject | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:751](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L751)
+Defined in: [src/engine/ui/components.ts:744](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L744)
 
 #### Inherited from
 
@@ -1213,7 +1213,7 @@ Defined in: [src/engine/ui/components.ts:751](https://github.com/doughtnerd/Tran
 navRight: GameObject | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:752](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L752)
+Defined in: [src/engine/ui/components.ts:745](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L745)
 
 #### Inherited from
 
@@ -1227,7 +1227,7 @@ Defined in: [src/engine/ui/components.ts:752](https://github.com/doughtnerd/Tran
 navUp: GameObject | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:749](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L749)
+Defined in: [src/engine/ui/components.ts:742](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L742)
 
 Explicit neighbours: where `navigate` up, down, left and right goes from here (null: the search, in `auto`).
 
@@ -1418,7 +1418,7 @@ Defined in: [src/engine/ui/components.ts:159](https://github.com/doughtnerd/Tran
 pressedColor: Color;
 ```
 
-Defined in: [src/engine/ui/components.ts:796](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L796)
+Defined in: [src/engine/ui/components.ts:789](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L789)
 
 ***
 
@@ -1920,7 +1920,7 @@ How far it's drawn moved down: pixels, or a percentage of its own height.
 type: UIButtonType = "submit";
 ```
 
-Defined in: [src/engine/ui/components.ts:801](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L801)
+Defined in: [src/engine/ui/components.ts:794](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L794)
 
 ADR 0428: what a click does inside a `UIForm`: `submit` (the default, as in HTML) sends the form's `submit` event,
 `reset` puts its controls back as they were built, `button` nothing.
@@ -2002,7 +2002,7 @@ draws the element and its children together, ordered within it.
 get changed(): boolean;
 ```
 
-Defined in: [src/engine/ui/components.ts:775](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L775)
+Defined in: [src/engine/ui/components.ts:768](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L768)
 
 ADR 0428: true for the one frame the player changed it (typed, toggled, dragged, chose), in every phase of that frame; a script's write never counts.
 
@@ -2024,7 +2024,7 @@ ADR 0428: true for the one frame the player changed it (typed, toggled, dragged,
 get clicked(): boolean;
 ```
 
-Defined in: [src/engine/ui/components.ts:823](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L823)
+Defined in: [src/engine/ui/components.ts:816](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L816)
 
 True for the one frame a click on the button finished (pressed and released over it, or `submit` while it had focus), in every phase of that frame.
 
@@ -2080,7 +2080,7 @@ Defined in: [src/engine/core/Component.ts:66](https://github.com/doughtnerd/Tran
 get focused(): boolean;
 ```
 
-Defined in: [src/engine/ui/components.ts:755](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L755)
+Defined in: [src/engine/ui/components.ts:748](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L748)
 
 True while it has focus (a click, a script or navigation gave it). Set it to focus or unfocus it.
 
@@ -2094,7 +2094,7 @@ True while it has focus (a click, a script or navigation gave it). Set it to foc
 set focused(value): void;
 ```
 
-Defined in: [src/engine/ui/components.ts:759](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L759)
+Defined in: [src/engine/ui/components.ts:752](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L752)
 
 ##### Parameters
 
@@ -2120,7 +2120,7 @@ Defined in: [src/engine/ui/components.ts:759](https://github.com/doughtnerd/Tran
 get focusedChanged(): boolean;
 ```
 
-Defined in: [src/engine/ui/components.ts:768](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L768)
+Defined in: [src/engine/ui/components.ts:761](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L761)
 
 True for the one frame the player (the pointer or navigation) gave it focus or took it away, in every phase of that frame.
 
@@ -2164,7 +2164,7 @@ Unity-style alias for `node`.
 get hovered(): boolean;
 ```
 
-Defined in: [src/engine/ui/components.ts:813](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L813)
+Defined in: [src/engine/ui/components.ts:806](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L806)
 
 True while the pointer is over the button (and it's interactable).
 
@@ -2249,7 +2249,7 @@ node when this component lives on a component node (ADR 0009).
 get pressed(): boolean;
 ```
 
-Defined in: [src/engine/ui/components.ts:818](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L818)
+Defined in: [src/engine/ui/components.ts:811](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L811)
 
 True from the press on the button until the pointer button is released.
 

@@ -1,6 +1,6 @@
 # Class: UIProgress
 
-Defined in: [src/engine/ui/components.ts:1064](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1064)
+Defined in: [src/engine/ui/components.ts:1057](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1057)
 
 ADR 0428: a progress bar (HTML's `<progress>`): `value` out of `max`, drawn as a fill in `accentColor` over its own
 background; with `value` null it's indeterminate (a moving segment, `:indeterminate`).
@@ -17,7 +17,7 @@ background; with `value` null it's indeterminate (a moving segment, `:indetermin
 new UIProgress(): UIProgress;
 ```
 
-Defined in: [src/engine/ui/components.ts:1069](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1069)
+Defined in: [src/engine/ui/components.ts:1062](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1062)
 
 #### Returns
 
@@ -35,7 +35,7 @@ Defined in: [src/engine/ui/components.ts:1069](https://github.com/doughtnerd/Tra
 accentColor: Color | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:1067](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1067)
+Defined in: [src/engine/ui/components.ts:1060](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1060)
 
 ***
 
@@ -1054,7 +1054,7 @@ Space around the element on one side (`margin-top` …; the `margin` shorthand t
 max: number = 1;
 ```
 
-Defined in: [src/engine/ui/components.ts:1066](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1066)
+Defined in: [src/engine/ui/components.ts:1059](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1059)
 
 ***
 
@@ -1791,7 +1791,7 @@ How far it's drawn moved down: pixels, or a percentage of its own height.
 value: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:1065](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1065)
+Defined in: [src/engine/ui/components.ts:1058](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1058)
 
 ***
 

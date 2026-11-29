@@ -1,6 +1,6 @@
 # Class: UIForm
 
-Defined in: [src/engine/ui/components.ts:1124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1124)
+Defined in: [src/engine/ui/components.ts:1117](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1117)
 
 ADR 0428: a form (HTML's `<form>`): a panel that groups controls. Enter in one of its fields, or a click on a
 `submit` button in it, sends its `submit` event (cancelable; nothing else happens, a game has no page to send it
@@ -18,7 +18,7 @@ to); a `reset` button sends `reset`, after which its controls go back to how the
 new UIForm(): UIForm;
 ```
 
-Defined in: [src/engine/ui/components.ts:1125](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1125)
+Defined in: [src/engine/ui/components.ts:1118](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1118)
 
 #### Returns
 
@@ -1968,7 +1968,7 @@ node when this component lives on a component node (ADR 0009).
 get submitted(): boolean;
 ```
 
-Defined in: [src/engine/ui/components.ts:1131](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1131)
+Defined in: [src/engine/ui/components.ts:1124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1124)
 
 True for the one frame it was submitted (Enter in one of its fields, a submit button, `requestSubmit`), in every phase of that frame.
 
@@ -2086,7 +2086,7 @@ World throws.
 requestSubmit(): void;
 ```
 
-Defined in: [src/engine/ui/components.ts:1136](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1136)
+Defined in: [src/engine/ui/components.ts:1129](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1129)
 
 Submit it as a submit button would: its `submit` event (at once, as the DOM's `requestSubmit`).
 
@@ -2102,7 +2102,7 @@ Submit it as a submit button would: its `submit` event (at once, as the DOM's `r
 reset(): void;
 ```
 
-Defined in: [src/engine/ui/components.ts:1141](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1141)
+Defined in: [src/engine/ui/components.ts:1134](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L1134)
 
 Reset it as a reset button would: its `reset` event, then (unless prevented) its controls back as they were built.
 
