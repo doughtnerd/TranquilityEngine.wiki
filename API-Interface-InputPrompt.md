@@ -1,6 +1,6 @@
 # Interface: InputPrompt
 
-Defined in: [src/engine/input/prompts.ts:14](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/prompts.ts#L14)
+Defined in: [src/engine/input/prompts.ts:16](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/prompts.ts#L16)
 
 What a prompt shows.
 
@@ -12,7 +12,7 @@ What a prompt shows.
 readonly context: string;
 ```
 
-Defined in: [src/engine/input/prompts.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/prompts.ts#L31)
+Defined in: [src/engine/input/prompts.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/prompts.ts#L33)
 
 The context whose mapping it shows (`RebindOptions.context`).
 
@@ -24,7 +24,7 @@ The context whose mapping it shows (`RebindOptions.context`).
 readonly controls: readonly string[];
 ```
 
-Defined in: [src/engine/input/prompts.ts:18](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/prompts.ts#L18)
+Defined in: [src/engine/input/prompts.ts:20](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/prompts.ts#L20)
 
 The mapping's controls (several for a composite: up, down, left, right).
 
@@ -36,7 +36,7 @@ The mapping's controls (several for a composite: up, down, left, right).
 readonly family: DeviceFamily;
 ```
 
-Defined in: [src/engine/input/prompts.ts:16](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/prompts.ts#L16)
+Defined in: [src/engine/input/prompts.ts:18](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/prompts.ts#L18)
 
 The family it's named for.
 
@@ -48,7 +48,7 @@ The family it's named for.
 readonly icons: readonly string[];
 ```
 
-Defined in: [src/engine/input/prompts.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/prompts.ts#L23)
+Defined in: [src/engine/input/prompts.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/prompts.ts#L25)
 
 An icon key for each control: `<family>/<control>`, e.g. `xbox/buttonSouth`, `keyboard/space`.
 
@@ -60,7 +60,7 @@ An icon key for each control: `<family>/<control>`, e.g. `xbox/buttonSouth`, `ke
 readonly label: string;
 ```
 
-Defined in: [src/engine/input/prompts.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/prompts.ts#L21)
+Defined in: [src/engine/input/prompts.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/prompts.ts#L23)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [src/engine/input/prompts.ts:21](https://github.com/doughtnerd/Tranq
 readonly labels: readonly string[];
 ```
 
-Defined in: [src/engine/input/prompts.ts:20](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/prompts.ts#L20)
+Defined in: [src/engine/input/prompts.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/prompts.ts#L22)
 
 A label for each control, and all of them joined ("W/S/A/D").
 
@@ -82,7 +82,7 @@ A label for each control, and all of them joined ("W/S/A/D").
 readonly parts: readonly string[];
 ```
 
-Defined in: [src/engine/input/prompts.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/prompts.ts#L29)
+Defined in: [src/engine/input/prompts.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/prompts.ts#L31)
 
 The rebind part of each control (`RebindOptions.part`): `control` for a single control, `up`,
 `down`, `left`, `right` for a d-pad composite, `negative`, `positive` for an axis composite,

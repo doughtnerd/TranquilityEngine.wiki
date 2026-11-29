@@ -1,6 +1,6 @@
 # Interface: RebindResult
 
-Defined in: [src/engine/input/rebind.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L43)
+Defined in: [src/engine/input/rebind.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L45)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/input/rebind.ts:43](https://github.com/doughtnerd/Tranqu
 readonly action: string;
 ```
 
-Defined in: [src/engine/input/rebind.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L45)
+Defined in: [src/engine/input/rebind.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L47)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/engine/input/rebind.ts:45](https://github.com/doughtnerd/Tranqu
 readonly canceled: boolean;
 ```
 
-Defined in: [src/engine/input/rebind.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L48)
+Defined in: [src/engine/input/rebind.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L50)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/engine/input/rebind.ts:48](https://github.com/doughtnerd/Tranqu
 readonly chord: readonly string[];
 ```
 
-Defined in: [src/engine/input/rebind.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L52)
+Defined in: [src/engine/input/rebind.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L54)
 
 A chord rebind's controls, modifiers first (`modifier0`…) then the main control, as bound. Empty for other rebinds.
 
@@ -42,7 +42,7 @@ A chord rebind's controls, modifiers first (`modifier0`…) then the main contro
 readonly conflicts: readonly string[];
 ```
 
-Defined in: [src/engine/input/rebind.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L54)
+Defined in: [src/engine/input/rebind.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L56)
 
 Other mappings now using the control, in any context the player could have active, as `"<context>: <action>"`.
 
@@ -54,7 +54,7 @@ Other mappings now using the control, in any context the player could have activ
 readonly control: string | null;
 ```
 
-Defined in: [src/engine/input/rebind.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L47)
+Defined in: [src/engine/input/rebind.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L49)
 
 The new control path (a chord's main control); null when canceled.
 
@@ -66,7 +66,7 @@ The new control path (a chord's main control); null when canceled.
 readonly player: GameObject;
 ```
 
-Defined in: [src/engine/input/rebind.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L44)
+Defined in: [src/engine/input/rebind.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L46)
 
 ***
 
@@ -76,6 +76,6 @@ Defined in: [src/engine/input/rebind.ts:44](https://github.com/doughtnerd/Tranqu
 readonly reason: RebindCancelReason | null;
 ```
 
-Defined in: [src/engine/input/rebind.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L50)
+Defined in: [src/engine/input/rebind.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L52)
 
 Why it was canceled; null when it bound.

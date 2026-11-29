@@ -205,7 +205,7 @@ get moonDirection(): Vector3;
 
 Defined in: [src/plugins/sky/runtime/Sky.ts:106](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L106)
 
-A unit vector towards the moon now.
+A unit vector towards the moon now, in the World.
 
 ##### Returns
 
@@ -306,7 +306,7 @@ get sunDirection(): Vector3;
 
 Defined in: [src/plugins/sky/runtime/Sky.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L100)
 
-A unit vector towards the sun now.
+A unit vector towards the sun now, in the World (its Environment's rotation turns the sky).
 
 ##### Returns
 

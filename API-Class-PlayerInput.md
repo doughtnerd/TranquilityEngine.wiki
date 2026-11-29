@@ -1,6 +1,6 @@
 # Class: PlayerInput
 
-Defined in: [src/engine/input/facade.ts:60](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L60)
+Defined in: [src/engine/input/facade.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L61)
 
 One player's input, as a script reads it. From a behavior (`this.input`) it reads the pawn the
 behavior belongs to (the nearest node up its hierarchy with `ControlledBy` or an action set),
@@ -17,7 +17,7 @@ it reads the player's node.
 get accessibility(): Readonly<InputAccessibility>;
 ```
 
-Defined in: [src/engine/input/facade.ts:187](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L187)
+Defined in: [src/engine/input/facade.ts:188](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L188)
 
 The player's accessibility settings (changes apply next frame).
 
@@ -31,7 +31,7 @@ The player's accessibility settings (changes apply next frame).
 set accessibility(value): void;
 ```
 
-Defined in: [src/engine/input/facade.ts:191](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L191)
+Defined in: [src/engine/input/facade.ts:192](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L192)
 
 ##### Parameters
 
@@ -58,7 +58,7 @@ get battery():
   | null;
 ```
 
-Defined in: [src/engine/input/facade.ts:296](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L296)
+Defined in: [src/engine/input/facade.ts:297](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L297)
 
 The battery of the player's gamepads: `level` 0..1 and whether it's `charging` (plugged in),
 for the paired gamepad with the lowest level when there are several. Null when none of them
@@ -83,7 +83,7 @@ browser's Gamepad API; desktop builds and WebHID pads in Chromium can).
 get devices(): GameObject[];
 ```
 
-Defined in: [src/engine/input/facade.ts:229](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L229)
+Defined in: [src/engine/input/facade.ts:230](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L230)
 
 The device nodes paired with this player.
 
@@ -101,7 +101,7 @@ The device nodes paired with this player.
 get index(): number;
 ```
 
-Defined in: [src/engine/input/facade.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L72)
+Defined in: [src/engine/input/facade.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L73)
 
 The player's index, or -1 when no local player is behind it (a server pawn).
 
@@ -119,7 +119,7 @@ The player's index, or -1 when no local player is behind it (a server pawn).
 get lastFamily(): DeviceFamily;
 ```
 
-Defined in: [src/engine/input/facade.ts:159](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L159)
+Defined in: [src/engine/input/facade.ts:160](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L160)
 
 The family of the device this player last performed an action with (prompts follow it).
 
@@ -137,7 +137,7 @@ The family of the device this player last performed an action with (prompts foll
 get player(): GameObject | null;
 ```
 
-Defined in: [src/engine/input/facade.ts:77](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L77)
+Defined in: [src/engine/input/facade.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L78)
 
 The player's node (under the World's `Input` node), or null.
 
@@ -153,7 +153,7 @@ The player's node (under the World's `Input` node), or null.
 canceled(action): boolean;
 ```
 
-Defined in: [src/engine/input/facade.ts:136](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L136)
+Defined in: [src/engine/input/facade.ts:137](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L137)
 
 #### Parameters
 
@@ -173,7 +173,7 @@ Defined in: [src/engine/input/facade.ts:136](https://github.com/doughtnerd/Tranq
 completed(action): boolean;
 ```
 
-Defined in: [src/engine/input/facade.ts:133](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L133)
+Defined in: [src/engine/input/facade.ts:134](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L134)
 
 #### Parameters
 
@@ -193,7 +193,7 @@ Defined in: [src/engine/input/facade.ts:133](https://github.com/doughtnerd/Tranq
 elapsed(action): number;
 ```
 
-Defined in: [src/engine/input/facade.ts:107](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L107)
+Defined in: [src/engine/input/facade.ts:108](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L108)
 
 Seconds the action has been actuated (hold progress, charge).
 
@@ -215,7 +215,7 @@ Seconds the action has been actuated (hold progress, charge).
 held(action): boolean;
 ```
 
-Defined in: [src/engine/input/facade.ts:112](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L112)
+Defined in: [src/engine/input/facade.ts:113](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L113)
 
 #### Parameters
 
@@ -235,7 +235,7 @@ Defined in: [src/engine/input/facade.ts:112](https://github.com/doughtnerd/Tranq
 loadBindings(profile?): Promise<boolean>;
 ```
 
-Defined in: [src/engine/input/facade.ts:220](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L220)
+Defined in: [src/engine/input/facade.ts:221](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L221)
 
 Load what `saveBindings` saved (a format 1 file is upgraded); false if nothing was saved.
 
@@ -261,7 +261,7 @@ on(
 ): () => void;
 ```
 
-Defined in: [src/engine/input/facade.ts:147](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L147)
+Defined in: [src/engine/input/facade.ts:148](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L148)
 
 Call `fn` when the action reaches `phase`, for this input's player or the node it reads:
 dispatched from `ActionEvents`, in the input phase for local players, and in the fixed step
@@ -295,7 +295,7 @@ unsubscribes sooner.
 ongoing(action): boolean;
 ```
 
-Defined in: [src/engine/input/facade.ts:124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L124)
+Defined in: [src/engine/input/facade.ts:125](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L125)
 
 #### Parameters
 
@@ -315,7 +315,7 @@ Defined in: [src/engine/input/facade.ts:124](https://github.com/doughtnerd/Tranq
 pair(device): void;
 ```
 
-Defined in: [src/engine/input/facade.ts:235](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L235)
+Defined in: [src/engine/input/facade.ts:236](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L236)
 
 Pair a device node with this player (taking it from any other).
 
@@ -337,7 +337,7 @@ Pair a device node with this player (taking it from any other).
 performed(action): boolean;
 ```
 
-Defined in: [src/engine/input/facade.ts:130](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L130)
+Defined in: [src/engine/input/facade.ts:131](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L131)
 
 #### Parameters
 
@@ -357,7 +357,7 @@ Defined in: [src/engine/input/facade.ts:130](https://github.com/doughtnerd/Tranq
 pressed(action): boolean;
 ```
 
-Defined in: [src/engine/input/facade.ts:115](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L115)
+Defined in: [src/engine/input/facade.ts:116](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L116)
 
 #### Parameters
 
@@ -377,7 +377,7 @@ Defined in: [src/engine/input/facade.ts:115](https://github.com/doughtnerd/Tranq
 prompt(action, family?): InputPrompt | null;
 ```
 
-Defined in: [src/engine/input/facade.ts:164](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L164)
+Defined in: [src/engine/input/facade.ts:165](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L165)
 
 What performs `action`, named for `family` (default: the family last used). Null if nothing does.
 
@@ -403,7 +403,7 @@ What performs `action`, named for `family` (default: the family last used). Null
 rebind(action, options?): Promise<RebindResult>;
 ```
 
-Defined in: [src/engine/input/facade.ts:173](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L173)
+Defined in: [src/engine/input/facade.ts:174](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L174)
 
 Bind `action` to the player's next press (see `RebindOptions`): replace a control of its
 mapping for the device group, or with `add: true` add a mapping for it.
@@ -430,7 +430,7 @@ mapping for the device group, or with `add: true` add a mapping for it.
 released(action): boolean;
 ```
 
-Defined in: [src/engine/input/facade.ts:118](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L118)
+Defined in: [src/engine/input/facade.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L119)
 
 #### Parameters
 
@@ -450,7 +450,7 @@ Defined in: [src/engine/input/facade.ts:118](https://github.com/doughtnerd/Tranq
 resetBindings(): void;
 ```
 
-Defined in: [src/engine/input/facade.ts:204](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L204)
+Defined in: [src/engine/input/facade.ts:205](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L205)
 
 Drop every binding change: replaced controls, added mappings and removed ones (back to the contexts' bindings).
 
@@ -470,7 +470,7 @@ rumble(
 ): void;
 ```
 
-Defined in: [src/engine/input/facade.ts:248](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L248)
+Defined in: [src/engine/input/facade.ts:249](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L249)
 
 Rumble the player's gamepads: `low` and `high` motor strengths 0..1, for `durationMs`.
 
@@ -504,7 +504,7 @@ rumbleTriggers(
 ): void;
 ```
 
-Defined in: [src/engine/input/facade.ts:256](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L256)
+Defined in: [src/engine/input/facade.ts:257](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L257)
 
 Rumble the triggers (DualSense and Xbox impulse triggers; where the device and platform can).
 
@@ -534,7 +534,7 @@ Rumble the triggers (DualSense and Xbox impulse triggers; where the device and p
 saveBindings(profile?): Promise<void>;
 ```
 
-Defined in: [src/engine/input/facade.ts:212](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L212)
+Defined in: [src/engine/input/facade.ts:213](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L213)
 
 Save the binding changes and accessibility with the game's settings, as
 `input.<profile>.json` (default `player<index>`), in profile format 2.
@@ -561,7 +561,7 @@ setLight(
 ): void;
 ```
 
-Defined in: [src/engine/input/facade.ts:275](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L275)
+Defined in: [src/engine/input/facade.ts:276](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L276)
 
 Set the light bar colour (0..255 each; DualSense and DualShock 4, on desktop and through WebHID in Chromium).
 
@@ -591,7 +591,7 @@ Set the light bar colour (0..255 each; DualSense and DualShock 4, on desktop and
 setSensors(enabled): void;
 ```
 
-Defined in: [src/engine/input/facade.ts:283](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L283)
+Defined in: [src/engine/input/facade.ts:284](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L284)
 
 Turn gyro and accelerometer reports on or off (desktop, and WebHID in Chromium; off by default, they cost battery).
 
@@ -613,7 +613,7 @@ Turn gyro and accelerometer reports on or off (desktop, and WebHID in Chromium; 
 setTriggerEffect(trigger, effect): void;
 ```
 
-Defined in: [src/engine/input/facade.ts:267](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L267)
+Defined in: [src/engine/input/facade.ts:268](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L268)
 
 Set an adaptive trigger effect: resistance, a weapon's click, vibration (DualSense, on
 desktop and in Chromium browsers through WebHID). `{ mode: "off" }` frees the trigger.
@@ -640,7 +640,7 @@ desktop and in Chromium browsers through WebHID). `{ mode: "off" }` frees the tr
 started(action): boolean;
 ```
 
-Defined in: [src/engine/input/facade.ts:121](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L121)
+Defined in: [src/engine/input/facade.ts:122](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L122)
 
 #### Parameters
 
@@ -660,7 +660,7 @@ Defined in: [src/engine/input/facade.ts:121](https://github.com/doughtnerd/Tranq
 triggered(action): boolean;
 ```
 
-Defined in: [src/engine/input/facade.ts:127](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L127)
+Defined in: [src/engine/input/facade.ts:128](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L128)
 
 #### Parameters
 
@@ -680,7 +680,7 @@ Defined in: [src/engine/input/facade.ts:127](https://github.com/doughtnerd/Tranq
 unbind(action, options): boolean;
 ```
 
-Defined in: [src/engine/input/facade.ts:182](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L182)
+Defined in: [src/engine/input/facade.ts:183](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L183)
 
 Remove the player's mapping of `action` for a device group (the first, by priority, unless
 `context` says which): one the player added is deleted, one of the context's own is recorded
@@ -708,7 +708,7 @@ in the profile's removals (`resetBindings` brings it back). False when there was
 unpair(device): void;
 ```
 
-Defined in: [src/engine/input/facade.ts:242](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L242)
+Defined in: [src/engine/input/facade.ts:243](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L243)
 
 Unpair a device node from this player.
 
@@ -730,7 +730,7 @@ Unpair a device node from this player.
 value(action): number;
 ```
 
-Defined in: [src/engine/input/facade.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L87)
+Defined in: [src/engine/input/facade.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L88)
 
 A button's or axis's value; a vector's length. 0 when there's nothing to read.
 
@@ -752,7 +752,7 @@ A button's or axis's value; a vector's length. 0 when there's nothing to read.
 vector2(action, out?): Vector2;
 ```
 
-Defined in: [src/engine/input/facade.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L95)
+Defined in: [src/engine/input/facade.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L96)
 
 A `vec2` action's value (+Y up).
 
@@ -778,7 +778,7 @@ A `vec2` action's value (+Y up).
 vector3(action, out?): Vector3;
 ```
 
-Defined in: [src/engine/input/facade.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L100)
+Defined in: [src/engine/input/facade.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L101)
 
 #### Parameters
 
