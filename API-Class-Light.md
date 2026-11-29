@@ -116,8 +116,8 @@ sun: boolean = false;
 
 Defined in: [src/engine/render/components.ts:577](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L577)
 
-Directional: this is the World's sun (ADR 0393), the light a sky drives and shader graphs' Main Light
-nodes read. Without one flagged, the brightest directional light is the sun; with several, the
+Directional: this is the World's sun (ADR 0393), the light shader graphs' Main Light nodes read. Its rotation
+places a procedural sky's sun, which colours it (ADR 0539), unless a `Sky` component runs the time of day. Without one flagged, the brightest directional light is the sun; with several, the
 brightest of them.
 
 ***
