@@ -1,6 +1,6 @@
 # Interface: UIControlMapperRow
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:179](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L179)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L83)
 
 One row: an action, or one part of a composite binding (Move Up, Move Down…).
 
@@ -12,7 +12,7 @@ One row: an action, or one part of a composite binding (Move Up, Move Down…).
 readonly action: string;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:180](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L180)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L84)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:180](https://github.com/d
 readonly gamepad: UIControlMapperCell | null;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:185](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L185)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L89)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:185](https://github.com/d
 readonly keyboard: UIControlMapperCell | null;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:184](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L184)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L88)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:184](https://github.com/d
 readonly label: string;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:183](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L183)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L87)
 
 ***
 
@@ -52,6 +52,6 @@ Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:183](https://github.com/d
 readonly part: string | null;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:182](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L182)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:86](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L86)
 
 The composite part the row is for (`up`, `negative`…), or null.

@@ -1,6 +1,6 @@
 # Interface: GamepadInfo
 
-Defined in: [src/engine/input/devices.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L35)
+Defined in: [src/engine/input/gamepadState.ts:10](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/gamepadState.ts#L10)
 
 A gamepad an adapter reports. `id` is the adapter's (SDL's instance id, or the Gamepad API index).
 
@@ -12,7 +12,7 @@ A gamepad an adapter reports. `id` is the adapter's (SDL's instance id, or the G
 readonly family?: DeviceFamily;
 ```
 
-Defined in: [src/engine/input/devices.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L40)
+Defined in: [src/engine/input/gamepadState.ts:15](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/gamepadState.ts#L15)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/engine/input/devices.ts:40](https://github.com/doughtnerd/Tranq
 readonly id: number;
 ```
 
-Defined in: [src/engine/input/devices.ts:36](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L36)
+Defined in: [src/engine/input/gamepadState.ts:11](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/gamepadState.ts#L11)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/engine/input/devices.ts:36](https://github.com/doughtnerd/Tranq
 readonly led?: boolean;
 ```
 
-Defined in: [src/engine/input/devices.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L45)
+Defined in: [src/engine/input/gamepadState.ts:20](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/gamepadState.ts#L20)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/engine/input/devices.ts:45](https://github.com/doughtnerd/Tranq
 readonly name: string;
 ```
 
-Defined in: [src/engine/input/devices.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L37)
+Defined in: [src/engine/input/gamepadState.ts:12](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/gamepadState.ts#L12)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/engine/input/devices.ts:37](https://github.com/doughtnerd/Tranq
 readonly product?: number;
 ```
 
-Defined in: [src/engine/input/devices.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L39)
+Defined in: [src/engine/input/gamepadState.ts:14](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/gamepadState.ts#L14)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [src/engine/input/devices.ts:39](https://github.com/doughtnerd/Tranq
 readonly rumble?: boolean;
 ```
 
-Defined in: [src/engine/input/devices.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L43)
+Defined in: [src/engine/input/gamepadState.ts:18](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/gamepadState.ts#L18)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [src/engine/input/devices.ts:43](https://github.com/doughtnerd/Tranq
 readonly sensors?: boolean;
 ```
 
-Defined in: [src/engine/input/devices.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L42)
+Defined in: [src/engine/input/gamepadState.ts:17](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/gamepadState.ts#L17)
 
 What it can do (the SDL adapter knows; the browser doesn't).
 
@@ -84,7 +84,7 @@ What it can do (the SDL adapter knows; the browser doesn't).
 readonly triggerRumble?: boolean;
 ```
 
-Defined in: [src/engine/input/devices.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L44)
+Defined in: [src/engine/input/gamepadState.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/gamepadState.ts#L19)
 
 ***
 
@@ -94,4 +94,4 @@ Defined in: [src/engine/input/devices.ts:44](https://github.com/doughtnerd/Tranq
 readonly vendor?: number;
 ```
 
-Defined in: [src/engine/input/devices.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L38)
+Defined in: [src/engine/input/gamepadState.ts:13](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/gamepadState.ts#L13)
