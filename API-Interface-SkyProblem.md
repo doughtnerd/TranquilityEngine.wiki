@@ -1,6 +1,6 @@
 # Interface: SkyProblem
 
-Defined in: [src/engine/sky/skyFormat.ts:175](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L175)
+Defined in: [src/engine/sky/skyFormat.ts:176](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L176)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/sky/skyFormat.ts:175](https://github.com/doughtnerd/Tran
 message: string;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:177](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L177)
+Defined in: [src/engine/sky/skyFormat.ts:178](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L178)
 
 ***
 
@@ -20,4 +20,4 @@ Defined in: [src/engine/sky/skyFormat.ts:177](https://github.com/doughtnerd/Tran
 severity: "warning" | "error";
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:176](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L176)
+Defined in: [src/engine/sky/skyFormat.ts:177](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L177)

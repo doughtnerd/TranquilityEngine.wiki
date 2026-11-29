@@ -1,6 +1,6 @@
 # Interface: SkyHorizon
 
-Defined in: [src/engine/sky/skyFormat.ts:113](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L113)
+Defined in: [src/engine/sky/skyFormat.ts:114](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L114)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/sky/skyFormat.ts:113](https://github.com/doughtnerd/Tran
 color: string;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L119)
+Defined in: [src/engine/sky/skyFormat.ts:120](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L120)
 
 The blend colour when the World has no Fog.
 
@@ -22,7 +22,7 @@ The blend colour when the World has no Fog.
 fogBlend: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:115](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L115)
+Defined in: [src/engine/sky/skyFormat.ts:116](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L116)
 
 How much the horizon fades to the World's Fog colour (or `color` without a Fog), 0–1.
 
@@ -34,6 +34,6 @@ How much the horizon fades to the World's Fog colour (or `color` without a Fog),
 height: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:117](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L117)
+Defined in: [src/engine/sky/skyFormat.ts:118](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L118)
 
 Degrees above the horizon the blend reaches.

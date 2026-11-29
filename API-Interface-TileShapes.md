@@ -1,6 +1,6 @@
 # Interface: TileShapes
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L39)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L40)
 
 ADR 0439: several polygons, each optionally one-way, in the tile's box units.
 
@@ -12,4 +12,4 @@ ADR 0439: several polygons, each optionally one-way, in the tile's box units.
 shapes: TilePolygon[];
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L40)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L41)

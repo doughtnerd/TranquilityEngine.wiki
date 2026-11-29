@@ -1,6 +1,6 @@
 # Interface: ImportSettings
 
-Defined in: [src/engine/scene/importSettings.ts:147](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L147)
+Defined in: [src/engine/scene/importSettings.ts:148](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L148)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/scene/importSettings.ts:147](https://github.com/doughtne
 ambisonic: AmbisonicImport | null;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:177](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L177)
+Defined in: [src/engine/scene/importSettings.ts:178](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L178)
 
 Audio (ADR 0162 §2.4): the clip is ambisonic; null (absent) for an ordinary clip.
 
@@ -22,7 +22,7 @@ Audio (ADR 0162 §2.4): the clip is ambisonic; null (absent) for an ordinary cli
 animation: ModelAnimationSettings | null;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:202](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L202)
+Defined in: [src/engine/scene/importSettings.ts:203](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L203)
 
 Models (ADR 0371): skin influences, the bone map and its profile, the retarget source pose and the clips cut from
 each take, parsed by `animation/import/clips.ts`; null (absent) when every value is the default.
@@ -35,7 +35,7 @@ each take, parsed by `animation/import/clips.ts`; null (absent) when every value
 compression: TextureCompression;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:154](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L154)
+Defined in: [src/engine/scene/importSettings.ts:155](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L155)
 
 ***
 
@@ -45,7 +45,7 @@ Defined in: [src/engine/scene/importSettings.ts:154](https://github.com/doughtne
 encoding: SidecarEncoding | null;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:185](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L185)
+Defined in: [src/engine/scene/importSettings.ts:186](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L186)
 
 Audio (ADR 0351 §2): the file's encoding overrides and profile; null (absent) when it inherits everything.
 
@@ -57,7 +57,7 @@ Audio (ADR 0351 §2): the file's encoding overrides and profile; null (absent) w
 facing: ModelFacing;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:193](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L193)
+Defined in: [src/engine/scene/importSettings.ts:194](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L194)
 
 Models (ADR 0164): the file's +Z faces forward (x mirrored) or back (z mirrored).
 
@@ -69,7 +69,7 @@ Models (ADR 0164): the file's +Z faces forward (x mirrored) or back (z mirrored)
 filter: TextureFilter;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:149](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L149)
+Defined in: [src/engine/scene/importSettings.ts:150](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L150)
 
 ***
 
@@ -79,7 +79,7 @@ Defined in: [src/engine/scene/importSettings.ts:149](https://github.com/doughtne
 flipbooks: Record<string, SpriteFlipbook>;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:169](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L169)
+Defined in: [src/engine/scene/importSettings.ts:170](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L170)
 
 Images (ADR 0371): flipbooks by name, each a clip `image.png#Flip/<name>` over the named slices.
 
@@ -91,7 +91,7 @@ Images (ADR 0371): flipbooks by name, each a clip `image.png#Flip/<name>` over t
 generated: GeneratedProvenance | null;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:187](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L187)
+Defined in: [src/engine/scene/importSettings.ts:188](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L188)
 
 Audio (ADR 0360 §6): where a baked sample came from (generator, patch hash, seed, variation); null (absent) otherwise.
 
@@ -103,7 +103,7 @@ Audio (ADR 0360 §6): where a baked sample came from (generator, patch hash, see
 loopEnd: number | null;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:175](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L175)
+Defined in: [src/engine/scene/importSettings.ts:176](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L176)
 
 Audio (ADR 0158 §4): the loop region's end in seconds (exclusive), or null to use the file's own.
 
@@ -115,7 +115,7 @@ Audio (ADR 0158 §4): the loop region's end in seconds (exclusive), or null to u
 loopStart: number | null;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:173](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L173)
+Defined in: [src/engine/scene/importSettings.ts:174](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L174)
 
 Audio (ADR 0158 §4): the loop region's start in seconds, or null to use the file's own. Wins over the file.
 
@@ -127,7 +127,7 @@ Audio (ADR 0158 §4): the loop region's start in seconds, or null to use the fil
 materials: Record<string, string>;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:197](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L197)
+Defined in: [src/engine/scene/importSettings.ts:198](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L198)
 
 Models (ADR 0089): a material asset (`asset:` path) drawn in place of each of the model's own materials, by the material's name.
 
@@ -139,7 +139,7 @@ Models (ADR 0089): a material asset (`asset:` path) drawn in place of each of th
 maxSize: number;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:153](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L153)
+Defined in: [src/engine/scene/importSettings.ts:154](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L154)
 
 Largest side in pixels; 0 = no limit (ADR 0115).
 
@@ -151,7 +151,7 @@ Largest side in pixels; 0 = no limit (ADR 0115).
 mipmaps: boolean;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:151](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L151)
+Defined in: [src/engine/scene/importSettings.ts:152](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L152)
 
 ***
 
@@ -161,7 +161,7 @@ Defined in: [src/engine/scene/importSettings.ts:151](https://github.com/doughtne
 normalMapGreen: "up" | "down";
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:167](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L167)
+Defined in: [src/engine/scene/importSettings.ts:168](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L168)
 
 Images (ADR 0414): the normal map's green channel points up (OpenGL, default) or down (DirectX).
 
@@ -173,7 +173,7 @@ Images (ADR 0414): the normal map's green channel points up (OpenGL, default) or
 normals: ModelNormals;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:191](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L191)
+Defined in: [src/engine/scene/importSettings.ts:192](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L192)
 
 ***
 
@@ -183,7 +183,7 @@ Defined in: [src/engine/scene/importSettings.ts:191](https://github.com/doughtne
 pivot: [number, number];
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:159](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L159)
+Defined in: [src/engine/scene/importSettings.ts:160](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L160)
 
 ***
 
@@ -193,7 +193,7 @@ Defined in: [src/engine/scene/importSettings.ts:159](https://github.com/doughtne
 pivots: ModelPivots;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:195](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L195)
+Defined in: [src/engine/scene/importSettings.ts:196](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L196)
 
 Models (ADR 0118): one mesh referenced on its own (`m.glb#Wheel`) is in its node's space ("node") or the model's ("model").
 
@@ -205,7 +205,7 @@ Models (ADR 0118): one mesh referenced on its own (`m.glb#Wheel`) is in its node
 pixelsPerUnit: number;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:148](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L148)
+Defined in: [src/engine/scene/importSettings.ts:149](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L149)
 
 ***
 
@@ -215,7 +215,7 @@ Defined in: [src/engine/scene/importSettings.ts:148](https://github.com/doughtne
 platforms: Partial<Record<ImportPlatform, PlatformOverrides>>;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:158](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L158)
+Defined in: [src/engine/scene/importSettings.ts:159](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L159)
 
 Per-platform overrides of the image settings above; applied by `resolveImportSettings`.
 
@@ -227,7 +227,7 @@ Per-platform overrides of the image settings above; applied by `resolveImportSet
 sample: SampleEdits | null;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:183](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L183)
+Defined in: [src/engine/scene/importSettings.ts:184](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L184)
 
 Audio (ADR 0342): the sample's non-destructive edits (loops, markers, trim, tempo, root, normalisation, baked
 effects…), parsed by `audio/sample/format.ts`; null (absent) for a file nobody edited. When present its `loops`
@@ -241,7 +241,7 @@ replace `loopStart`/`loopEnd` (`sampleEditsFromSidecar`).
 scale: number;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:189](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L189)
+Defined in: [src/engine/scene/importSettings.ts:190](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L190)
 
 Models (ADR 0044): multiplies the model's size.
 
@@ -253,7 +253,7 @@ Models (ADR 0044): multiplies the model's size.
 secondaryTextures: Record<string, string>;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:165](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L165)
+Defined in: [src/engine/scene/importSettings.ts:166](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L166)
 
 Images (ADR 0414): textures laid out like this one, by name (`normalMap`, `maskMap`; others are kept for shader
 graph sprite targets), as `asset:` paths. Every slice samples them at its own UV.
@@ -266,7 +266,7 @@ graph sprite targets), as `asset:` paths. Every slice samples them at its own UV
 sourceSize: [number, number] | null;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:156](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L156)
+Defined in: [src/engine/scene/importSettings.ts:157](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L157)
 
 Images in a game build (ADR 0119): the authored size `[width, height]` of an image the export shrank, so sprites, tiles and slices keep their authored size. Never written by the editor.
 
@@ -278,7 +278,7 @@ Images in a game build (ADR 0119): the authored size `[width, height]` of an ima
 sprites: SpriteSlice[];
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:160](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L160)
+Defined in: [src/engine/scene/importSettings.ts:161](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L161)
 
 ***
 
@@ -288,7 +288,7 @@ Defined in: [src/engine/scene/importSettings.ts:160](https://github.com/doughtne
 stream: boolean;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:171](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L171)
+Defined in: [src/engine/scene/importSettings.ts:172](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L172)
 
 ***
 
@@ -298,7 +298,7 @@ Defined in: [src/engine/scene/importSettings.ts:171](https://github.com/doughtne
 upAxis: ModelUpAxis;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:190](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L190)
+Defined in: [src/engine/scene/importSettings.ts:191](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L191)
 
 ***
 
@@ -308,7 +308,7 @@ Defined in: [src/engine/scene/importSettings.ts:190](https://github.com/doughtne
 volume: number;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:170](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L170)
+Defined in: [src/engine/scene/importSettings.ts:171](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L171)
 
 ***
 
@@ -318,4 +318,4 @@ Defined in: [src/engine/scene/importSettings.ts:170](https://github.com/doughtne
 wrap: TextureWrap;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:150](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L150)
+Defined in: [src/engine/scene/importSettings.ts:151](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L151)

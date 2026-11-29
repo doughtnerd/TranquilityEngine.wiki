@@ -10,7 +10,7 @@ type MaterialShader =
   | string & object;
 ```
 
-Defined in: [src/engine/scene/material.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L57)
+Defined in: [src/engine/scene/material.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/material.ts#L58)
 
 `lit`, `unlit`, `physical`, the 2D sprite shaders `sprite-lit` and `sprite-unlit` (ADR 0399: for layered 2D draws;
 a mesh draws them unlit), or the path of a shader graph or shader asset (`asset:shaders/water.shadergraph.json`, `asset:shaders/rim.shader.json`).

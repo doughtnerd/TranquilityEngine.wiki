@@ -1,6 +1,6 @@
 # Interface: TileAnimation
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L61)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L62)
 
 ADR 0437: a tile's frame animation.
 
@@ -12,7 +12,7 @@ ADR 0437: a tile's frame animation.
 frames: TileFrameDef[];
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L62)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L63)
 
 ***
 
@@ -22,6 +22,6 @@ Defined in: [src/plugins/tilemaps/runtime/tileset.ts:62](https://github.com/doug
 start?: "together" | "random";
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L64)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L65)
 
 `"together"` (default): every cell shows the same frame. `"random"`: each cell starts at an offset from `cellRandom`.

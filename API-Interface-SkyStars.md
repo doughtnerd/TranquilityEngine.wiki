@@ -1,6 +1,6 @@
 # Interface: SkyStars
 
-Defined in: [src/engine/sky/skyFormat.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L101)
+Defined in: [src/engine/sky/skyFormat.ts:102](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L102)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/sky/skyFormat.ts:101](https://github.com/doughtnerd/Tran
 brightness: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:105](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L105)
+Defined in: [src/engine/sky/skyFormat.ts:106](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L106)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/engine/sky/skyFormat.ts:105](https://github.com/doughtnerd/Tran
 density: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:104](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L104)
+Defined in: [src/engine/sky/skyFormat.ts:105](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L105)
 
 How many stars, 0–1.
 
@@ -32,7 +32,7 @@ How many stars, 0–1.
 enabled: boolean;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:102](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L102)
+Defined in: [src/engine/sky/skyFormat.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L103)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/engine/sky/skyFormat.ts:102](https://github.com/doughtnerd/Tran
 milkyWay: string;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L109)
+Defined in: [src/engine/sky/skyFormat.ts:110](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L110)
 
 An optional equirectangular Milky Way image (asset path).
 
@@ -54,7 +54,7 @@ An optional equirectangular Milky Way image (asset path).
 milkyWayIntensity: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:110](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L110)
+Defined in: [src/engine/sky/skyFormat.ts:111](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L111)
 
 ***
 
@@ -64,6 +64,6 @@ Defined in: [src/engine/sky/skyFormat.ts:110](https://github.com/doughtnerd/Tran
 twinkle: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:107](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L107)
+Defined in: [src/engine/sky/skyFormat.ts:108](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L108)
 
 How much the stars flicker, 0–1.

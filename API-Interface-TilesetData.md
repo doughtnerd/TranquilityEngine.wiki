@@ -1,6 +1,6 @@
 # Interface: TilesetData
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:129](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L129)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:130](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L130)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/plugins/tilemaps/runtime/tileset.ts:129](https://github.com/dou
 anchor?: [number, number];
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:133](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L133)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:134](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L134)
 
 Default anchor of the tiles' sprites in their cells (ADR 0119); tiles may set their own. Written only when not `[0, 0]`.
 
@@ -22,7 +22,7 @@ Default anchor of the tiles' sprites in their cells (ADR 0119); tiles may set th
 format: string;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:130](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L130)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:131](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L131)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/plugins/tilemaps/runtime/tileset.ts:130](https://github.com/dou
 prefabs?: string[];
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:141](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L141)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:142](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L142)
 
 ADR 0442: prefabs offered by the prefab brush (`asset:` references).
 
@@ -44,7 +44,7 @@ ADR 0442: prefabs offered by the prefab brush (`asset:` references).
 previewGrid?: TilesetPreviewGrid;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:137](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L137)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:138](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L138)
 
 ADR 0439: the cell outline the editor draws over tiles. Editor-only.
 
@@ -56,7 +56,7 @@ ADR 0439: the cell outline the editor draws over tiles. Editor-only.
 stamps?: TileStamp[];
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:139](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L139)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:140](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L140)
 
 ADR 0442: saved stamps.
 
@@ -68,7 +68,7 @@ ADR 0442: saved stamps.
 terrains: TerrainDef[];
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:134](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L134)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:135](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L135)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [src/plugins/tilemaps/runtime/tileset.ts:134](https://github.com/dou
 tiles: TileDef[];
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:135](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L135)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:136](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L136)
 
 ***
 
@@ -88,4 +88,4 @@ Defined in: [src/plugins/tilemaps/runtime/tileset.ts:135](https://github.com/dou
 tileSize: [number, number];
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:131](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L131)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:132](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L132)

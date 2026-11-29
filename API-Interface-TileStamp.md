@@ -1,6 +1,6 @@
 # Interface: TileStamp
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:79](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L79)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L80)
 
 ADR 0442: a named multi-cell stamp saved in the tileset.
 
@@ -12,7 +12,7 @@ ADR 0442: a named multi-cell stamp saved in the tileset.
 layers: TileStampLayer[];
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:82](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L82)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L83)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/plugins/tilemaps/runtime/tileset.ts:82](https://github.com/doug
 name: string;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L80)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L81)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/plugins/tilemaps/runtime/tileset.ts:80](https://github.com/doug
 size: [number, number];
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L81)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:82](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L82)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/plugins/tilemaps/runtime/tileset.ts:81](https://github.com/doug
 stagger?: object;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L89)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L90)
 
 ADR 0444: where the stamp was copied on a staggered or hexagonal map: the map's stagger axis, and whether the
 stamp's bottom-left row (axis y) or column (axis x) is a shifted one. With it the stamp keeps its shape wherever it

@@ -1,6 +1,6 @@
 # Interface: TileFrameDef
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L54)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L55)
 
 ADR 0437: one frame of a tile's animation. Every frame comes from the tile sprite's image.
 
@@ -12,7 +12,7 @@ ADR 0437: one frame of a tile's animation. Every frame comes from the tile sprit
 duration: number;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L57)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L58)
 
 Seconds, > 0.
 
@@ -24,4 +24,4 @@ Seconds, > 0.
 sprite: string;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L55)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L56)

@@ -4,7 +4,7 @@
 function parseSky(input, path?): object;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:187](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L187)
+Defined in: [src/engine/sky/skyFormat.ts:188](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L188)
 
 Read a sky asset. Unknown keys are ignored; bad values read as defaults with a warning. Throws
 nothing: a file that isn't a sky at all reads as the default sky with an error problem.

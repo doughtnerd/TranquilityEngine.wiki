@@ -4,4 +4,4 @@
 type SunPlacement = "timeOfDay" | "manual";
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:20](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L20)
+Defined in: [src/engine/sky/skyFormat.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L21)

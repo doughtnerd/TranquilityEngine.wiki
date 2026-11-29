@@ -1,6 +1,6 @@
 # Interface: TerrainDef
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:123](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L123)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L124)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/plugins/tilemaps/runtime/tileset.ts:123](https://github.com/dou
 color?: string;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:126](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L126)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:127](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L127)
 
 Colour the editor marks the terrain with.
 
@@ -22,4 +22,4 @@ Colour the editor marks the terrain with.
 name: string;
 ```
 
-Defined in: [src/plugins/tilemaps/runtime/tileset.ts:124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L124)
+Defined in: [src/plugins/tilemaps/runtime/tileset.ts:125](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/tilemaps/runtime/tileset.ts#L125)
