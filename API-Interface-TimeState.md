@@ -1,6 +1,6 @@
 # Interface: TimeState
 
-Defined in: [src/engine/core/World.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L35)
+Defined in: [src/engine/core/World.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L42)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/core/World.ts:35](https://github.com/doughtnerd/Tranquil
 deltaTime: number;
 ```
 
-Defined in: [src/engine/core/World.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L39)
+Defined in: [src/engine/core/World.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L46)
 
 Scaled seconds since the last frame (0 while paused).
 
@@ -22,7 +22,7 @@ Scaled seconds since the last frame (0 while paused).
 fixedAlpha: number;
 ```
 
-Defined in: [src/engine/core/World.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L46)
+Defined in: [src/engine/core/World.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L53)
 
 0..1 progress between the last fixed step and the next; used for interpolation.
 
@@ -34,7 +34,7 @@ Defined in: [src/engine/core/World.ts:46](https://github.com/doughtnerd/Tranquil
 fixedDeltaTime: number;
 ```
 
-Defined in: [src/engine/core/World.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L42)
+Defined in: [src/engine/core/World.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L49)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/engine/core/World.ts:42](https://github.com/doughtnerd/Tranquil
 fixedStepCount: number;
 ```
 
-Defined in: [src/engine/core/World.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L49)
+Defined in: [src/engine/core/World.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L56)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/engine/core/World.ts:49](https://github.com/doughtnerd/Tranquil
 fixedTime: number;
 ```
 
-Defined in: [src/engine/core/World.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L44)
+Defined in: [src/engine/core/World.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L51)
 
 Scaled time at the current fixed step.
 
@@ -66,7 +66,7 @@ Scaled time at the current fixed step.
 frameCount: number;
 ```
 
-Defined in: [src/engine/core/World.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L48)
+Defined in: [src/engine/core/World.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L55)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [src/engine/core/World.ts:48](https://github.com/doughtnerd/Tranquil
 network?: NetworkTime;
 ```
 
-Defined in: [src/engine/core/World.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L52)
+Defined in: [src/engine/core/World.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L59)
 
 Network ticks and round-trip time, on Worlds linked by a transport (ADR 0033); undefined otherwise.
 
@@ -88,7 +88,7 @@ Network ticks and round-trip time, on Worlds linked by a transport (ADR 0033); u
 realtimeSinceStartup: number;
 ```
 
-Defined in: [src/engine/core/World.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L50)
+Defined in: [src/engine/core/World.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L57)
 
 ***
 
@@ -98,7 +98,7 @@ Defined in: [src/engine/core/World.ts:50](https://github.com/doughtnerd/Tranquil
 time: number;
 ```
 
-Defined in: [src/engine/core/World.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L37)
+Defined in: [src/engine/core/World.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L44)
 
 Scaled game time in seconds since the world started.
 
@@ -110,7 +110,7 @@ Scaled game time in seconds since the world started.
 timeScale: number;
 ```
 
-Defined in: [src/engine/core/World.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L47)
+Defined in: [src/engine/core/World.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L54)
 
 ***
 
@@ -120,6 +120,6 @@ Defined in: [src/engine/core/World.ts:47](https://github.com/doughtnerd/Tranquil
 unscaledDeltaTime: number;
 ```
 
-Defined in: [src/engine/core/World.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L41)
+Defined in: [src/engine/core/World.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L48)
 
 Real seconds since the last frame, clamped to `maxFrameTime`.

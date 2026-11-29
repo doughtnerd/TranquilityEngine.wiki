@@ -1,6 +1,6 @@
 # Interface: LobbyRoom
 
-Defined in: [src/engine/net/lobby/protocol.ts:86](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L86)
+Defined in: [src/engine/net/lobby/protocol.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L47)
 
 The room the player is in, as `Lobby.room` shows it.
 
@@ -12,7 +12,7 @@ The room the player is in, as `Lobby.room` shows it.
 readonly code: string;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L89)
+Defined in: [src/engine/net/lobby/protocol.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L50)
 
 The 5-letter join code.
 
@@ -24,7 +24,7 @@ The 5-letter join code.
 readonly countdown: number;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L100)
+Defined in: [src/engine/net/lobby/protocol.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L61)
 
 Whole seconds left before the match starts, while `state` is `"countdown"`; else 0.
 
@@ -36,7 +36,7 @@ Whole seconds left before the match starts, while `state` is `"countdown"`; else
 readonly hostSlot: number;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L95)
+Defined in: [src/engine/net/lobby/protocol.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L56)
 
 The host's slot.
 
@@ -48,7 +48,7 @@ The host's slot.
 readonly id: number;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L87)
+Defined in: [src/engine/net/lobby/protocol.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L48)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/engine/net/lobby/protocol.ts:87](https://github.com/doughtnerd/
 readonly maxPlayers: number;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L96)
+Defined in: [src/engine/net/lobby/protocol.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L57)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [src/engine/net/lobby/protocol.ts:96](https://github.com/doughtnerd/
 readonly members: readonly LobbyMember[];
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L103)
+Defined in: [src/engine/net/lobby/protocol.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L64)
 
 Members by slot.
 
@@ -80,7 +80,7 @@ Members by slot.
 readonly minPlayers: number;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:97](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L97)
+Defined in: [src/engine/net/lobby/protocol.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L58)
 
 ***
 
@@ -90,7 +90,7 @@ Defined in: [src/engine/net/lobby/protocol.ts:97](https://github.com/doughtnerd/
 readonly name: string;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L90)
+Defined in: [src/engine/net/lobby/protocol.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L51)
 
 ***
 
@@ -100,7 +100,7 @@ Defined in: [src/engine/net/lobby/protocol.ts:90](https://github.com/doughtnerd/
 readonly public: boolean;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L91)
+Defined in: [src/engine/net/lobby/protocol.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L52)
 
 ***
 
@@ -110,7 +110,7 @@ Defined in: [src/engine/net/lobby/protocol.ts:91](https://github.com/doughtnerd/
 readonly quick: boolean;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L93)
+Defined in: [src/engine/net/lobby/protocol.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L54)
 
 Made by quick match: it starts on its own after `quickMatchWait`, until a member readies up or the host changes a setting.
 
@@ -122,7 +122,7 @@ Made by quick match: it starts on its own after `quickMatchWait`, until a member
 readonly results: Readonly<Record<string, string>> | null;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:105](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L105)
+Defined in: [src/engine/net/lobby/protocol.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L66)
 
 What the last match in this room passed to `Match.current.end(results)`, or null.
 
@@ -134,7 +134,7 @@ What the last match in this room passed to `Match.current.end(results)`, or null
 readonly settings: Readonly<Record<string, string>>;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L101)
+Defined in: [src/engine/net/lobby/protocol.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L62)
 
 ***
 
@@ -144,4 +144,4 @@ Defined in: [src/engine/net/lobby/protocol.ts:101](https://github.com/doughtnerd
 readonly state: LobbyRoomState;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L98)
+Defined in: [src/engine/net/lobby/protocol.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L59)

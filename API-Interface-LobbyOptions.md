@@ -1,6 +1,6 @@
 # Interface: LobbyOptions
 
-Defined in: [src/engine/net/lobby/protocol.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L22)
+Defined in: [src/engine/core/lobbyOptions.ts:8](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/lobbyOptions.ts#L8)
 
 The lobby service's options: a server World's `"lobby"` config, or `Lobby.host(world, options)`.
 
@@ -12,7 +12,7 @@ The lobby service's options: a server World's `"lobby"` config, or `Lobby.host(w
 clientTemplate?: string;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L26)
+Defined in: [src/engine/core/lobbyOptions.ts:12](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/lobbyOptions.ts#L12)
 
 The client template players make their match client World from (sent to clients).
 
@@ -24,7 +24,7 @@ The client template players make their match client World from (sent to clients)
 fillWithBots?: boolean;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L32)
+Defined in: [src/engine/core/lobbyOptions.ts:18](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/lobbyOptions.ts#L18)
 
 Empty slots up to `maxPlayers` are bots in the match. Default false.
 
@@ -36,7 +36,7 @@ Empty slots up to `maxPlayers` are bots in the match. Default false.
 joinTimeout?: number;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L43)
+Defined in: [src/engine/core/lobbyOptions.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/lobbyOptions.ts#L29)
 
 Seconds a match waits for its first player to connect before it ends. Default 30.
 
@@ -48,7 +48,7 @@ Seconds a match waits for its first player to connect before it ends. Default 30
 matchTemplate: string;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L24)
+Defined in: [src/engine/core/lobbyOptions.ts:10](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/lobbyOptions.ts#L10)
 
 The server template (ADR 0062) each match World is made from. Required.
 
@@ -60,7 +60,7 @@ The server template (ADR 0062) each match World is made from. Required.
 maxPlayers?: number;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L28)
+Defined in: [src/engine/core/lobbyOptions.ts:14](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/lobbyOptions.ts#L14)
 
 Room size. Default 8.
 
@@ -72,7 +72,7 @@ Room size. Default 8.
 minPlayers?: number;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L30)
+Defined in: [src/engine/core/lobbyOptions.ts:16](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/lobbyOptions.ts#L16)
 
 Members needed to start. Default 1.
 
@@ -84,7 +84,7 @@ Members needed to start. Default 1.
 quickMatchWait?: number;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L41)
+Defined in: [src/engine/core/lobbyOptions.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/lobbyOptions.ts#L27)
 
 Seconds a quick-match room waits for more players before it starts on its own. Default 10.
 
@@ -101,7 +101,7 @@ settings?: Readonly<Record<string,
 }>>;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L39)
+Defined in: [src/engine/core/lobbyOptions.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/lobbyOptions.ts#L25)
 
 Room settings and their allowed values, e.g. `{ "arena": ["bay", "open", "maze"] }`: the first
 value is the default. Or `{ "arena": { "choices": [...], "default": "open" } }`.
@@ -114,6 +114,6 @@ value is the default. Or `{ "arena": { "choices": [...], "default": "open" } }`.
 startCountdown?: number;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L34)
+Defined in: [src/engine/core/lobbyOptions.ts:20](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/lobbyOptions.ts#L20)
 
 Seconds between everyone being ready and the match starting. Default 3.

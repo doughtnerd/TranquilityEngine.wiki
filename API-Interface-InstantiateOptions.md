@@ -1,6 +1,6 @@
 # Interface: InstantiateOptions
 
-Defined in: [src/engine/scene/GameObject.ts:15](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L15)
+Defined in: [src/engine/core/GameObject.ts:15](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L15)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/scene/GameObject.ts:15](https://github.com/doughtnerd/Tr
 name?: string;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L22)
+Defined in: [src/engine/core/GameObject.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L22)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/engine/scene/GameObject.ts:22](https://github.com/doughtnerd/Tr
 parent?: GameObject | null;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:17](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L17)
+Defined in: [src/engine/core/GameObject.ts:17](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L17)
 
 Parent node. Defaults to the active scene node (or the World root if no scene is loaded).
 
@@ -32,7 +32,7 @@ Parent node. Defaults to the active scene node (or the World root if no scene is
 position?: Vec3Input;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L19)
+Defined in: [src/engine/core/GameObject.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L19)
 
 Local position of the new node's root.
 
@@ -44,6 +44,6 @@ Local position of the new node's root.
 rotation2D?: number;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L21)
+Defined in: [src/engine/core/GameObject.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L21)
 
 Local Z rotation in radians.

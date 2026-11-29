@@ -1,6 +1,6 @@
 # Class: GameObject
 
-Defined in: [src/engine/scene/GameObject.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L30)
+Defined in: [src/engine/core/GameObject.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L30)
 
 A node in the scene graph (ADR 0008). A lightweight handle to an internal entity; game code
 never sees the entity id. Handles become invalid once the node is destroyed (at the end of
@@ -16,7 +16,7 @@ the frame `destroy` was called in).
 get active(): boolean;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L103)
+Defined in: [src/engine/core/GameObject.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L103)
 
 The node's own active flag.
 
@@ -34,7 +34,7 @@ The node's own active flag.
 get activeInHierarchy(): boolean;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:107](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L107)
+Defined in: [src/engine/core/GameObject.ts:107](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L107)
 
 Active only if this node and all its ancestors are active.
 
@@ -52,7 +52,7 @@ Active only if this node and all its ancestors are active.
 get children(): GameObject[];
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:136](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L136)
+Defined in: [src/engine/core/GameObject.ts:136](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L136)
 
 ##### Returns
 
@@ -68,7 +68,7 @@ Defined in: [src/engine/scene/GameObject.ts:136](https://github.com/doughtnerd/T
 get id(): string;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L93)
+Defined in: [src/engine/core/GameObject.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L93)
 
 Stable id from scene data (empty for nodes created at runtime).
 
@@ -86,7 +86,7 @@ Stable id from scene data (empty for nodes created at runtime).
 get isComponentNode(): boolean;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:110](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L110)
+Defined in: [src/engine/core/GameObject.ts:110](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L110)
 
 True for component nodes: child nodes that host components on behalf of their parent (ADR 0009).
 
@@ -104,7 +104,7 @@ True for component nodes: child nodes that host components on behalf of their pa
 get isSceneNode(): boolean;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:112](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L112)
+Defined in: [src/engine/core/GameObject.ts:112](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L112)
 
 ##### Returns
 
@@ -120,7 +120,7 @@ Defined in: [src/engine/scene/GameObject.ts:112](https://github.com/doughtnerd/T
 get isValid(): boolean;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L84)
+Defined in: [src/engine/core/GameObject.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L84)
 
 False once the node has been destroyed.
 
@@ -138,7 +138,7 @@ False once the node has been destroyed.
 get name(): string;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L95)
+Defined in: [src/engine/core/GameObject.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L95)
 
 ##### Returns
 
@@ -150,7 +150,7 @@ Defined in: [src/engine/scene/GameObject.ts:95](https://github.com/doughtnerd/Tr
 set name(value): void;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L96)
+Defined in: [src/engine/core/GameObject.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L96)
 
 ##### Parameters
 
@@ -172,7 +172,7 @@ Defined in: [src/engine/scene/GameObject.ts:96](https://github.com/doughtnerd/Tr
 get parent(): GameObject | null;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:130](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L130)
+Defined in: [src/engine/core/GameObject.ts:130](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L130)
 
 ##### Returns
 
@@ -188,7 +188,7 @@ Defined in: [src/engine/scene/GameObject.ts:130](https://github.com/doughtnerd/T
 get scene(): GameObject | null;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:115](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L115)
+Defined in: [src/engine/core/GameObject.ts:115](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L115)
 
 The nearest ancestor scene node, or null for persistent nodes and the root (ADR 0016).
 
@@ -206,7 +206,7 @@ The nearest ancestor scene node, or null for persistent nodes and the root (ADR 
 get tags(): string[];
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L98)
+Defined in: [src/engine/core/GameObject.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L98)
 
 ##### Returns
 
@@ -218,7 +218,7 @@ Defined in: [src/engine/scene/GameObject.ts:98](https://github.com/doughtnerd/Tr
 set tags(value): void;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:99](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L99)
+Defined in: [src/engine/core/GameObject.ts:99](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L99)
 
 ##### Parameters
 
@@ -240,7 +240,7 @@ Defined in: [src/engine/scene/GameObject.ts:99](https://github.com/doughtnerd/Tr
 get transform(): Transform | null;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:125](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L125)
+Defined in: [src/engine/core/GameObject.ts:125](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L125)
 
 ##### Returns
 
@@ -254,7 +254,7 @@ Defined in: [src/engine/scene/GameObject.ts:125](https://github.com/doughtnerd/T
 addBehavior<T>(type, init?): T;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:171](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L171)
+Defined in: [src/engine/core/GameObject.ts:171](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L171)
 
 Attach a component to this node. `init` values that are another World's nodes or components
 throw (ADR 0032). A component registered for other Worlds (`@behavior(id, { worlds })`, ADR
@@ -291,7 +291,7 @@ doesn't find (see `_componentAllowedIn`). UI components (`UICanvas`, `UIPanel`, 
 addChildBehavior<T>(type, options?): T;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:183](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L183)
+Defined in: [src/engine/core/GameObject.ts:183](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L183)
 
 Attach a component on a new component node under this node (ADR 0009). The component's
 `owner` is this node; the component node has its own transform for offsets.
@@ -334,7 +334,7 @@ Attach a component on a new component node under this node (ADR 0009). The compo
 addComponent<T>(type, init?): T;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:247](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L247)
+Defined in: [src/engine/core/GameObject.ts:247](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L247)
 
 #### Type Parameters
 
@@ -364,7 +364,7 @@ Defined in: [src/engine/scene/GameObject.ts:247](https://github.com/doughtnerd/T
 addData<S>(def, init?): DataView<S>;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:255](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L255)
+Defined in: [src/engine/core/GameObject.ts:255](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L255)
 
 #### Type Parameters
 
@@ -394,7 +394,7 @@ Defined in: [src/engine/scene/GameObject.ts:255](https://github.com/doughtnerd/T
 find(path): GameObject | null;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:152](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L152)
+Defined in: [src/engine/core/GameObject.ts:152](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L152)
 
 Find a descendant by slash-separated name path, e.g. `"Weapon/Muzzle"`.
 
@@ -416,7 +416,7 @@ Find a descendant by slash-separated name path, e.g. `"Weapon/Muzzle"`.
 getBehavior<T>(type): T | null;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:194](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L194)
+Defined in: [src/engine/core/GameObject.ts:194](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L194)
 
 First component of `type` attached directly to this node.
 
@@ -444,7 +444,7 @@ First component of `type` attached directly to this node.
 getBehaviorInChildren<T>(type, includeInactive?): T | null;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:219](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L219)
+Defined in: [src/engine/core/GameObject.ts:219](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L219)
 
 First component of `type` on this node or any descendant (depth-first).
 
@@ -476,7 +476,7 @@ First component of `type` on this node or any descendant (depth-first).
 getBehaviorInComponents<T>(type): T | null;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:207](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L207)
+Defined in: [src/engine/core/GameObject.ts:207](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L207)
 
 Attached components plus those on this node's component-node children (ADR 0009).
 
@@ -504,7 +504,7 @@ Attached components plus those on this node's component-node children (ADR 0009)
 getBehaviorInParent<T>(type): T | null;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:232](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L232)
+Defined in: [src/engine/core/GameObject.ts:232](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L232)
 
 First component of `type` on this node or any ancestor.
 
@@ -532,7 +532,7 @@ First component of `type` on this node or any ancestor.
 getBehaviors<T>(type): T[];
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:201](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L201)
+Defined in: [src/engine/core/GameObject.ts:201](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L201)
 
 All components of `type` attached directly to this node.
 
@@ -560,7 +560,7 @@ All components of `type` attached directly to this node.
 getComponent<T>(type): T | null;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:248](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L248)
+Defined in: [src/engine/core/GameObject.ts:248](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L248)
 
 #### Type Parameters
 
@@ -586,7 +586,7 @@ Defined in: [src/engine/scene/GameObject.ts:248](https://github.com/doughtnerd/T
 getComponentInChildren<T>(type, includeInactive?): T | null;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:250](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L250)
+Defined in: [src/engine/core/GameObject.ts:250](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L250)
 
 #### Type Parameters
 
@@ -616,7 +616,7 @@ Defined in: [src/engine/scene/GameObject.ts:250](https://github.com/doughtnerd/T
 getComponentInParent<T>(type): T | null;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:251](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L251)
+Defined in: [src/engine/core/GameObject.ts:251](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L251)
 
 #### Type Parameters
 
@@ -642,7 +642,7 @@ Defined in: [src/engine/scene/GameObject.ts:251](https://github.com/doughtnerd/T
 getComponents<T>(type): T[];
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:249](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L249)
+Defined in: [src/engine/core/GameObject.ts:249](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L249)
 
 #### Type Parameters
 
@@ -668,7 +668,7 @@ Defined in: [src/engine/scene/GameObject.ts:249](https://github.com/doughtnerd/T
 getData<S>(def): DataView<S> | null;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:262](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L262)
+Defined in: [src/engine/core/GameObject.ts:262](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L262)
 
 #### Type Parameters
 
@@ -694,7 +694,7 @@ Defined in: [src/engine/scene/GameObject.ts:262](https://github.com/doughtnerd/T
 hasData(def): boolean;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:268](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L268)
+Defined in: [src/engine/core/GameObject.ts:268](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L268)
 
 #### Parameters
 
@@ -714,7 +714,7 @@ Defined in: [src/engine/scene/GameObject.ts:268](https://github.com/doughtnerd/T
 hasTag(tag): boolean;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L100)
+Defined in: [src/engine/core/GameObject.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L100)
 
 #### Parameters
 
@@ -734,7 +734,7 @@ Defined in: [src/engine/scene/GameObject.ts:100](https://github.com/doughtnerd/T
 removeBehavior(component): void;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:241](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L241)
+Defined in: [src/engine/core/GameObject.ts:241](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L241)
 
 Queue a component on this node for removal at the end of the frame.
 
@@ -756,7 +756,7 @@ Queue a component on this node for removal at the end of the frame.
 removeData(def): void;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:273](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L273)
+Defined in: [src/engine/core/GameObject.ts:273](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L273)
 
 #### Parameters
 
@@ -776,7 +776,7 @@ Defined in: [src/engine/scene/GameObject.ts:273](https://github.com/doughtnerd/T
 setActive(active): void;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:104](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L104)
+Defined in: [src/engine/core/GameObject.ts:104](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L104)
 
 #### Parameters
 
@@ -796,7 +796,7 @@ Defined in: [src/engine/scene/GameObject.ts:104](https://github.com/doughtnerd/T
 setParent(parent, options?): boolean;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:145](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L145)
+Defined in: [src/engine/core/GameObject.ts:145](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L145)
 
 Reparent. By default the world transform is kept. Returns false if it would create a cycle.
 Throws for a parent in another World (ADR 0032).
@@ -825,7 +825,7 @@ Throws for a parent in another World (ADR 0032).
 toString(): string;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:278](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L278)
+Defined in: [src/engine/core/GameObject.ts:278](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L278)
 
 #### Returns
 
@@ -839,7 +839,7 @@ Defined in: [src/engine/scene/GameObject.ts:278](https://github.com/doughtnerd/T
 static create(name?, options?): GameObject;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L44)
+Defined in: [src/engine/core/GameObject.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L44)
 
 Create an empty node: in the `parent`'s World when one is given, else in the current World
 (ADR 0032, 0034). Passing a parent is how code after an `await` stays in its own World.
@@ -872,7 +872,7 @@ Create an empty node: in the `parent`'s World when one is given, else in the cur
 static destroy(target): void;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L61)
+Defined in: [src/engine/core/GameObject.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L61)
 
 Queue a node (with its subtree) or a component for destruction at the end of the frame.
 
@@ -894,7 +894,7 @@ Queue a node (with its subtree) or a component for destruction at the end of the
 static findObjectOfType<T>(type): T | null;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L72)
+Defined in: [src/engine/core/GameObject.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L72)
 
 First active component of `type` in the active world.
 
@@ -922,7 +922,7 @@ First active component of `type` in the active world.
 static findObjectsOfType<T>(type): T[];
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:77](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L77)
+Defined in: [src/engine/core/GameObject.ts:77](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L77)
 
 All active components of `type` in the active world.
 
@@ -950,7 +950,7 @@ All active components of `type` in the active world.
 static instantiate(prefabPath, options?): GameObject;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L56)
+Defined in: [src/engine/core/GameObject.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L56)
 
 Instantiate a prefab file (a scene file with one root node, ADR 0013/0016) and return its
 root: in the `parent`'s World when one is given, else in the current World (ADR 0032, 0034).
@@ -979,7 +979,7 @@ awake/onEnable run before this returns; start runs next frame. In a behavior,
 static makePersistent(node): void;
 ```
 
-Defined in: [src/engine/scene/GameObject.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/GameObject.ts#L67)
+Defined in: [src/engine/core/GameObject.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/GameObject.ts#L67)
 
 Move a node directly under the World root so it survives scene loads (ADR 0016).
 

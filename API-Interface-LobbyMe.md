@@ -1,6 +1,6 @@
 # Interface: LobbyMe
 
-Defined in: [src/engine/net/lobby/protocol.ts:109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L109)
+Defined in: [src/engine/net/lobby/protocol.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L70)
 
 The player's place in their room, as `Lobby.me` shows it.
 
@@ -12,7 +12,7 @@ The player's place in their room, as `Lobby.me` shows it.
 readonly host: boolean;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:111](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L111)
+Defined in: [src/engine/net/lobby/protocol.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L72)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/engine/net/lobby/protocol.ts:111](https://github.com/doughtnerd
 readonly name: string;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:112](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L112)
+Defined in: [src/engine/net/lobby/protocol.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L73)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [src/engine/net/lobby/protocol.ts:112](https://github.com/doughtnerd
 readonly slot: number;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:110](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L110)
+Defined in: [src/engine/net/lobby/protocol.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L71)

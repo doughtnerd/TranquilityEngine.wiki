@@ -1,6 +1,6 @@
 # Interface: LobbyMember
 
-Defined in: [src/engine/net/lobby/protocol.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L78)
+Defined in: [src/engine/net/lobby/protocol.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L39)
 
 A room member.
 
@@ -12,7 +12,7 @@ A room member.
 readonly host: boolean;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:82](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L82)
+Defined in: [src/engine/net/lobby/protocol.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L43)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/engine/net/lobby/protocol.ts:82](https://github.com/doughtnerd/
 readonly name: string;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L80)
+Defined in: [src/engine/net/lobby/protocol.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L41)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/engine/net/lobby/protocol.ts:80](https://github.com/doughtnerd/
 readonly ready: boolean;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L81)
+Defined in: [src/engine/net/lobby/protocol.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L42)
 
 ***
 
@@ -42,4 +42,4 @@ Defined in: [src/engine/net/lobby/protocol.ts:81](https://github.com/doughtnerd/
 readonly slot: number;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:79](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L79)
+Defined in: [src/engine/net/lobby/protocol.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L40)

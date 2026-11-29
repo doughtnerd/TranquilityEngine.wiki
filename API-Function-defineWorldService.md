@@ -4,7 +4,7 @@
 function defineWorldService<T>(id): WorldServiceKey<T>;
 ```
 
-Defined in: [src/engine/core/worldServices.ts:364](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worldServices.ts#L364)
+Defined in: [src/engine/core/worldServices.ts:365](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worldServices.ts#L365)
 
 A typed key for the World service `id`, for code that uses another plugin's service when it's there:
 

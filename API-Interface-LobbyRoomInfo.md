@@ -1,6 +1,6 @@
 # Interface: LobbyRoomInfo
 
-Defined in: [src/engine/net/lobby/protocol.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L67)
+Defined in: [src/engine/net/lobby/protocol.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L28)
 
 A public room, as `Lobby.rooms` lists it.
 
@@ -12,7 +12,7 @@ A public room, as `Lobby.rooms` lists it.
 readonly code: string;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L68)
+Defined in: [src/engine/net/lobby/protocol.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L29)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/engine/net/lobby/protocol.ts:68](https://github.com/doughtnerd/
 readonly maxPlayers: number;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L72)
+Defined in: [src/engine/net/lobby/protocol.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L33)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/engine/net/lobby/protocol.ts:72](https://github.com/doughtnerd/
 readonly members: number;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L71)
+Defined in: [src/engine/net/lobby/protocol.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L32)
 
 How many members it has.
 
@@ -44,7 +44,7 @@ How many members it has.
 readonly name: string;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L69)
+Defined in: [src/engine/net/lobby/protocol.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L30)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/engine/net/lobby/protocol.ts:69](https://github.com/doughtnerd/
 readonly settings: Readonly<Record<string, string>>;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L74)
+Defined in: [src/engine/net/lobby/protocol.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L35)
 
 ***
 
@@ -64,4 +64,4 @@ Defined in: [src/engine/net/lobby/protocol.ts:74](https://github.com/doughtnerd/
 readonly state: LobbyRoomState;
 ```
 
-Defined in: [src/engine/net/lobby/protocol.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L73)
+Defined in: [src/engine/net/lobby/protocol.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/protocol.ts#L34)
