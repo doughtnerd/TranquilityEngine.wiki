@@ -1,6 +1,6 @@
 # Class: SkinnedMeshRenderer
 
-Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:14](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L14)
+Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:16](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L16)
 
 Base class for everything attached to a node: built-in engine components and user
 GameBehaviors (ADR 0007, 0009). Instances are created by the engine
@@ -9,6 +9,10 @@ GameBehaviors (ADR 0007, 0009). Instances are created by the engine
 ## Extends
 
 - [`Component`](API-Class-Component)
+
+## Implements
+
+- `LodMember`
 
 ## Constructors
 
@@ -34,7 +38,7 @@ new SkinnedMeshRenderer(): SkinnedMeshRenderer;
 boundsCenter: Vector3;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L32)
+Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L34)
 
 With `boundsMode: "fixed"`: the bounds' centre, relative to the node.
 
@@ -46,7 +50,7 @@ With `boundsMode: "fixed"`: the bounds' centre, relative to the node.
 boundsMode: SkinnedBoundsMode = "bones";
 ```
 
-Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L29)
+Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L31)
 
 How culling bounds are found: from the animated bones each frame, or the fixed box below.
 
@@ -58,7 +62,7 @@ How culling bounds are found: from the animated bones each frame, or the fixed b
 boundsSize: Vector3;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L35)
+Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L37)
 
 With `boundsMode: "fixed"`: the bounds' size.
 
@@ -70,9 +74,13 @@ With `boundsMode: "fixed"`: the bounds' size.
 castShadows: boolean = true;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L41)
+Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L43)
 
 Cast shadows from Lights with `castShadows` on.
+
+#### Implementation of
+
+`LodMember.castShadows`
 
 ***
 
@@ -82,7 +90,7 @@ Cast shadows from Lights with `castShadows` on.
 material: string = "";
 ```
 
-Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:20](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L20)
+Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L22)
 
 A material asset for the whole mesh. Empty: the model's own materials.
 
@@ -94,7 +102,7 @@ A material asset for the whole mesh. Empty: the model's own materials.
 materials: string[] = [];
 ```
 
-Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L23)
+Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L25)
 
 A material asset per material slot, drawn in place of `material` for that slot (as `MeshRenderer.materials`, ADR 0089).
 
@@ -106,7 +114,7 @@ A material asset per material slot, drawn in place of `material` for that slot (
 mesh: string = "";
 ```
 
-Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:17](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L17)
+Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L19)
 
 The skinned mesh (`asset:hero.glb#Body`).
 
@@ -118,9 +126,26 @@ The skinned mesh (`asset:hero.glb#Body`).
 morphWeights: number[] = [];
 ```
 
-Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L38)
+Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L40)
 
 Morph target weights, in the mesh's morph target order (0–1 each). Animated by `morph` tracks.
+
+***
+
+### occlusion
+
+```ts
+occlusion: OcclusionRole = "auto";
+```
+
+Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L56)
+
+Its part in occlusion culling (ADR 0543 §3). A skinned mesh is an occludee only: it is hidden when something covers
+it and never hides anything, whatever this says; "none" always draws it.
+
+#### Implementation of
+
+`LodMember.occlusion`
 
 ***
 
@@ -130,7 +155,7 @@ Morph target weights, in the mesh's morph target order (0–1 each). Animated by
 receiveShadows: boolean = true;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L44)
+Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L46)
 
 Show shadows cast onto it.
 
@@ -142,7 +167,7 @@ Show shadows cast onto it.
 skeleton: GameObject | null = null;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L26)
+Defined in: [src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/SkinnedMeshRenderer.ts#L28)
 
 The node with the `Skeleton` that deforms the mesh. Null: the nearest ancestor with one.
 
@@ -202,6 +227,10 @@ Unity-style alias for `node`.
 
 [`GameObject`](API-Class-GameObject)
 
+#### Implementation of
+
+`LodMember.gameObject`
+
 #### Inherited from
 
 [`Component`](API-Class-Component).[`gameObject`](API-Class-Component#gameobject)
@@ -223,6 +252,10 @@ True when enabled, the node is active in the hierarchy, and the node is in a loa
 ##### Returns
 
 `boolean`
+
+#### Implementation of
+
+`LodMember.isActiveAndEnabled`
 
 #### Inherited from
 

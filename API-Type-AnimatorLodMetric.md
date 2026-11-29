@@ -1,7 +1,7 @@
 # Type Alias: AnimatorLodMetric
 
 ```ts
-type AnimatorLodMetric = "off" | "distance" | "screenSize";
+type AnimatorLodMetric = "off" | "distance" | "screenSize" | "lodGroup";
 ```
 
 Defined in: [src/plugins/animation/runtime/types.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/types.ts#L30)

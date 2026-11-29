@@ -1,0 +1,9 @@
+# Type Alias: LodFade
+
+```ts
+type LodFade = "none" | "crossfade";
+```
+
+Defined in: [src/engine/render/components.ts:578](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L578)
+
+How an `LODGroup` changes level (ADR 0542 §4): at once, or with a dithered crossfade.

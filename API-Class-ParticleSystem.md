@@ -1,6 +1,6 @@
 # Class: ParticleSystem
 
-Defined in: [src/engine/render/components.ts:765](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L765)
+Defined in: [src/engine/render/components.ts:843](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L843)
 
 Plays a particle effect asset at its node (ADR 0057, 0060): a `*.particles.json` graph authored
 in the Particle Graph. Particles follow the World's time, so pausing time pauses them, and they
@@ -34,7 +34,7 @@ new ParticleSystem(): ParticleSystem;
 destroyOnFinish: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:784](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L784)
+Defined in: [src/engine/render/components.ts:862](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L862)
 
 Destroy the node once a non-looping effect has finished and its last particle is gone.
 
@@ -46,7 +46,7 @@ Destroy the node once a non-looping effect has finished and its last particle is
 effect: string = "";
 ```
 
-Defined in: [src/engine/render/components.ts:767](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L767)
+Defined in: [src/engine/render/components.ts:845](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L845)
 
 The particle effect asset (`asset:effects/sparks.particles.json`).
 
@@ -58,7 +58,7 @@ The particle effect asset (`asset:effects/sparks.particles.json`).
 embeddedEffect: Record<string, unknown> | null = null;
 ```
 
-Defined in: [src/engine/render/components.ts:772](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L772)
+Defined in: [src/engine/render/components.ts:850](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L850)
 
 #### Deprecated
 
@@ -73,7 +73,7 @@ Still played, when `effect` is empty, so scenes saved before then keep working.
 emissionScale: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:782](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L782)
+Defined in: [src/engine/render/components.ts:860](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L860)
 
 Multiplies emission rates, bursts and the particle limit.
 
@@ -85,7 +85,7 @@ Multiplies emission rates, bursts and the particle limit.
 material: string = "";
 ```
 
-Defined in: [src/engine/render/components.ts:802](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L802)
+Defined in: [src/engine/render/components.ts:880](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L880)
 
 With a `sortingLayer`: a 2D material asset (`"sprite-lit"`, the default when empty, or `"sprite-unlit"`) saying
 whether 2D lights light the particles. Their colours and textures stay their outputs'.
@@ -98,7 +98,7 @@ whether 2D lights light the particles. Their colours and textures stay their out
 orderInLayer: number = 0;
 ```
 
-Defined in: [src/engine/render/components.ts:797](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L797)
+Defined in: [src/engine/render/components.ts:875](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L875)
 
 With a `sortingLayer`: the order within it (higher draws on top), as a SpriteRenderer's.
 
@@ -110,7 +110,7 @@ With a `sortingLayer`: the order within it (higher draws on top), as a SpriteRen
 overrides: Record<string, ParticlePropertyValue> = {};
 ```
 
-Defined in: [src/engine/render/components.ts:774](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L774)
+Defined in: [src/engine/render/components.ts:852](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L852)
 
 This instance's values for the effect's exposed properties, by name (set them with `setProperty`).
 
@@ -122,7 +122,7 @@ This instance's values for the effect's exposed properties, by name (set them wi
 playOnAwake: boolean = true;
 ```
 
-Defined in: [src/engine/render/components.ts:776](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L776)
+Defined in: [src/engine/render/components.ts:854](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L854)
 
 Start playing when the node is created. Off: wait for `play()`.
 
@@ -134,7 +134,7 @@ Start playing when the node is created. Off: wait for `play()`.
 seed: number = 0;
 ```
 
-Defined in: [src/engine/render/components.ts:789](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L789)
+Defined in: [src/engine/render/components.ts:867](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L867)
 
 Random seed. 0 = a new random sequence every play; any other integer = the same particles every
 play and restart, for replays, tests and lockstep.
@@ -147,7 +147,7 @@ play and restart, for replays, tests and lockstep.
 sortingLayer: string = "";
 ```
 
-Defined in: [src/engine/render/components.ts:795](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L795)
+Defined in: [src/engine/render/components.ts:873](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L873)
 
 2D (ADR 0415): the sorting layer its particles draw on, among sprites and tiles, at `orderInLayer`; and with a lit
 2D `material`, lit by 2D lights like them (each output's flat light: no normal maps). Empty: drawn as 3D particles,
@@ -161,7 +161,7 @@ ordered by their outputs' render order.
 timeScale: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:778](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L778)
+Defined in: [src/engine/render/components.ts:856](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L856)
 
 Simulation speed (1 = normal), on top of the World's time scale.
 
@@ -173,7 +173,7 @@ Simulation speed (1 = normal), on top of the World's time scale.
 tint: Color = Color.white;
 ```
 
-Defined in: [src/engine/render/components.ts:780](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L780)
+Defined in: [src/engine/render/components.ts:858](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L858)
 
 Multiplies the particles' start colours.
 
@@ -269,7 +269,7 @@ True when enabled, the node is active in the hierarchy, and the node is in a loa
 get isAlive(): boolean;
 ```
 
-Defined in: [src/engine/render/components.ts:860](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L860)
+Defined in: [src/engine/render/components.ts:938](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L938)
 
 True while emitting or any particle is still alive.
 
@@ -287,7 +287,7 @@ True while emitting or any particle is still alive.
 get isPlaying(): boolean;
 ```
 
-Defined in: [src/engine/render/components.ts:855](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L855)
+Defined in: [src/engine/render/components.ts:933](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L933)
 
 True while emitting (not paused or stopped).
 
@@ -350,7 +350,7 @@ node when this component lives on a component node (ADR 0009).
 get particleCount(): number;
 ```
 
-Defined in: [src/engine/render/components.ts:870](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L870)
+Defined in: [src/engine/render/components.ts:948](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L948)
 
 Particles alive now, across every emitter.
 
@@ -368,7 +368,7 @@ Particles alive now, across every emitter.
 get playTime(): number;
 ```
 
-Defined in: [src/engine/render/components.ts:865](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L865)
+Defined in: [src/engine/render/components.ts:943](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L943)
 
 Seconds since the effect started (or restarted).
 
@@ -453,7 +453,7 @@ Throws for a World no Engine owns.
 clear(): void;
 ```
 
-Defined in: [src/engine/render/components.ts:830](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L830)
+Defined in: [src/engine/render/components.ts:908](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L908)
 
 Remove every particle, without stopping.
 
@@ -469,7 +469,7 @@ Remove every particle, without stopping.
 emit(count): void;
 ```
 
-Defined in: [src/engine/render/components.ts:835](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L835)
+Defined in: [src/engine/render/components.ts:913](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L913)
 
 Emit `count` particles at once from every emitter (sub-emitters aside).
 
@@ -493,7 +493,7 @@ getProperty(name):
   | undefined;
 ```
 
-Defined in: [src/engine/render/components.ts:845](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L845)
+Defined in: [src/engine/render/components.ts:923](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L923)
 
 This instance's value of an exposed property, or undefined if it uses the effect's own value.
 
@@ -549,7 +549,7 @@ World throws.
 pause(): void;
 ```
 
-Defined in: [src/engine/render/components.ts:815](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L815)
+Defined in: [src/engine/render/components.ts:893](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L893)
 
 Freeze the effect where it is; `play()` resumes it.
 
@@ -565,7 +565,7 @@ Freeze the effect where it is; `play()` resumes it.
 play(): void;
 ```
 
-Defined in: [src/engine/render/components.ts:810](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L810)
+Defined in: [src/engine/render/components.ts:888](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L888)
 
 Start, or resume after `pause()`.
 
@@ -581,7 +581,7 @@ Start, or resume after `pause()`.
 restart(): void;
 ```
 
-Defined in: [src/engine/render/components.ts:825](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L825)
+Defined in: [src/engine/render/components.ts:903](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L903)
 
 Start again from the beginning, removing the particles already out.
 
@@ -597,7 +597,7 @@ Start again from the beginning, removing the particles already out.
 sendEvent(name): void;
 ```
 
-Defined in: [src/engine/render/components.ts:850](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L850)
+Defined in: [src/engine/render/components.ts:928](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L928)
 
 Send a custom event (an Event node named `name` in the graph), which starts or stops the systems it's wired to.
 
@@ -619,7 +619,7 @@ Send a custom event (an Event node named `name` in the graph), which starts or s
 setProperty(name, value): void;
 ```
 
-Defined in: [src/engine/render/components.ts:840](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L840)
+Defined in: [src/engine/render/components.ts:918](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L918)
 
 Set one of the effect's exposed properties for this instance; it applies on the next frame.
 
@@ -645,7 +645,7 @@ Set one of the effect's exposed properties for this instance; it applies on the 
 stop(options?): void;
 ```
 
-Defined in: [src/engine/render/components.ts:820](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L820)
+Defined in: [src/engine/render/components.ts:898](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L898)
 
 Stop emitting. Particles already out live out their lives, unless `clear` removes them at once.
 

@@ -89,6 +89,43 @@ Defined in: [src/engine/core/graphics.ts:119](https://github.com/doughtnerd/Tran
 
 ***
 
+### lodBias
+
+```ts
+lodBias: number;
+```
+
+Defined in: [src/engine/core/graphics.ts:124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L124)
+
+Multiplies every `LODGroup`'s screen-relative height before its level is chosen (ADR 0542 §5; 0.1–5): above 1 keeps
+detail longer, below 1 drops it sooner.
+
+***
+
+### lodCrossfade
+
+```ts
+lodCrossfade: boolean;
+```
+
+Defined in: [src/engine/core/graphics.ts:128](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L128)
+
+Whether `LODGroup`s with `fade: "crossfade"` crossfade between levels (ADR 0542 §4); off, they switch at once.
+
+***
+
+### lodFirstLevel
+
+```ts
+lodFirstLevel: number;
+```
+
+Defined in: [src/engine/core/graphics.ts:126](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L126)
+
+The most detailed LOD level this tier draws (ADR 0542 §5; a whole number, 0–7): 1 never draws LOD0.
+
+***
+
 ### name
 
 ```ts
@@ -98,6 +135,42 @@ name: string;
 Defined in: [src/engine/core/graphics.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L83)
 
 Shown in menus and used to pick the tier (`Graphics.quality = "High"`). Unique.
+
+***
+
+### occluderBudget
+
+```ts
+occluderBudget: number;
+```
+
+Defined in: [src/engine/core/graphics.ts:132](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L132)
+
+Occluder triangles rasterised per view (ADR 0543 §5; a whole number, 0–200000).
+
+***
+
+### occlusionBuffer
+
+```ts
+occlusionBuffer: OcclusionBufferQuality;
+```
+
+Defined in: [src/engine/core/graphics.ts:130](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L130)
+
+The occlusion culling depth buffer (ADR 0543 §5): off, low (256×128) or high (320×180).
+
+***
+
+### occlusionViews
+
+```ts
+occlusionViews: number;
+```
+
+Defined in: [src/engine/core/graphics.ts:134](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L134)
+
+How many views per frame run occlusion culling (ADR 0543 §4; a whole number, 0–8): 1 is the main camera.
 
 ***
 

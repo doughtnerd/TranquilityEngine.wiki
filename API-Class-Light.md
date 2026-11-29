@@ -1,6 +1,6 @@
 # Class: Light
 
-Defined in: [src/engine/render/components.ts:561](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L561)
+Defined in: [src/engine/render/components.ts:639](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L639)
 
 A light (ADR 0043). Directional and spot lights shine along their node's +Z axis (like a
 Camera); point lights shine every way; ambient light lights everything evenly. Intensity is
@@ -35,7 +35,7 @@ new Light(): Light;
 castShadows: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:582](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L582)
+Defined in: [src/engine/render/components.ts:660](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L660)
 
 Directional, point and spot: cast shadows from meshes with `castShadows`. A directional
 light's shadows cover `shadowArea` metres around its node.
@@ -48,7 +48,7 @@ light's shadows cover `shadowArea` metres around its node.
 color: Color = Color.white;
 ```
 
-Defined in: [src/engine/render/components.ts:563](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L563)
+Defined in: [src/engine/render/components.ts:641](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L641)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/engine/render/components.ts:563](https://github.com/doughtnerd/
 intensity: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:564](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L564)
+Defined in: [src/engine/render/components.ts:642](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L642)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [src/engine/render/components.ts:564](https://github.com/doughtnerd/
 range: number = 10;
 ```
 
-Defined in: [src/engine/render/components.ts:566](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L566)
+Defined in: [src/engine/render/components.ts:644](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L644)
 
 Point and spot: how far the light reaches, in metres (0 = no limit).
 
@@ -80,7 +80,7 @@ Point and spot: how far the light reaches, in metres (0 = no limit).
 shadowArea: number = 20;
 ```
 
-Defined in: [src/engine/render/components.ts:583](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L583)
+Defined in: [src/engine/render/components.ts:661](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L661)
 
 ***
 
@@ -90,7 +90,7 @@ Defined in: [src/engine/render/components.ts:583](https://github.com/doughtnerd/
 spotAngle: number = 30;
 ```
 
-Defined in: [src/engine/render/components.ts:568](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L568)
+Defined in: [src/engine/render/components.ts:646](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L646)
 
 Spot: the cone's full angle in degrees.
 
@@ -102,7 +102,7 @@ Spot: the cone's full angle in degrees.
 spotSoftness: number = 0.2;
 ```
 
-Defined in: [src/engine/render/components.ts:570](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L570)
+Defined in: [src/engine/render/components.ts:648](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L648)
 
 Spot: how soft the cone's edge is, 0 (hard) to 1.
 
@@ -114,7 +114,7 @@ Spot: how soft the cone's edge is, 0 (hard) to 1.
 sun: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:577](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L577)
+Defined in: [src/engine/render/components.ts:655](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L655)
 
 Directional: this is the World's sun (ADR 0393), the light shader graphs' Main Light nodes read. Its rotation
 places a procedural sky's sun, which colours it (ADR 0539), unless a `Sky` component runs the time of day. Without one flagged, the brightest directional light is the sun; with several, the
@@ -128,7 +128,7 @@ brightest of them.
 type: LightType = "directional";
 ```
 
-Defined in: [src/engine/render/components.ts:562](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L562)
+Defined in: [src/engine/render/components.ts:640](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L640)
 
 ## Accessors
 

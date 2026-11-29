@@ -10,6 +10,6 @@ type MaterialPropertyValue =
   | string;
 ```
 
-Defined in: [src/engine/render/components.ts:550](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L550)
+Defined in: [src/engine/render/components.ts:628](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L628)
 
 A value for `MeshRenderer.setMaterialProperty`: a number, vector, colour, 2–4 numbers, or a texture's asset path.

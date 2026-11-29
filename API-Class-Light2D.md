@@ -1,6 +1,6 @@
 # Class: Light2D
 
-Defined in: [src/engine/render/components.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L55)
+Defined in: [src/engine/render/components.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L58)
 
 A 2D light (ADR 0399): lights the layered 2D draws (sprites, tiles, 2D decals, 2D lines, skinned sprites) whose
 material is Sprite Lit, on its target sorting layers, through one of the project's light blend styles. Global lights
@@ -36,7 +36,7 @@ new Light2D(): Light2D;
 blendStyle: string = "Multiply";
 ```
 
-Defined in: [src/engine/render/components.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L59)
+Defined in: [src/engine/render/components.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L62)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [src/engine/render/components.ts:59](https://github.com/doughtnerd/T
 color: Color = Color.white;
 ```
 
-Defined in: [src/engine/render/components.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L57)
+Defined in: [src/engine/render/components.ts:60](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L60)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [src/engine/render/components.ts:57](https://github.com/doughtnerd/T
 falloff: number = 0.5;
 ```
 
-Defined in: [src/engine/render/components.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L70)
+Defined in: [src/engine/render/components.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L73)
 
 Point: the falloff's shape, 0 (linear) to 1 (sharp, most light near the inner radius).
 
@@ -68,7 +68,7 @@ Point: the falloff's shape, 0 (linear) to 1 (sharp, most light near the inner ra
 falloffSize: number = 0.5;
 ```
 
-Defined in: [src/engine/render/components.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L74)
+Defined in: [src/engine/render/components.ts:77](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L77)
 
 Freeform: how far the light fades out past the polygon, in world units.
 
@@ -80,7 +80,7 @@ Freeform: how far the light fades out past the polygon, in world units.
 height: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L84)
+Defined in: [src/engine/render/components.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L87)
 
 With `normalMaps`: the light's height above the sprites' plane, in world units (low: grazing light).
 
@@ -92,7 +92,7 @@ With `normalMaps`: the light's height above the sprites' plane, in world units (
 innerAngle: number = 360;
 ```
 
-Defined in: [src/engine/render/components.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L66)
+Defined in: [src/engine/render/components.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L69)
 
 Point: the full-brightness cone's full angle in degrees, along the node's +Y (360: all round).
 
@@ -104,7 +104,7 @@ Point: the full-brightness cone's full angle in degrees, along the node's +Y (36
 innerRadius: number = 0;
 ```
 
-Defined in: [src/engine/render/components.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L62)
+Defined in: [src/engine/render/components.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L65)
 
 Point: full brightness inside this radius, in world units.
 
@@ -116,7 +116,7 @@ Point: full brightness inside this radius, in world units.
 intensity: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L58)
+Defined in: [src/engine/render/components.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L61)
 
 ***
 
@@ -126,7 +126,7 @@ Defined in: [src/engine/render/components.ts:58](https://github.com/doughtnerd/T
 normalMaps: Light2DNormals = "off";
 ```
 
-Defined in: [src/engine/render/components.ts:82](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L82)
+Defined in: [src/engine/render/components.ts:85](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L85)
 
 How it lights lit sprites' normal maps (their sidecar's `normalMap`, ADR 0414). Off: flat. Fast: by the direction of
 its layer batch's lights, averaged. Accurate (ADR 0415): per light, for point lights on tiers that allow it (high);
@@ -140,7 +140,7 @@ elsewhere as fast.
 outerAngle: number = 360;
 ```
 
-Defined in: [src/engine/render/components.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L68)
+Defined in: [src/engine/render/components.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L71)
 
 Point: the cone's full angle in degrees, past which there's no light (360: all round).
 
@@ -152,7 +152,7 @@ Point: the cone's full angle in degrees, past which there's no light (360: all r
 outerRadius: number = 3;
 ```
 
-Defined in: [src/engine/render/components.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L64)
+Defined in: [src/engine/render/components.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L67)
 
 Point: no light past this radius, in world units.
 
@@ -164,7 +164,7 @@ Point: no light past this radius, in world units.
 overlap: Light2DOverlap = "additive";
 ```
 
-Defined in: [src/engine/render/components.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L89)
+Defined in: [src/engine/render/components.ts:92](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L92)
 
 How it meets the lights below it (ADR 0415): added to them, or blended over them by its own falloff (an alpha blend
 light replaces what's under its core). Lights in a texture draw additive first, then alpha blend in scene order.
@@ -177,7 +177,7 @@ light replaces what's under its core). Lights in a texture draw additive first, 
 shadowMask: string[] = [];
 ```
 
-Defined in: [src/engine/render/components.ts:99](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L99)
+Defined in: [src/engine/render/components.ts:102](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L102)
 
 ***
 
@@ -187,7 +187,7 @@ Defined in: [src/engine/render/components.ts:99](https://github.com/doughtnerd/T
 shadows: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L96)
+Defined in: [src/engine/render/components.ts:99](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L99)
 
 Shadows from ShadowCaster2Ds (ADR 0413).
 
@@ -199,7 +199,7 @@ Shadows from ShadowCaster2Ds (ADR 0413).
 shadowSoftness: number = 0.3;
 ```
 
-Defined in: [src/engine/render/components.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L101)
+Defined in: [src/engine/render/components.ts:104](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L104)
 
 How soft its shadows' edges are, 0 (hard) to 1, on qualities with soft shadows (ADR 0400).
 
@@ -211,7 +211,7 @@ How soft its shadows' edges are, 0 (hard) to 1, on qualities with soft shadows (
 shadowStrength: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L98)
+Defined in: [src/engine/render/components.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L101)
 
 How dark its shadows are, 0 (none) to 1 (no light).
 
@@ -223,7 +223,7 @@ How dark its shadows are, 0 (none) to 1 (no light).
 shape: Vector2[];
 ```
 
-Defined in: [src/engine/render/components.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L72)
+Defined in: [src/engine/render/components.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L75)
 
 Freeform: the lit polygon, in the node's local XY.
 
@@ -235,7 +235,7 @@ Freeform: the lit polygon, in the node's local XY.
 sprite: string = "";
 ```
 
-Defined in: [src/engine/render/components.ts:76](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L76)
+Defined in: [src/engine/render/components.ts:79](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L79)
 
 Sprite: the sprite whose colour and alpha shape the light, at its size (like a SpriteRenderer's).
 
@@ -247,7 +247,7 @@ Sprite: the sprite whose colour and alpha shape the light, at its size (like a S
 targetSortingLayers: string[] = [];
 ```
 
-Defined in: [src/engine/render/components.ts:60](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L60)
+Defined in: [src/engine/render/components.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L63)
 
 ***
 
@@ -257,7 +257,7 @@ Defined in: [src/engine/render/components.ts:60](https://github.com/doughtnerd/T
 type: Light2DType = "point";
 ```
 
-Defined in: [src/engine/render/components.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L56)
+Defined in: [src/engine/render/components.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L59)
 
 ***
 
@@ -267,7 +267,7 @@ Defined in: [src/engine/render/components.ts:56](https://github.com/doughtnerd/T
 volumeIntensity: number = 0;
 ```
 
-Defined in: [src/engine/render/components.ts:94](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L94)
+Defined in: [src/engine/render/components.ts:97](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L97)
 
 A visible glow of the light itself (ADR 0415; 0: none): its shape drawn additively over its target layers' sprites,
 at this share of its intensity. Not for global lights; unshadowed.
@@ -513,7 +513,7 @@ static sampleAt(
 ): Color;
 ```
 
-Defined in: [src/engine/render/components.ts:109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L109)
+Defined in: [src/engine/render/components.ts:112](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L112)
 
 The light the current World's 2D lights give at `point` (world units) on sorting layer `sortingLayer`, through blend
 style `blendStyle` (default the first), as linear RGB: every enabled light's colour × intensity × falloff, shadows

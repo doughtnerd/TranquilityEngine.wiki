@@ -1,6 +1,6 @@
 # Interface: GraphicsSettings
 
-Defined in: [src/engine/core/graphics.ts:122](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L122)
+Defined in: [src/engine/core/graphics.ts:141](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L141)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/core/graphics.ts:122](https://github.com/doughtnerd/Tran
 autoDetect: boolean;
 ```
 
-Defined in: [src/engine/core/graphics.ts:128](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L128)
+Defined in: [src/engine/core/graphics.ts:147](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L147)
 
 Pick the tier from the GPU on first run, and step down if the frame rate falls short (ADR 0055).
 
@@ -22,7 +22,7 @@ Pick the tier from the GPU on first run, and step down if the frame rate falls s
 defaultTier: string;
 ```
 
-Defined in: [src/engine/core/graphics.ts:126](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L126)
+Defined in: [src/engine/core/graphics.ts:145](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L145)
 
 The tier used until the player picks one.
 
@@ -34,7 +34,7 @@ The tier used until the player picks one.
 platformDefaults?: Partial<Record<Platform, string>>;
 ```
 
-Defined in: [src/engine/core/graphics.ts:132](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L132)
+Defined in: [src/engine/core/graphics.ts:151](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L151)
 
 Per-platform default tiers (ADR 0050): used instead of `defaultTier` on that platform, until the player picks one. Absent when none is set.
 
@@ -46,7 +46,7 @@ Per-platform default tiers (ADR 0050): used instead of `defaultTier` on that pla
 targetFrameRate: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:130](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L130)
+Defined in: [src/engine/core/graphics.ts:149](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L149)
 
 The frame rate automatic detection aims for (20–240).
 
@@ -58,6 +58,6 @@ The frame rate automatic detection aims for (20–240).
 tiers: QualityTier[];
 ```
 
-Defined in: [src/engine/core/graphics.ts:124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L124)
+Defined in: [src/engine/core/graphics.ts:143](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L143)
 
 From lowest to highest. At least one.
