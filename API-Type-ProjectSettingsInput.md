@@ -1,17 +1,7 @@
 # Type Alias: ProjectSettingsInput
 
 ```ts
-type ProjectSettingsInput = { [K in Exclude<keyof ProjectSettings, "audio">]?: ProjectSettings[K] extends object[] | string[] ? ProjectSettings[K] : ProjectSettings[K] extends object ? Partial<ProjectSettings[K]> : ProjectSettings[K] } & object;
+type ProjectSettingsInput = { [K in Exclude<keyof ProjectSettings, keyof ProjectSettingsInputForms>]?: ProjectSettings[K] extends object[] | string[] ? ProjectSettings[K] : ProjectSettings[K] extends object ? Partial<ProjectSettings[K]> : ProjectSettings[K] } & { [K in keyof ProjectSettingsInputForms]?: ProjectSettingsInputForms[K] };
 ```
 
-Defined in: [src/engine/core/settings.ts:144](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L144)
-
-## Type Declaration
-
-### audio?
-
-```ts
-audio?: Record<string, unknown>;
-```
-
-The runtime's audio settings: `audio.json`'s runtime view, which hosts set with `projectWithAudio` (ADR 0344; a `project.json` `audio` section is refused there). Read leniently by `parseAudioSettings`; bad entries are reported, not fatal.
+Defined in: [src/engine/core/settings.ts:139](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L139)

@@ -1,6 +1,6 @@
 # Interface: LightBlendStyle
 
-Defined in: [src/engine/render/lights2D/settings.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/lights2D/settings.ts#L25)
+Defined in: [src/engine/render/lights2D/settings.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/lights2D/settings.ts#L26)
 
 One light blend style (URP's: a multiplicative and an additive weight, and a mask channel).
 
@@ -12,7 +12,7 @@ One light blend style (URP's: a multiplicative and an additive weight, and a mas
 add: number;
 ```
 
-Defined in: [src/engine/render/lights2D/settings.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/lights2D/settings.ts#L31)
+Defined in: [src/engine/render/lights2D/settings.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/lights2D/settings.ts#L32)
 
 How much the light adds to it (0–4).
 
@@ -24,7 +24,7 @@ How much the light adds to it (0–4).
 mask: BlendStyleMask;
 ```
 
-Defined in: [src/engine/render/lights2D/settings.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/lights2D/settings.ts#L27)
+Defined in: [src/engine/render/lights2D/settings.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/lights2D/settings.ts#L28)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/engine/render/lights2D/settings.ts:27](https://github.com/dough
 multiply: number;
 ```
 
-Defined in: [src/engine/render/lights2D/settings.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/lights2D/settings.ts#L29)
+Defined in: [src/engine/render/lights2D/settings.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/lights2D/settings.ts#L30)
 
 How much the light multiplies the sprite's colour (0–4).
 
@@ -46,4 +46,4 @@ How much the light multiplies the sprite's colour (0–4).
 name: string;
 ```
 
-Defined in: [src/engine/render/lights2D/settings.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/lights2D/settings.ts#L26)
+Defined in: [src/engine/render/lights2D/settings.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/lights2D/settings.ts#L27)

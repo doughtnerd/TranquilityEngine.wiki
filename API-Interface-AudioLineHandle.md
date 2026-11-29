@@ -72,7 +72,7 @@ The language actually heard (after fallback); null when nothing plays (subtitle-
 readonly music: MusicHandle | undefined;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L44)
+Defined in: [src/engine/core/musicEvents.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L45)
 
 The music state; undefined unless the event's root is a segment, playlist or musicSwitch.
 
@@ -88,7 +88,7 @@ The music state; undefined unless the event's root is a segment, playlist or mus
 readonly occlusion: number;
 ```
 
-Defined in: [src/plugins/audio/runtime/backend.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L62)
+Defined in: [src/plugins/audio/runtime/backend.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L63)
 
 ADR 0162 §1.1: the smoothed dry occlusion gain (1 open, lower as walls muffle it), read from the main-thread mirror.
 
@@ -104,7 +104,7 @@ ADR 0162 §1.1: the smoothed dry occlusion gain (1 open, lower as walls muffle i
 readonly panner: AudioPanner | null;
 ```
 
-Defined in: [src/plugins/audio/runtime/backend.ts:60](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L60)
+Defined in: [src/plugins/audio/runtime/backend.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L61)
 
 ADR 0162 §1.1: the panner the sound uses ("flat", "equalPower", "hrtf", "bed" or "ambisonic"), read from the main-thread mirror; null once it has ended.
 
@@ -132,7 +132,7 @@ ADR 0355 §5: the event's path that matched; null for `Audio.line`.
 readonly paused: boolean;
 ```
 
-Defined in: [src/plugins/audio/runtime/backend.ts:269](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L269)
+Defined in: [src/plugins/audio/runtime/backend.ts:270](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L270)
 
 ADR 0362 §1: true from `pause()` until `resume()` or `stop()`.
 
@@ -148,7 +148,7 @@ ADR 0362 §1: true from `pause()` until `resume()` or `stop()`.
 readonly playing: boolean;
 ```
 
-Defined in: [src/plugins/audio/runtime/backend.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L52)
+Defined in: [src/plugins/audio/runtime/backend.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L53)
 
 True from the call to `playOneShot` until the sound ends or is stopped. Virtual, bus-muted, locked and waiting-for-data sounds are playing (they exist and keep time). Stolen and failed sounds are not. Natural ends are seen up to one frame late.
 
@@ -164,7 +164,7 @@ True from the call to `playOneShot` until the sound ends or is stopped. Virtual,
 position: Vec3Like | null;
 ```
 
-Defined in: [src/plugins/audio/runtime/backend.ts:247](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L247)
+Defined in: [src/plugins/audio/runtime/backend.ts:248](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L248)
 
 Where a spatial playlist plays; set it to move it. Null for a flat one.
 
@@ -180,7 +180,7 @@ Where a spatial playlist plays; set it to move it. Null for a flat one.
 readonly reason: AudioReason | null;
 ```
 
-Defined in: [src/plugins/audio/runtime/backend.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L54)
+Defined in: [src/plugins/audio/runtime/backend.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L55)
 
 Why it isn't audible (while `playing`) or why it ended early ("stolen", "failed"); null when audible, or finished or stopped normally.
 
@@ -230,7 +230,7 @@ The subtitle in the subtitle language, read live; null without one.
 fade(to, seconds): void;
 ```
 
-Defined in: [src/plugins/audio/runtime/backend.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L58)
+Defined in: [src/plugins/audio/runtime/backend.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L59)
 
 Ease this sound's own gain multiplier to `to` (linear, 0..4) over `seconds` (0 = at once).
 
@@ -260,7 +260,7 @@ Ease this sound's own gain multiplier to `to` (linear, 0..4) over `seconds` (0 =
 getParameter(name): string | number | undefined;
 ```
 
-Defined in: [src/plugins/audio/runtime/backend.ts:245](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L245)
+Defined in: [src/plugins/audio/runtime/backend.ts:246](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L246)
 
 One of the playlist's parameters, else a global one; undefined if neither.
 
@@ -286,7 +286,7 @@ One of the playlist's parameters, else a global one; undefined if neither.
 onMarker(type, fn): () => void;
 ```
 
-Defined in: [src/plugins/audio/runtime/backend.ts:258](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L258)
+Defined in: [src/plugins/audio/runtime/backend.ts:259](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L259)
 
 Call `fn` each time a Cue, Exit or Hit marker of a playing sample, or a sequence's `cue` or `exit` marker, passes.
 Returns an unsubscribe function. Markers are found on main from the planned playhead or voice position and reported on
@@ -318,7 +318,7 @@ the first frame whose heard clock has passed them (`e.time` is the exact heard t
 onMusic(kind, fn): () => void;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L49)
+Defined in: [src/engine/core/musicEvents.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L50)
 
 Subscribe to beat, bar or cue events of this music instance, for scripts that `Audio.play` music with no node (M4c;
 owner decision 3). Returns an unsubscribe function. A non-music handle returns a no-op function.
@@ -349,7 +349,7 @@ owner decision 3). Returns an unsubscribe function. A non-music handle returns a
 pause(): void;
 ```
 
-Defined in: [src/plugins/audio/runtime/backend.ts:265](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L265)
+Defined in: [src/plugins/audio/runtime/backend.ts:266](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L266)
 
 ADR 0362 §1: hold the playback where it is: its voices, timers, sequence clock and pending picks wait, and `resume()`
 continues it from that same position (the musical clock, markers and beat callbacks hold too). Pausing a paused
@@ -372,7 +372,7 @@ while paused take effect when it resumes.
 release(): void;
 ```
 
-Defined in: [src/plugins/audio/runtime/backend.ts:252](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L252)
+Defined in: [src/plugins/audio/runtime/backend.ts:253](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L253)
 
 Key-off: held loops end by their exit settings, a Blend's envelope releases, a continuous Queue stops picking; the
 instance ends when its voices do (an `untilStopped` playlist too). A no-op without any of those.
@@ -393,7 +393,7 @@ instance ends when its voices do (an `untilStopped` playlist too). A no-op witho
 resume(): void;
 ```
 
-Defined in: [src/plugins/audio/runtime/backend.ts:267](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L267)
+Defined in: [src/plugins/audio/runtime/backend.ts:268](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L268)
 
 ADR 0362 §1: continue a paused playback from where it held. A no-op when it isn't paused.
 
@@ -413,7 +413,7 @@ ADR 0362 §1: continue a paused playback from where it held. A no-op when it isn
 setParameter(name, value): void;
 ```
 
-Defined in: [src/plugins/audio/runtime/backend.ts:243](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L243)
+Defined in: [src/plugins/audio/runtime/backend.ts:244](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L244)
 
 Set one of the playlist's own parameters (labelled ones by label). Unknown names warn once.
 
@@ -443,7 +443,7 @@ Set one of the playlist's own parameters (labelled ones by label). Unknown names
 stop(fadeSeconds?): void;
 ```
 
-Defined in: [src/plugins/audio/runtime/backend.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L56)
+Defined in: [src/plugins/audio/runtime/backend.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L57)
 
 Stop now, or fade to silence over `fadeSeconds` (default 0) and stop. A second call is a no-op.
 
@@ -469,7 +469,7 @@ Stop now, or fade to silence over `fadeSeconds` (default 0) and stop. A second c
 trigger(name): boolean;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L54)
+Defined in: [src/engine/core/musicEvents.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L55)
 
 Fire the stinger whose `trigger` is `name`. True when accepted; false when unknown, dropped by `dontRepeat` or
 `ifTooLate: "skip"`, or the pool refused it (the debug rows say which).

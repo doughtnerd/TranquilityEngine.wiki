@@ -1,6 +1,6 @@
 # Interface: MusicEventHandle
 
-Defined in: [src/engine/audio/musicTypes.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L40)
+Defined in: [src/engine/core/musicEvents.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L41)
 
 The part of a playing event's handle that music callbacks carry (§1.2). The audio plugin's `AudioEventHandle`
 extends this; the engine names only this shape so it never imports the plugin.
@@ -17,7 +17,7 @@ extends this; the engine names only this shape so it never imports the plugin.
 readonly music: MusicHandle | undefined;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L44)
+Defined in: [src/engine/core/musicEvents.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L45)
 
 The music state; undefined unless the event's root is a segment, playlist or musicSwitch.
 
@@ -29,7 +29,7 @@ The music state; undefined unless the event's root is a segment, playlist or mus
 readonly playing: boolean;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L42)
+Defined in: [src/engine/core/musicEvents.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L43)
 
 True until the instance ends or is stopped.
 
@@ -41,7 +41,7 @@ True until the instance ends or is stopped.
 onMusic(kind, fn): () => void;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L49)
+Defined in: [src/engine/core/musicEvents.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L50)
 
 Subscribe to beat, bar or cue events of this music instance, for scripts that `Audio.play` music with no node (M4c;
 owner decision 3). Returns an unsubscribe function. A non-music handle returns a no-op function.
@@ -68,7 +68,7 @@ owner decision 3). Returns an unsubscribe function. A non-music handle returns a
 trigger(name): boolean;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L54)
+Defined in: [src/engine/core/musicEvents.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L55)
 
 Fire the stinger whose `trigger` is `name`. True when accepted; false when unknown, dropped by `dontRepeat` or
 `ifTooLate: "skip"`, or the pool refused it (the debug rows say which).

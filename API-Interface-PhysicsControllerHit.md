@@ -1,6 +1,6 @@
 # Interface: PhysicsControllerHit
 
-Defined in: [src/engine/core/Component.ts:142](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L142)
+Defined in: [src/engine/core/Component.ts:147](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L147)
 
 What both character controllers' hits have (`ControllerColliderHit2D` and `ControllerColliderHit` have more).
 
@@ -12,7 +12,7 @@ What both character controllers' hits have (`ControllerColliderHit2D` and `Contr
 readonly collider: Component;
 ```
 
-Defined in: [src/engine/core/Component.ts:144](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L144)
+Defined in: [src/engine/core/Component.ts:149](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L149)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/engine/core/Component.ts:144](https://github.com/doughtnerd/Tra
 readonly controller: Component;
 ```
 
-Defined in: [src/engine/core/Component.ts:143](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L143)
+Defined in: [src/engine/core/Component.ts:148](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L148)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/engine/core/Component.ts:143](https://github.com/doughtnerd/Tra
 readonly gameObject: GameObject;
 ```
 
-Defined in: [src/engine/core/Component.ts:145](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L145)
+Defined in: [src/engine/core/Component.ts:150](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L150)
 
 ***
 
@@ -42,4 +42,4 @@ Defined in: [src/engine/core/Component.ts:145](https://github.com/doughtnerd/Tra
 readonly rigidbody: Component | null;
 ```
 
-Defined in: [src/engine/core/Component.ts:146](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L146)
+Defined in: [src/engine/core/Component.ts:151](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L151)

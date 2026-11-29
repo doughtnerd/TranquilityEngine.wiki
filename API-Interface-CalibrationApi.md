@@ -1,6 +1,6 @@
 # Interface: CalibrationApi
 
-Defined in: [src/engine/audio/musicTypes.ts:146](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L146)
+Defined in: [src/engine/audio/musicTypes.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L26)
 
 The `Calibration` namespace (§1.5): `fromTaps` over raw `MusicPositionAt.offset` values in seconds.
 
@@ -12,7 +12,7 @@ The `Calibration` namespace (§1.5): `fromTaps` over raw `MusicPositionAt.offset
 fromTaps(offsets, options?): CalibrationResult;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:147](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L147)
+Defined in: [src/engine/audio/musicTypes.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L27)
 
 #### Parameters
 

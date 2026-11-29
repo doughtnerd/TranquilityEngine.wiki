@@ -1,6 +1,6 @@
 # Interface: LifecycleHooks
 
-Defined in: [src/engine/core/Component.ts:150](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L150)
+Defined in: [src/engine/core/Component.ts:155](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L155)
 
 Lifecycle hooks a GameBehavior may implement (ADR 0007). All are optional.
 
@@ -16,7 +16,7 @@ Lifecycle hooks a GameBehavior may implement (ADR 0007). All are optional.
 awake?(): void | Promise<void>;
 ```
 
-Defined in: [src/engine/core/Component.ts:151](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L151)
+Defined in: [src/engine/core/Component.ts:156](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L156)
 
 #### Returns
 
@@ -30,7 +30,7 @@ Defined in: [src/engine/core/Component.ts:151](https://github.com/doughtnerd/Tra
 fixedUpdate?(): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:154](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L154)
+Defined in: [src/engine/core/Component.ts:159](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L159)
 
 #### Returns
 
@@ -44,7 +44,7 @@ Defined in: [src/engine/core/Component.ts:154](https://github.com/doughtnerd/Tra
 lateUpdate?(): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:156](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L156)
+Defined in: [src/engine/core/Component.ts:161](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L161)
 
 #### Returns
 
@@ -58,7 +58,7 @@ Defined in: [src/engine/core/Component.ts:156](https://github.com/doughtnerd/Tra
 onAudioMarker?(e): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:197](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L197)
+Defined in: [src/engine/core/Component.ts:202](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L202)
 
 A marker passing in the playlist an `AudioSource` on this node plays (ADR 0343): the Cue, Exit and Hit markers of its
 samples and its sequences' `cue` and `exit` markers, every type (`e.type` says which), delivered by the audio system
@@ -84,7 +84,7 @@ reach `onMusicBeat`/`onMusicBar` from there too. Defining the hook is the subscr
 onCollisionEnter?(collision): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:168](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L168)
+Defined in: [src/engine/core/Component.ts:173](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L173)
 
 A Collision2D in 2D physics, a Collision in 3D physics: annotate the parameter with the one your game uses.
 
@@ -106,7 +106,7 @@ A Collision2D in 2D physics, a Collision in 3D physics: annotate the parameter w
 onCollisionExit?(collision): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:171](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L171)
+Defined in: [src/engine/core/Component.ts:176](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L176)
 
 #### Parameters
 
@@ -126,7 +126,7 @@ Defined in: [src/engine/core/Component.ts:171](https://github.com/doughtnerd/Tra
 onCollisionStay?(collision): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:170](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L170)
+Defined in: [src/engine/core/Component.ts:175](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L175)
 
 Every fixed step after onCollisionEnter while the two still touch (ADR 0093).
 
@@ -148,7 +148,7 @@ Every fixed step after onCollisionEnter while the two still touch (ADR 0093).
 onControllerColliderHit?(hit): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:175](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L175)
+Defined in: [src/engine/core/Component.ts:180](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L180)
 
 A CharacterController or CharacterController2D on this node ran into a collider during `move` (ADR 0091): a ControllerColliderHit or ControllerColliderHit2D.
 
@@ -170,7 +170,7 @@ A CharacterController or CharacterController2D on this node ran into a collider 
 onDestroy?(): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:158](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L158)
+Defined in: [src/engine/core/Component.ts:163](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L163)
 
 #### Returns
 
@@ -184,7 +184,7 @@ Defined in: [src/engine/core/Component.ts:158](https://github.com/doughtnerd/Tra
 onDisable?(): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:157](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L157)
+Defined in: [src/engine/core/Component.ts:162](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L162)
 
 #### Returns
 
@@ -198,7 +198,7 @@ Defined in: [src/engine/core/Component.ts:157](https://github.com/doughtnerd/Tra
 onEnable?(): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:152](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L152)
+Defined in: [src/engine/core/Component.ts:157](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L157)
 
 #### Returns
 
@@ -216,7 +216,7 @@ onJointBreak?(
 ): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:173](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L173)
+Defined in: [src/engine/core/Component.ts:178](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L178)
 
 A Joint or Joint2D on this node broke (its `breakForce` or `breakTorque` was exceeded); it is destroyed after this (ADR 0092).
 
@@ -246,7 +246,7 @@ A Joint or Joint2D on this node broke (its `breakForce` or `breakTorque` was exc
 onMusicBar?(e): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:184](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L184)
+Defined in: [src/engine/core/Component.ts:189](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L189)
 
 The first beat of each bar of that music (`e.beat` is 1), delivered as `onMusicBeat` is.
 
@@ -268,7 +268,7 @@ The first beat of each bar of that music (`e.beat` is 1), delivered as `onMusicB
 onMusicBeat?(e): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:182](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L182)
+Defined in: [src/engine/core/Component.ts:187](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L187)
 
 A beat of the playlist an `AudioSource` on this node plays, when its playing entry has a tempo (a Sequence with a
 tempo, or a sample with one): delivered by the audio system (late update) on the first frame whose heard clock has
@@ -293,7 +293,7 @@ Defining the hook is the subscription. `e` is reused: read it during the call, d
 onMusicCue?(e): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:189](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L189)
+Defined in: [src/engine/core/Component.ts:194](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L194)
 
 A cue of ADR 0166's music events. Playlists report cues as markers (`onAudioMarker`), so it isn't called for them
 (ADR 0343); kept so old scripts still compile.
@@ -316,7 +316,7 @@ A cue of ADR 0166's music events. Playlists report cues as markers (`onAudioMark
 onTriggerEnter?(other): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:163](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L163)
+Defined in: [src/engine/core/Component.ts:168](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L168)
 
 The other collider: a Collider2D in 2D physics, a Collider in 3D physics (the physics plugins, ADR
 0135). Annotate the parameter with the one your game uses: `onTriggerEnter(other: Collider2D)`.
@@ -339,7 +339,7 @@ The other collider: a Collider2D in 2D physics, a Collider in 3D physics (the ph
 onTriggerExit?(other): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:166](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L166)
+Defined in: [src/engine/core/Component.ts:171](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L171)
 
 #### Parameters
 
@@ -359,7 +359,7 @@ Defined in: [src/engine/core/Component.ts:166](https://github.com/doughtnerd/Tra
 onTriggerStay?(other): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:165](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L165)
+Defined in: [src/engine/core/Component.ts:170](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L170)
 
 Every fixed step after onTriggerEnter while the two still overlap (ADR 0093).
 
@@ -381,7 +381,7 @@ Every fixed step after onTriggerEnter while the two still overlap (ADR 0093).
 start?(): void | Promise<void>;
 ```
 
-Defined in: [src/engine/core/Component.ts:153](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L153)
+Defined in: [src/engine/core/Component.ts:158](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L158)
 
 #### Returns
 
@@ -395,7 +395,7 @@ Defined in: [src/engine/core/Component.ts:153](https://github.com/doughtnerd/Tra
 update?(): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:155](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L155)
+Defined in: [src/engine/core/Component.ts:160](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L160)
 
 #### Returns
 

@@ -1,6 +1,6 @@
 # Interface: PhysicsCollision
 
-Defined in: [src/engine/core/Component.ts:131](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L131)
+Defined in: [src/engine/core/Component.ts:136](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L136)
 
 What both physics plugins' collision hooks receive (`Collision2D` and `Collision` have these and more).
 Core names only the shared shape: physics lives in plugins (ADR 0135).
@@ -13,7 +13,7 @@ Core names only the shared shape: physics lives in plugins (ADR 0135).
 readonly collider: Component;
 ```
 
-Defined in: [src/engine/core/Component.ts:133](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L133)
+Defined in: [src/engine/core/Component.ts:138](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L138)
 
 The other collider.
 
@@ -25,7 +25,7 @@ The other collider.
 readonly gameObject: GameObject;
 ```
 
-Defined in: [src/engine/core/Component.ts:137](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L137)
+Defined in: [src/engine/core/Component.ts:142](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L142)
 
 The other collider's owner node.
 
@@ -37,7 +37,7 @@ The other collider's owner node.
 readonly otherCollider: Component;
 ```
 
-Defined in: [src/engine/core/Component.ts:135](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L135)
+Defined in: [src/engine/core/Component.ts:140](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L140)
 
 This side's collider.
 
@@ -49,4 +49,4 @@ This side's collider.
 readonly rigidbody: Component | null;
 ```
 
-Defined in: [src/engine/core/Component.ts:138](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L138)
+Defined in: [src/engine/core/Component.ts:143](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L143)

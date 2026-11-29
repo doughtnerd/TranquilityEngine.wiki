@@ -20,7 +20,7 @@ type AudioReason =
   | "unavailable";
 ```
 
-Defined in: [src/plugins/audio/runtime/backend.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L40)
+Defined in: [src/plugins/audio/runtime/backend.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/backend.ts#L41)
 
 Why a sound isn't audible right now; null while it is (api-and-models §1). ADR 0351 §7: `notLoaded`, a refused play of a
 packaged sound whose packages are all unloaded (strict packaging).

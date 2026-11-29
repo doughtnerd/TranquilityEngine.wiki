@@ -4,6 +4,6 @@
 type MusicKind = "beat" | "bar" | "cue";
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:16](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L16)
+Defined in: [src/engine/core/musicEvents.ts:17](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L17)
 
 The three callback kinds: `onMusicBeat`, `onMusicBar`, `onMusicCue` as component messages; `"beat" | "bar" | "cue"` for `handle.onMusic`.

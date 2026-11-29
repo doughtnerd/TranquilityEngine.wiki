@@ -1,6 +1,6 @@
 # Interface: GridPoint
 
-Defined in: [src/engine/audio/musicTypes.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L28)
+Defined in: [src/engine/core/musicEvents.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L29)
 
 A point on the music's grid, heard time in seconds.
 
@@ -12,7 +12,7 @@ A point on the music's grid, heard time in seconds.
 bar: number;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L30)
+Defined in: [src/engine/core/musicEvents.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L31)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/engine/audio/musicTypes.ts:30](https://github.com/doughtnerd/Tr
 beat: number;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L31)
+Defined in: [src/engine/core/musicEvents.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L32)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/engine/audio/musicTypes.ts:31](https://github.com/doughtnerd/Tr
 segment: string;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L33)
+Defined in: [src/engine/core/musicEvents.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L34)
 
 Node id of the segment this point belongs to.
 
@@ -44,4 +44,4 @@ Node id of the segment this point belongs to.
 time: number;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L29)
+Defined in: [src/engine/core/musicEvents.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L30)

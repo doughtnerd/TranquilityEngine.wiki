@@ -1,6 +1,6 @@
 # Interface: MusicEvent
 
-Defined in: [src/engine/audio/musicTypes.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L58)
+Defined in: [src/engine/core/musicEvents.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L59)
 
 What a beat, bar or cue callback carries (§1.1). Every field states its unit.
 
@@ -12,7 +12,7 @@ What a beat, bar or cue callback carries (§1.1). Every field states its unit.
 bar: number;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L63)
+Defined in: [src/engine/core/musicEvents.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L64)
 
 1-based integers; a bar event has beat 1.
 
@@ -24,7 +24,7 @@ Defined in: [src/engine/audio/musicTypes.ts:63](https://github.com/doughtnerd/Tr
 beat: number;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L64)
+Defined in: [src/engine/core/musicEvents.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L65)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/engine/audio/musicTypes.ts:64](https://github.com/doughtnerd/Tr
 beatsPerBar: number;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L69)
+Defined in: [src/engine/core/musicEvents.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L70)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/engine/audio/musicTypes.ts:69](https://github.com/doughtnerd/Tr
 cue?: string;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L66)
+Defined in: [src/engine/core/musicEvents.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L67)
 
 `onMusicCue` only: the cue's name.
 
@@ -56,7 +56,7 @@ Defined in: [src/engine/audio/musicTypes.ts:66](https://github.com/doughtnerd/Tr
 handle: MusicEventHandle;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L59)
+Defined in: [src/engine/core/musicEvents.ts:60](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L60)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/engine/audio/musicTypes.ts:59](https://github.com/doughtnerd/Tr
 heardIn: number;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L73)
+Defined in: [src/engine/core/musicEvents.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L74)
 
 Seconds until it is heard: `time - Audio.time`; >= 0 unless `missed` > 0.
 
@@ -78,7 +78,7 @@ Seconds until it is heard: `time - Audio.time`; >= 0 unless `missed` > 0.
 missed: number;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L75)
+Defined in: [src/engine/core/musicEvents.ts:76](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L76)
 
 Beats of this kind coalesced into this call; 0 normally.
 
@@ -90,7 +90,7 @@ Beats of this kind coalesced into this call; 0 normally.
 segment: string;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L61)
+Defined in: [src/engine/core/musicEvents.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L62)
 
 Node id of the playing segment.
 
@@ -102,7 +102,7 @@ Node id of the playing segment.
 skippedCues?: string[];
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:77](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L77)
+Defined in: [src/engine/core/musicEvents.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L78)
 
 Cue events only: the names of cues coalesced away (R20).
 
@@ -114,7 +114,7 @@ Cue events only: the names of cues coalesced away (R20).
 tempo: number;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L68)
+Defined in: [src/engine/core/musicEvents.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L69)
 
 Beats per minute at this point.
 
@@ -126,6 +126,6 @@ Beats per minute at this point.
 time: number;
 ```
 
-Defined in: [src/engine/audio/musicTypes.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/musicTypes.ts#L71)
+Defined in: [src/engine/core/musicEvents.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/musicEvents.ts#L72)
 
 Seconds: when this beat is heard, `Audio.time`'s base.

@@ -1,6 +1,6 @@
 # Class: Sky
 
-Defined in: [src/plugins/sky/runtime/Sky.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L28)
+Defined in: [src/plugins/sky/runtime/Sky.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L29)
 
 Base class for everything attached to a node: built-in engine components and user
 GameBehaviors (ADR 0007, 0009). Instances are created by the engine
@@ -34,7 +34,7 @@ new Sky(): Sky;
 daySpeed: number = 0;
 ```
 
-Defined in: [src/plugins/sky/runtime/Sky.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L35)
+Defined in: [src/plugins/sky/runtime/Sky.ts:36](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L36)
 
 Hours the sky advances per second of game time (0 = stopped; 0.1 = a day in 4 minutes).
 
@@ -46,7 +46,7 @@ Hours the sky advances per second of game time (0 = stopped; 0.1 = a day in 4 mi
 timeOfDay: number = -1;
 ```
 
-Defined in: [src/plugins/sky/runtime/Sky.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L33)
+Defined in: [src/plugins/sky/runtime/Sky.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L34)
 
 The time of day in hours, 0–24, from which the day cycle runs; -1 keeps the sky asset's. Setting
 it in play jumps the sky there.
@@ -61,7 +61,7 @@ it in play jumps the sky there.
 get currentTime(): number;
 ```
 
-Defined in: [src/plugins/sky/runtime/Sky.ts:76](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L76)
+Defined in: [src/plugins/sky/runtime/Sky.ts:77](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L77)
 
 The time of day now, 0–24: `timeOfDay` (or the asset's) advanced by `daySpeed` since it was set.
 
@@ -79,7 +79,7 @@ The time of day now, 0–24: `timeOfDay` (or the asset's) advanced by `daySpeed`
 get enabled(): boolean;
 ```
 
-Defined in: [src/engine/core/Component.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L57)
+Defined in: [src/engine/core/Component.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L62)
 
 ##### Returns
 
@@ -91,7 +91,7 @@ Defined in: [src/engine/core/Component.ts:57](https://github.com/doughtnerd/Tran
 set enabled(value): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L61)
+Defined in: [src/engine/core/Component.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L66)
 
 ##### Parameters
 
@@ -117,7 +117,7 @@ Defined in: [src/engine/core/Component.ts:61](https://github.com/doughtnerd/Tran
 get gameObject(): GameObject;
 ```
 
-Defined in: [src/engine/core/Component.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L37)
+Defined in: [src/engine/core/Component.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L42)
 
 Unity-style alias for `node`.
 
@@ -139,7 +139,7 @@ Unity-style alias for `node`.
 get isActiveAndEnabled(): boolean;
 ```
 
-Defined in: [src/engine/core/Component.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L68)
+Defined in: [src/engine/core/Component.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L73)
 
 True when enabled, the node is active in the hierarchy, and the node is in a loaded world.
 
@@ -161,7 +161,7 @@ True when enabled, the node is active in the hierarchy, and the node is in a loa
 get light(): object;
 ```
 
-Defined in: [src/plugins/sky/runtime/Sky.ts:107](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L107)
+Defined in: [src/plugins/sky/runtime/Sky.ts:108](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L108)
 
 The light the sky casts now: the sun, or the moon at night, with its colour (linear) and intensity.
 
@@ -203,7 +203,7 @@ intensity: number;
 get moonDirection(): Vector3;
 ```
 
-Defined in: [src/plugins/sky/runtime/Sky.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L101)
+Defined in: [src/plugins/sky/runtime/Sky.ts:102](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L102)
 
 A unit vector towards the moon now.
 
@@ -221,7 +221,7 @@ A unit vector towards the moon now.
 get node(): GameObject;
 ```
 
-Defined in: [src/engine/core/Component.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L32)
+Defined in: [src/engine/core/Component.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L37)
 
 The node this component is on.
 
@@ -243,7 +243,7 @@ The node this component is on.
 get owner(): GameObject;
 ```
 
-Defined in: [src/engine/core/Component.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L45)
+Defined in: [src/engine/core/Component.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L50)
 
 The node this component acts for: the node itself when attached directly, or the parent
 node when this component lives on a component node (ADR 0009).
@@ -266,7 +266,7 @@ node when this component lives on a component node (ADR 0009).
 get settings(): SkySettings;
 ```
 
-Defined in: [src/plugins/sky/runtime/Sky.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L52)
+Defined in: [src/plugins/sky/runtime/Sky.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L53)
 
 The sky's live settings: a copy of the World's sky asset that scripts change freely (the renderer
 reads it each frame and rebakes lighting as needed). Assigning a new object replaces it. Reads the
@@ -282,7 +282,7 @@ asset again if the Environment's sky changes.
 set settings(value): void;
 ```
 
-Defined in: [src/plugins/sky/runtime/Sky.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L64)
+Defined in: [src/plugins/sky/runtime/Sky.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L65)
 
 ##### Parameters
 
@@ -304,7 +304,7 @@ Defined in: [src/plugins/sky/runtime/Sky.ts:64](https://github.com/doughtnerd/Tr
 get sunDirection(): Vector3;
 ```
 
-Defined in: [src/plugins/sky/runtime/Sky.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L95)
+Defined in: [src/plugins/sky/runtime/Sky.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L96)
 
 A unit vector towards the sun now.
 
@@ -322,7 +322,7 @@ A unit vector towards the sun now.
 get time(): Readonly<TimeState>;
 ```
 
-Defined in: [src/engine/core/Component.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L93)
+Defined in: [src/engine/core/Component.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L98)
 
 This component's World's clock (ADR 0032): the same values as `Time`, but safe to read
 outside the World's frame too (after an `await`, say).
@@ -345,7 +345,7 @@ outside the World's frame too (after an `await`, say).
 get transform(): Transform;
 ```
 
-Defined in: [src/engine/core/Component.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L51)
+Defined in: [src/engine/core/Component.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L56)
 
 The Transform of the node this component is on, if it has one.
 
@@ -367,7 +367,7 @@ The Transform of the node this component is on, if it has one.
 get world(): WorldHandle;
 ```
 
-Defined in: [src/engine/core/Component.ts:82](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L82)
+Defined in: [src/engine/core/Component.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L87)
 
 A handle on this component's World (ADR 0132): the same one `Engine.findWorld` returns. Load
 a scene into it, pause, connect or destroy it: `this.world.loadScene("scenes/level2.scene.json")`.
@@ -389,7 +389,7 @@ Throws for a World no Engine owns.
 instantiate(prefabPath, options?): GameObject;
 ```
 
-Defined in: [src/engine/core/Component.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L103)
+Defined in: [src/engine/core/Component.ts:108](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L108)
 
 Instantiate a prefab in this component's World (ADR 0034), like `GameObject.instantiate`.
 Use it in code that may run after an `await`: by then the frame is over and the current World
@@ -422,7 +422,7 @@ World throws.
 rebake(): void;
 ```
 
-Defined in: [src/plugins/sky/runtime/Sky.ts:113](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L113)
+Defined in: [src/plugins/sky/runtime/Sky.ts:114](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L114)
 
 Rebake the sky's lighting cubemap on the next frame, whatever the rebake thresholds say.
 
@@ -438,7 +438,7 @@ Rebake the sky's lighting cubemap on the next frame, whatever the rebake thresho
 resetSettings(): void;
 ```
 
-Defined in: [src/plugins/sky/runtime/Sky.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L71)
+Defined in: [src/plugins/sky/runtime/Sky.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/sky/runtime/Sky.ts#L72)
 
 Throw away script changes to `settings`: the next read takes the asset as saved.
 
