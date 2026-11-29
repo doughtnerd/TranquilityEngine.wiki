@@ -4,4 +4,4 @@
 type UIWordBreak = "break-word" | "break-all" | "keep-all";
 ```
 
-Defined in: [src/engine/ui/components.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L44)
+Defined in: [src/engine/ui/components.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L45)

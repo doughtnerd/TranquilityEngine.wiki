@@ -1,6 +1,6 @@
 # Interface: UIViewElement
 
-Defined in: [src/engine/ui/host/UIHost.ts:303](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L303)
+Defined in: [src/engine/ui/host/hostElement.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L87)
 
 A hosted UI element: a node with one UI component, styled by the cascade.
 
@@ -12,7 +12,7 @@ A hosted UI element: a node with one UI component, styled by the cascade.
 readonly source: UIHostSource | null;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:356](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L356)
+Defined in: [src/engine/ui/host/hostElement.ts:140](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L140)
 
 Where it was written, when the renderer knows (dev builds).
 
@@ -24,7 +24,7 @@ Where it was written, when the renderer knows (dev builds).
 readonly synthetic: boolean;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:358](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L358)
+Defined in: [src/engine/ui/host/hostElement.ts:142](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L142)
 
 Made by the renderer, not written: a button's label from its text.
 
@@ -36,7 +36,7 @@ Made by the renderer, not written: a button's label from its text.
 readonly tag: string;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:352](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L352)
+Defined in: [src/engine/ui/host/hostElement.ts:136](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L136)
 
 The tag as written (`div`, `button`), which selectors match.
 
@@ -48,7 +48,7 @@ The tag as written (`div`, `button`), which selectors match.
 readonly tree: UIHostTree;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:350](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L350)
+Defined in: [src/engine/ui/host/hostElement.ts:134](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L134)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/engine/ui/host/UIHost.ts:350](https://github.com/doughtnerd/Tra
 readonly uiTag: UITag;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:354](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L354)
+Defined in: [src/engine/ui/host/hostElement.ts:138](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L138)
 
 The UI element it is.
 
@@ -72,7 +72,7 @@ The UI element it is.
 get attributes(): ReadonlyMap<string, string>;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:386](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L386)
+Defined in: [src/engine/ui/host/hostElement.ts:170](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L170)
 
 Its attributes as last set (inline `style` included).
 
@@ -90,7 +90,7 @@ Its attributes as last set (inline `style` included).
 get children(): readonly UIHostElement[];
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:373](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L373)
+Defined in: [src/engine/ui/host/hostElement.ts:157](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L157)
 
 ##### Returns
 
@@ -106,7 +106,7 @@ readonly `UIHostElement`[]
 get classes(): readonly string[];
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:381](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L381)
+Defined in: [src/engine/ui/host/hostElement.ts:165](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L165)
 
 ##### Returns
 
@@ -122,7 +122,7 @@ readonly `string`[]
 get clientHeight(): number;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:684](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L684)
+Defined in: [src/engine/ui/host/hostElement.ts:375](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L375)
 
 ##### Returns
 
@@ -138,7 +138,7 @@ Defined in: [src/engine/ui/host/UIHost.ts:684](https://github.com/doughtnerd/Tra
 get clientWidth(): number;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:680](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L680)
+Defined in: [src/engine/ui/host/hostElement.ts:371](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L371)
 
 ##### Returns
 
@@ -154,7 +154,7 @@ Defined in: [src/engine/ui/host/UIHost.ts:680](https://github.com/doughtnerd/Tra
 get component(): UIComponentType;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:365](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L365)
+Defined in: [src/engine/ui/host/hostElement.ts:149](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L149)
 
 ##### Returns
 
@@ -170,7 +170,7 @@ Defined in: [src/engine/ui/host/UIHost.ts:365](https://github.com/doughtnerd/Tra
 get id(): string | null;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:377](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L377)
+Defined in: [src/engine/ui/host/hostElement.ts:161](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L161)
 
 ##### Returns
 
@@ -186,7 +186,7 @@ Defined in: [src/engine/ui/host/UIHost.ts:377](https://github.com/doughtnerd/Tra
 get isValid(): boolean;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:390](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L390)
+Defined in: [src/engine/ui/host/hostElement.ts:174](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L174)
 
 ##### Returns
 
@@ -202,7 +202,7 @@ Defined in: [src/engine/ui/host/UIHost.ts:390](https://github.com/doughtnerd/Tra
 get node(): GameObject;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:361](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L361)
+Defined in: [src/engine/ui/host/hostElement.ts:145](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L145)
 
 ##### Returns
 
@@ -218,7 +218,7 @@ Defined in: [src/engine/ui/host/UIHost.ts:361](https://github.com/doughtnerd/Tra
 get parent(): UIHostElement | null;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:369](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L369)
+Defined in: [src/engine/ui/host/hostElement.ts:153](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L153)
 
 ##### Returns
 
@@ -234,7 +234,7 @@ Defined in: [src/engine/ui/host/UIHost.ts:369](https://github.com/doughtnerd/Tra
 get scrollHeight(): number;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:676](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L676)
+Defined in: [src/engine/ui/host/hostElement.ts:367](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L367)
 
 ##### Returns
 
@@ -250,7 +250,7 @@ Defined in: [src/engine/ui/host/UIHost.ts:676](https://github.com/doughtnerd/Tra
 get scrollLeft(): number;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:663](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L663)
+Defined in: [src/engine/ui/host/hostElement.ts:354](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L354)
 
 ##### Returns
 
@@ -262,7 +262,7 @@ Defined in: [src/engine/ui/host/UIHost.ts:663](https://github.com/doughtnerd/Tra
 set scrollLeft(value): void;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:667](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L667)
+Defined in: [src/engine/ui/host/hostElement.ts:358](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L358)
 
 ##### Parameters
 
@@ -284,7 +284,7 @@ Defined in: [src/engine/ui/host/UIHost.ts:667](https://github.com/doughtnerd/Tra
 get scrollTop(): number;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:655](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L655)
+Defined in: [src/engine/ui/host/hostElement.ts:346](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L346)
 
 How far its content is scrolled down and right, in UI pixels (`scrollY`, `scrollX`); set them to scroll.
 
@@ -298,7 +298,7 @@ How far its content is scrolled down and right, in UI pixels (`scrollY`, `scroll
 set scrollTop(value): void;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:659](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L659)
+Defined in: [src/engine/ui/host/hostElement.ts:350](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L350)
 
 ##### Parameters
 
@@ -320,7 +320,7 @@ Defined in: [src/engine/ui/host/UIHost.ts:659](https://github.com/doughtnerd/Tra
 get scrollWidth(): number;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:672](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L672)
+Defined in: [src/engine/ui/host/hostElement.ts:363](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L363)
 
 Its content's extent and its padding box, from the last layout (UI pixels).
 
@@ -338,7 +338,7 @@ Its content's extent and its padding box, from the last layout (UI pixels).
 get value(): string | null;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:411](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L411)
+Defined in: [src/engine/ui/host/hostElement.ts:195](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L195)
 
 Input fields: their text (ADR 0428: any control's value as text, as the DOM's `value`); null for other elements. Setting it isn't a player change (no events).
 
@@ -352,7 +352,7 @@ Input fields: their text (ADR 0428: any control's value as text, as the DOM's `v
 set value(value): void;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:415](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L415)
+Defined in: [src/engine/ui/host/hostElement.ts:199](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L199)
 
 ##### Parameters
 
@@ -376,7 +376,7 @@ animate(
 ): UIPlayback;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:566](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L566)
+Defined in: [src/engine/ui/host/hostElement.ts:274](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L274)
 
 Play keyframes on it (ADR 0423: a Svelte transition's or `animate:`'s, through the renderer's `animate` hook) on the
 UI animator (ADR 0422 wave 4: the tween backend, on unscaled time): each keyframe is CSS declarations by property
@@ -410,7 +410,7 @@ readonly `Readonly`\<`Record`\<`string`, `string`\>\>[]
 as<T>(type): T;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:395](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L395)
+Defined in: [src/engine/ui/host/hostElement.ts:179](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L179)
 
 Its component as `type`; throws if it's another kind.
 
@@ -438,7 +438,7 @@ new (...`args`) => `T`
 blur(): void;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:444](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L444)
+Defined in: [src/engine/ui/host/hostElement.ts:228](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L228)
 
 Take its focus away (`blur` and `focusout` at once, as the DOM's `blur()`).
 
@@ -461,7 +461,7 @@ bounds():
   | null;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:468](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L468)
+Defined in: [src/engine/ui/host/hostElement.ts:250](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L250)
 
 Where it's drawn, in its canvas's UI pixels: its laid-out box through its own and its ancestors' transforms
 (ADR 0422 wave 3), as the axis-aligned rectangle around it, not cut down by clips (as the DOM's
@@ -485,7 +485,7 @@ Where it's drawn, in its canvas's UI pixels: its laid-out box through its own an
 click(): void;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:424](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L424)
+Defined in: [src/engine/ui/host/hostElement.ts:208](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L208)
 
 The DOM's `click()`: a bubbling `click` dispatched now with HTML's activation (a checkbox toggles before its
 handlers and back if one prevents it, a submit button submits its form), whose `input`, `change` or `submit` follow
@@ -503,7 +503,7 @@ at once. Nothing on a control that isn't interactable.
 computedStyle(): Record<string, string>;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:482](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L482)
+Defined in: [src/engine/ui/host/hostElement.ts:263](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L263)
 
 Its values as CSS text by camel-case property, as the DOM's `getComputedStyle` gives them (ADR 0423: what Svelte's
 transitions and `animate:` read through the renderer's `measure` hook): sizes, edges, transforms and origins in
@@ -522,7 +522,7 @@ px from the last layout (`layoutNow` first for an up-to-date one), the transform
 dispatch(event): void;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:635](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L635)
+Defined in: [src/engine/ui/host/hostElement.ts:339](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L339)
 
 Dispatch `event` (whose `element` is this element) now through this element's ancestors in the tree, in capture,
 target and bubble phases (ADR 0426); one that bubbles out of the canvas unstopped goes on to `onUIHostBubbleOut`.
@@ -545,7 +545,7 @@ target and bubble phases (ADR 0426); one that bubbles out of the canvas unstoppe
 focus(): void;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:432](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L432)
+Defined in: [src/engine/ui/host/hostElement.ts:216](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L216)
 
 Give it focus (buttons, input fields and ADR 0428's controls; an input field starts typing, as a click does). As the
 DOM's `focus()`, the element that had focus gets `blur` and `focusout`, then this one `focus` and `focusin`, at once.
@@ -566,7 +566,7 @@ off(
 ): void;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:627](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L627)
+Defined in: [src/engine/ui/host/hostElement.ts:331](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L331)
 
 #### Parameters
 
@@ -601,7 +601,7 @@ on(
 ): void;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:620](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L620)
+Defined in: [src/engine/ui/host/hostElement.ts:324](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L324)
 
 Listen to a UI event (`click`, `input`, `change`, `submit`, `focus`, `blur`, `pointerenter`, `pointerleave`, and
 ADR 0426's pointer, key, focus and drag events, ADR 0427's `scroll`/`scrollend`), or to stylesheet animation (ADR
@@ -638,7 +638,7 @@ happened). `capture` hears it on the way down to its target; `once` removes the 
 query(selector): UIHostElement | null;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:401](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L401)
+Defined in: [src/engine/ui/host/hostElement.ts:185](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L185)
 
 The first element inside this one a selector matches, or null.
 
@@ -660,7 +660,7 @@ The first element inside this one a selector matches, or null.
 queryAll(selector): UIHostElement[];
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:406](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L406)
+Defined in: [src/engine/ui/host/hostElement.ts:190](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L190)
 
 Every element inside this one a selector matches, in tree order.
 
@@ -689,7 +689,7 @@ rect():
   | null;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:452](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L452)
+Defined in: [src/engine/ui/host/hostElement.ts:236](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L236)
 
 Its box in its canvas's UI pixels from the UI core's last layout, or null when it isn't laid out (a headless World).
 
@@ -711,7 +711,7 @@ Its box in its canvas's UI pixels from the UI core's last layout, or null when i
 scrollBy(...args): void;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:694](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L694)
+Defined in: [src/engine/ui/host/hostElement.ts:385](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L385)
 
 Scroll its content by `dx`, `dy` (or `{ left, top, behavior }`).
 
@@ -733,7 +733,7 @@ Scroll its content by `dx`, `dy` (or `{ left, top, behavior }`).
 scrollIntoView(options?): void;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:699](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L699)
+Defined in: [src/engine/ui/host/hostElement.ts:390](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L390)
 
 Scroll its scrolling ancestors so it shows (`block`, `inline`: `start`, `center`, `end`, `nearest`).
 
@@ -755,7 +755,7 @@ Scroll its scrolling ancestors so it shows (`block`, `inline`: `start`, `center`
 scrollTo(...args): void;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:689](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L689)
+Defined in: [src/engine/ui/host/hostElement.ts:380](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L380)
 
 Scroll its content to `x`, `y` (or `{ left, top, behavior }`).
 
@@ -777,7 +777,7 @@ Scroll its content to `x`, `y` (or `{ left, top, behavior }`).
 toString(): string;
 ```
 
-Defined in: [src/engine/ui/host/UIHost.ts:703](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/UIHost.ts#L703)
+Defined in: [src/engine/ui/host/hostElement.ts:394](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/host/hostElement.ts#L394)
 
 #### Returns
 

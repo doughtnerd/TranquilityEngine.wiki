@@ -60,7 +60,7 @@ mark(text): void;
 
 Defined in: [src/plugins/audio/runtime/capture/capture.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/capture/capture.ts#L78)
 
-A timeline marker at the current frame, cut to `CAPTURE_MARK_BYTES` (120) UTF-8 bytes. No-op while no ring runs.
+A timeline marker at the current frame, cut to `CAPTURE_MARKER_MAX_BYTES` (120) UTF-8 bytes. No-op while no ring runs.
 
 #### Parameters
 
