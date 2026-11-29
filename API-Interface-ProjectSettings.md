@@ -18,7 +18,7 @@ registering its parse with `registerSettingsSection` (2D lighting, navigation, a
 audio: AudioSettings;
 ```
 
-Defined in: [src/engine/audio/settings.ts:970](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/settings.ts#L970)
+Defined in: [src/engine/audio/settings.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/settings.ts#L50)
 
 Audio mixer buses, snapshots, ducking and the backend (ADR 0097, 0098): `audio.json`'s runtime view (ADR 0344), never a `project.json` section. Omitted: Master with Music, SFX, UI and Voice.
 
