@@ -456,7 +456,7 @@ World throws.
 screenPointToRay(point): Ray;
 ```
 
-Defined in: [src/engine/render/camera.ts:176](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L176)
+Defined in: [src/engine/render/camera.ts:186](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L186)
 
 The world ray through a canvas point in pixels, origin top-left, as `Input.mousePosition`
 (ADR 0073); for a camera drawing into a render texture, a point in the texture's pixels (ADR 0558). Perspective rays start at the camera; orthographic rays are parallel to its view
@@ -480,7 +480,7 @@ direction and start on the camera's plane.
 viewportPointToRay(point): Ray;
 ```
 
-Defined in: [src/engine/render/camera.ts:182](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L182)
+Defined in: [src/engine/render/camera.ts:192](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L192)
 
 Like `screenPointToRay`, from viewport coordinates 0 to 1 with the origin bottom-left, as in Unity.
 
@@ -502,7 +502,7 @@ Like `screenPointToRay`, from viewport coordinates 0 to 1 with the origin bottom
 worldToScreenPoint(p): Vector3;
 ```
 
-Defined in: [src/engine/render/camera.ts:192](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L192)
+Defined in: [src/engine/render/camera.ts:202](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L202)
 
 A world point's place on the canvas: x and y in pixels (origin top-left, like
 `Input.mousePosition`), z the distance in front of the camera along its view direction (negative

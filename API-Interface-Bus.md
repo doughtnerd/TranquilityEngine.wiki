@@ -1,6 +1,6 @@
 # Interface: Bus
 
-Defined in: [src/engine/audio/mixer.ts:206](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L206)
+Defined in: [src/engine/audio/mixer.ts:186](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L186)
 
 A bus, as game code sees it: `Audio.bus("Music").volume = 0.5`. A return is reached the same way. Unknown names give an inert bus.
 
@@ -12,7 +12,7 @@ A bus, as game code sees it: `Audio.bus("Music").volume = 0.5`. A return is reac
 readonly name: string;
 ```
 
-Defined in: [src/engine/audio/mixer.ts:208](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L208)
+Defined in: [src/engine/audio/mixer.ts:188](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L188)
 
 ## Accessors
 
@@ -24,7 +24,7 @@ Defined in: [src/engine/audio/mixer.ts:208](https://github.com/doughtnerd/Tranqu
 get activeVoices(): number;
 ```
 
-Defined in: [src/engine/audio/mixer.ts:230](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L230)
+Defined in: [src/engine/audio/mixer.ts:210](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L210)
 
 Sounds playing on this bus right now.
 
@@ -42,7 +42,7 @@ Sounds playing on this bus right now.
 get authoredMute(): boolean;
 ```
 
-Defined in: [src/engine/audio/mixer.ts:228](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L228)
+Defined in: [src/engine/audio/mixer.ts:208](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L208)
 
 The project's mute, read-only to scripts.
 
@@ -60,7 +60,7 @@ The project's mute, read-only to scripts.
 get authoredVolume(): number;
 ```
 
-Defined in: [src/engine/audio/mixer.ts:220](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L220)
+Defined in: [src/engine/audio/mixer.ts:200](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L200)
 
 The project's fader (`audio.json`'s `volumeDb`, as a gain), read-only to scripts; the editor changes it through `mixer.apply`.
 
@@ -78,7 +78,7 @@ The project's fader (`audio.json`'s `volumeDb`, as a gain), read-only to scripts
 get duckGain(): number;
 ```
 
-Defined in: [src/engine/audio/mixer.ts:236](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L236)
+Defined in: [src/engine/audio/mixer.ts:216](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L216)
 
 The duck lane's gain, 1 = not ducked, 0..1. On the core backend, STATUS's `busDuck` (a block old, ADR 0172 §1.1); on the Babylon fallback, main's presence-duck computation.
 
@@ -96,7 +96,7 @@ The duck lane's gain, 1 = not ducked, 0..1. On the core backend, STATUS's `busDu
 get effectiveGain(): number;
 ```
 
-Defined in: [src/engine/audio/mixer.ts:234](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L234)
+Defined in: [src/engine/audio/mixer.ts:214](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L214)
 
 Product of every gain up the tree, all lanes: the level reaching the speakers from this bus.
 
@@ -114,7 +114,7 @@ Product of every gain up the tree, all lanes: the level reaching the speakers fr
 get exists(): boolean;
 ```
 
-Defined in: [src/engine/audio/mixer.ts:211](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L211)
+Defined in: [src/engine/audio/mixer.ts:191](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L191)
 
 Whether the project has a bus (or a return) with this name.
 
@@ -132,7 +132,7 @@ Whether the project has a bus (or a return) with this name.
 get loudness(): BusLoudness;
 ```
 
-Defined in: [src/engine/audio/mixer.ts:240](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L240)
+Defined in: [src/engine/audio/mixer.ts:220](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L220)
 
 Loudness readings and controls; a stable object allocated once per bus, like `peak`.
 
@@ -150,7 +150,7 @@ Loudness readings and controls; a stable object allocated once per bus, like `pe
 get mute(): boolean;
 ```
 
-Defined in: [src/engine/audio/mixer.ts:222](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L222)
+Defined in: [src/engine/audio/mixer.ts:202](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L202)
 
 Runtime switch set by scripts, default false; effective mute = authored mute OR this OR a monitor control. Mute silences the bus and its sends.
 
@@ -164,7 +164,7 @@ Runtime switch set by scripts, default false; effective mute = authored mute OR 
 set mute(m): void;
 ```
 
-Defined in: [src/engine/audio/mixer.ts:223](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L223)
+Defined in: [src/engine/audio/mixer.ts:203](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L203)
 
 ##### Parameters
 
@@ -186,7 +186,7 @@ Defined in: [src/engine/audio/mixer.ts:223](https://github.com/doughtnerd/Tranqu
 get peak(): number;
 ```
 
-Defined in: [src/engine/audio/mixer.ts:232](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L232)
+Defined in: [src/engine/audio/mixer.ts:212](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L212)
 
 The newest peak level on this bus (max of L and R, linear, decayed for display); 0 while the audio is locked. Declared by A1.6 (K10); fed by the core backend from STATUS (0 on the Babylon backend).
 
@@ -204,7 +204,7 @@ The newest peak level on this bus (max of L and R, linear, decayed for display);
 get solo(): boolean;
 ```
 
-Defined in: [src/engine/audio/mixer.ts:225](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L225)
+Defined in: [src/engine/audio/mixer.ts:205](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L205)
 
 While any bus is soloed, only soloed buses (and the buses they feed and pass through, and returns) are heard. Default false.
 
@@ -218,7 +218,7 @@ While any bus is soloed, only soloed buses (and the buses they feed and pass thr
 set solo(m): void;
 ```
 
-Defined in: [src/engine/audio/mixer.ts:226](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L226)
+Defined in: [src/engine/audio/mixer.ts:206](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L206)
 
 ##### Parameters
 
@@ -240,7 +240,7 @@ Defined in: [src/engine/audio/mixer.ts:226](https://github.com/doughtnerd/Tranqu
 get volume(): number;
 ```
 
-Defined in: [src/engine/audio/mixer.ts:217](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L217)
+Defined in: [src/engine/audio/mixer.ts:197](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L197)
 
 Runtime multiplier, linear 0..2, default 1, set by scripts. Acts on top of `authoredVolume`; never written to
 audio.json. Authored 2 x runtime 2 = 4 is legal; the master limiter catches it. A fade in progress reads its
@@ -256,7 +256,7 @@ current value on the heard clock.
 set volume(v): void;
 ```
 
-Defined in: [src/engine/audio/mixer.ts:218](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L218)
+Defined in: [src/engine/audio/mixer.ts:198](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L198)
 
 ##### Parameters
 
@@ -276,7 +276,7 @@ Defined in: [src/engine/audio/mixer.ts:218](https://github.com/doughtnerd/Tranqu
 fadeTo(v, seconds): void;
 ```
 
-Defined in: [src/engine/audio/mixer.ts:238](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L238)
+Defined in: [src/engine/audio/mixer.ts:218](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/audio/mixer.ts#L218)
 
 Ease `volume` to `v` over `seconds` (0 jumps over `BUS_MIN_RAMP_MS`, never an unramped step). One ramp record, not one per display frame.
 
