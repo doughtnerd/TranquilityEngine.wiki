@@ -1,6 +1,6 @@
 # Class: LocalText
 
-Defined in: [src/engine/localisation/Locale.ts:242](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L242)
+Defined in: [src/engine/localisation/Locale.ts:238](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L238)
 
 A key and arguments, resolved when read (Unreal's `FText`): `toString()` is `Locale.t(key, args)` in the current
 language. `view.props.title = Locale.text("quest.title", { name })` shows the title and follows language changes.
@@ -13,7 +13,7 @@ language. `view.props.title = Locale.text("quest.title", { name })` shows the ti
 new LocalText(key, args?): LocalText;
 ```
 
-Defined in: [src/engine/localisation/Locale.ts:247](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L247)
+Defined in: [src/engine/localisation/Locale.ts:243](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L243)
 
 #### Parameters
 
@@ -40,7 +40,7 @@ readonly args:
   | null;
 ```
 
-Defined in: [src/engine/localisation/Locale.ts:244](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L244)
+Defined in: [src/engine/localisation/Locale.ts:240](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L240)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/engine/localisation/Locale.ts:244](https://github.com/doughtner
 readonly key: string;
 ```
 
-Defined in: [src/engine/localisation/Locale.ts:243](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L243)
+Defined in: [src/engine/localisation/Locale.ts:239](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L239)
 
 ## Methods
 
@@ -60,7 +60,7 @@ Defined in: [src/engine/localisation/Locale.ts:243](https://github.com/doughtner
 toString(): string;
 ```
 
-Defined in: [src/engine/localisation/Locale.ts:258](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L258)
+Defined in: [src/engine/localisation/Locale.ts:254](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L254)
 
 The message in the current language (cached until the language or the tables change).
 
@@ -76,7 +76,7 @@ The message in the current language (cached until the language or the tables cha
 with(args): LocalText;
 ```
 
-Defined in: [src/engine/localisation/Locale.ts:253](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L253)
+Defined in: [src/engine/localisation/Locale.ts:249](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L249)
 
 The same key with these arguments over its own.
 

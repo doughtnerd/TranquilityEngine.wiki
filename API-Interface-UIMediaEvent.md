@@ -1,6 +1,6 @@
 # Interface: UIMediaEvent
 
-Defined in: [src/engine/ui/media.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/media.ts#L52)
+Defined in: [src/engine/ui/media.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/media.ts#L53)
 
 What an element's media listeners get.
 
@@ -12,7 +12,7 @@ What an element's media listeners get.
 readonly target: Component;
 ```
 
-Defined in: [src/engine/ui/media.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/media.ts#L55)
+Defined in: [src/engine/ui/media.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/media.ts#L56)
 
 The element's component.
 
@@ -42,4 +42,4 @@ readonly type:
   | "emptied";
 ```
 
-Defined in: [src/engine/ui/media.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/media.ts#L53)
+Defined in: [src/engine/ui/media.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/media.ts#L54)

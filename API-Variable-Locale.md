@@ -4,7 +4,7 @@
 const Locale: object;
 ```
 
-Defined in: [src/engine/localisation/Locale.ts:268](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L268)
+Defined in: [src/engine/localisation/Locale.ts:264](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L264)
 
 Localised text and formatting (ADR 0356 §6). `Locale.t("menu.start")` is the message in the current language, the key
 itself (with one warning) when no language of its chain has it; `Locale.setLanguage("fr")` switches every text.

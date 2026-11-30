@@ -1,6 +1,6 @@
 # Interface: JointSettings
 
-Defined in: [src/plugins/physics/runtime/backend.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L81)
+Defined in: [src/plugins/physics/runtime/backend.ts:82](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L82)
 
 Limits, motor and spring on a live joint; radians for angles. Null parts are off.
 
@@ -17,7 +17,7 @@ readonly cone?:
   | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L91)
+Defined in: [src/plugins/physics/runtime/backend.ts:92](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L92)
 
 A spherical joint's twist range (around its x axis) and swing half-angles around its y and z axes, in its
 frame. The cone is elliptical; a backend without an exact elliptical limit approximates it (ADR 0375).
@@ -37,7 +37,7 @@ readonly drive?:
   | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:97](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L97)
+Defined in: [src/plugins/physics/runtime/backend.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L98)
 
 A spherical joint's drive: turn towards `rotation` (the joint body's rotation relative to the connected body,
 away from its pose when the joint was made, in the joint frame) with `stiffness` torque per radian and
@@ -51,7 +51,7 @@ away from its pose when the joint was made, in the joint frame) with `stiffness`
 readonly limits: readonly [number, number] | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:82](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L82)
+Defined in: [src/plugins/physics/runtime/backend.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L83)
 
 ***
 
@@ -66,7 +66,7 @@ readonly motor:
   | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L84)
+Defined in: [src/plugins/physics/runtime/backend.ts:85](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L85)
 
 Drive towards `targetVelocity` with at most `maxForce`.
 
@@ -84,6 +84,6 @@ readonly spring:
   | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:86](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L86)
+Defined in: [src/plugins/physics/runtime/backend.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L87)
 
 Pull towards `target` with `stiffness` and `damping`. Ignored while a motor is on.

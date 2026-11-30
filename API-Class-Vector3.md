@@ -1,6 +1,6 @@
 # Class: Vector3
 
-Defined in: [src/engine/core/math.ts:144](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L144)
+Defined in: [src/engine/core/vector.ts:114](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L114)
 
 ## Implements
 
@@ -18,7 +18,7 @@ new Vector3(
 ): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:149](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L149)
+Defined in: [src/engine/core/vector.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L119)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [src/engine/core/math.ts:149](https://github.com/doughtnerd/Tranquil
 get length(): number;
 ```
 
-Defined in: [src/engine/core/math.ts:207](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L207)
+Defined in: [src/engine/core/vector.ts:177](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L177)
 
 ##### Returns
 
@@ -64,7 +64,7 @@ Defined in: [src/engine/core/math.ts:207](https://github.com/doughtnerd/Tranquil
 get x(): number;
 ```
 
-Defined in: [src/engine/core/math.ts:179](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L179)
+Defined in: [src/engine/core/vector.ts:149](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L149)
 
 ##### Returns
 
@@ -76,7 +76,7 @@ Defined in: [src/engine/core/math.ts:179](https://github.com/doughtnerd/Tranquil
 set x(value): void;
 ```
 
-Defined in: [src/engine/core/math.ts:180](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L180)
+Defined in: [src/engine/core/vector.ts:150](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L150)
 
 ##### Parameters
 
@@ -102,7 +102,7 @@ Defined in: [src/engine/core/math.ts:180](https://github.com/doughtnerd/Tranquil
 get y(): number;
 ```
 
-Defined in: [src/engine/core/math.ts:181](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L181)
+Defined in: [src/engine/core/vector.ts:151](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L151)
 
 ##### Returns
 
@@ -114,7 +114,7 @@ Defined in: [src/engine/core/math.ts:181](https://github.com/doughtnerd/Tranquil
 set y(value): void;
 ```
 
-Defined in: [src/engine/core/math.ts:182](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L182)
+Defined in: [src/engine/core/vector.ts:152](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L152)
 
 ##### Parameters
 
@@ -140,7 +140,7 @@ Defined in: [src/engine/core/math.ts:182](https://github.com/doughtnerd/Tranquil
 get z(): number;
 ```
 
-Defined in: [src/engine/core/math.ts:183](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L183)
+Defined in: [src/engine/core/vector.ts:153](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L153)
 
 ##### Returns
 
@@ -152,7 +152,7 @@ Defined in: [src/engine/core/math.ts:183](https://github.com/doughtnerd/Tranquil
 set z(value): void;
 ```
 
-Defined in: [src/engine/core/math.ts:184](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L184)
+Defined in: [src/engine/core/vector.ts:154](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L154)
 
 ##### Parameters
 
@@ -178,7 +178,7 @@ Defined in: [src/engine/core/math.ts:184](https://github.com/doughtnerd/Tranquil
 get static back(): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:177](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L177)
+Defined in: [src/engine/core/vector.ts:147](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L147)
 
 ##### Returns
 
@@ -194,7 +194,7 @@ Defined in: [src/engine/core/math.ts:177](https://github.com/doughtnerd/Tranquil
 get static down(): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:172](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L172)
+Defined in: [src/engine/core/vector.ts:142](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L142)
 
 ##### Returns
 
@@ -210,7 +210,7 @@ Defined in: [src/engine/core/math.ts:172](https://github.com/doughtnerd/Tranquil
 get static forward(): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:176](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L176)
+Defined in: [src/engine/core/vector.ts:146](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L146)
 
 +Z: where an unrotated node, and a camera, faces (Unity's coordinates, ADR 0164).
 
@@ -228,7 +228,7 @@ Defined in: [src/engine/core/math.ts:176](https://github.com/doughtnerd/Tranquil
 get static left(): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:173](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L173)
+Defined in: [src/engine/core/vector.ts:143](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L143)
 
 ##### Returns
 
@@ -244,7 +244,7 @@ Defined in: [src/engine/core/math.ts:173](https://github.com/doughtnerd/Tranquil
 get static one(): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:170](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L170)
+Defined in: [src/engine/core/vector.ts:140](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L140)
 
 ##### Returns
 
@@ -260,7 +260,7 @@ Defined in: [src/engine/core/math.ts:170](https://github.com/doughtnerd/Tranquil
 get static right(): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:174](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L174)
+Defined in: [src/engine/core/vector.ts:144](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L144)
 
 ##### Returns
 
@@ -276,7 +276,7 @@ Defined in: [src/engine/core/math.ts:174](https://github.com/doughtnerd/Tranquil
 get static up(): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:171](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L171)
+Defined in: [src/engine/core/vector.ts:141](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L141)
 
 ##### Returns
 
@@ -292,7 +292,7 @@ Defined in: [src/engine/core/math.ts:171](https://github.com/doughtnerd/Tranquil
 get static zero(): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:169](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L169)
+Defined in: [src/engine/core/vector.ts:139](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L139)
 
 ##### Returns
 
@@ -306,7 +306,7 @@ Defined in: [src/engine/core/math.ts:169](https://github.com/doughtnerd/Tranquil
 add(v): this;
 ```
 
-Defined in: [src/engine/core/math.ts:200](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L200)
+Defined in: [src/engine/core/vector.ts:170](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L170)
 
 #### Parameters
 
@@ -326,7 +326,7 @@ Defined in: [src/engine/core/math.ts:200](https://github.com/doughtnerd/Tranquil
 addScaled(v, s): this;
 ```
 
-Defined in: [src/engine/core/math.ts:204](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L204)
+Defined in: [src/engine/core/vector.ts:174](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L174)
 
 Adds `v * s`. `v` may be any object with numeric x/y/z (a data component view, for example).
 
@@ -352,7 +352,7 @@ Adds `v * s`. `v` may be any object with numeric x/y/z (a data component view, f
 clone(): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:199](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L199)
+Defined in: [src/engine/core/vector.ts:169](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L169)
 
 #### Returns
 
@@ -366,7 +366,7 @@ Defined in: [src/engine/core/math.ts:199](https://github.com/doughtnerd/Tranquil
 copy(v): this;
 ```
 
-Defined in: [src/engine/core/math.ts:194](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L194)
+Defined in: [src/engine/core/vector.ts:164](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L164)
 
 #### Parameters
 
@@ -386,7 +386,7 @@ Defined in: [src/engine/core/math.ts:194](https://github.com/doughtnerd/Tranquil
 equals(v, epsilon?): boolean;
 ```
 
-Defined in: [src/engine/core/math.ts:209](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L209)
+Defined in: [src/engine/core/vector.ts:179](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L179)
 
 #### Parameters
 
@@ -410,7 +410,7 @@ Defined in: [src/engine/core/math.ts:209](https://github.com/doughtnerd/Tranquil
 normalize(): this;
 ```
 
-Defined in: [src/engine/core/math.ts:208](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L208)
+Defined in: [src/engine/core/vector.ts:178](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L178)
 
 #### Returns
 
@@ -424,7 +424,7 @@ Defined in: [src/engine/core/math.ts:208](https://github.com/doughtnerd/Tranquil
 scale(s): this;
 ```
 
-Defined in: [src/engine/core/math.ts:202](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L202)
+Defined in: [src/engine/core/vector.ts:172](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L172)
 
 #### Parameters
 
@@ -448,7 +448,7 @@ set(
 ): this;
 ```
 
-Defined in: [src/engine/core/math.ts:186](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L186)
+Defined in: [src/engine/core/vector.ts:156](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L156)
 
 #### Parameters
 
@@ -476,7 +476,7 @@ Defined in: [src/engine/core/math.ts:186](https://github.com/doughtnerd/Tranquil
 sub(v): this;
 ```
 
-Defined in: [src/engine/core/math.ts:201](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L201)
+Defined in: [src/engine/core/vector.ts:171](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L171)
 
 #### Parameters
 
@@ -496,7 +496,7 @@ Defined in: [src/engine/core/math.ts:201](https://github.com/doughtnerd/Tranquil
 toArray(): [number, number, number];
 ```
 
-Defined in: [src/engine/core/math.ts:212](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L212)
+Defined in: [src/engine/core/vector.ts:182](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L182)
 
 #### Returns
 
@@ -510,7 +510,7 @@ Defined in: [src/engine/core/math.ts:212](https://github.com/doughtnerd/Tranquil
 toJSON(): [number, number, number];
 ```
 
-Defined in: [src/engine/core/math.ts:213](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L213)
+Defined in: [src/engine/core/vector.ts:183](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L183)
 
 #### Returns
 
@@ -524,7 +524,7 @@ Defined in: [src/engine/core/math.ts:213](https://github.com/doughtnerd/Tranquil
 toString(): string;
 ```
 
-Defined in: [src/engine/core/math.ts:214](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L214)
+Defined in: [src/engine/core/vector.ts:184](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L184)
 
 Returns a string representation of an object.
 
@@ -540,7 +540,7 @@ Returns a string representation of an object.
 static add(a, b): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:216](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L216)
+Defined in: [src/engine/core/vector.ts:186](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L186)
 
 #### Parameters
 
@@ -564,7 +564,7 @@ Defined in: [src/engine/core/math.ts:216](https://github.com/doughtnerd/Tranquil
 static cross(a, b): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:220](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L220)
+Defined in: [src/engine/core/vector.ts:190](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L190)
 
 #### Parameters
 
@@ -588,7 +588,7 @@ Defined in: [src/engine/core/math.ts:220](https://github.com/doughtnerd/Tranquil
 static distance(a, b): number;
 ```
 
-Defined in: [src/engine/core/math.ts:223](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L223)
+Defined in: [src/engine/core/vector.ts:193](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L193)
 
 #### Parameters
 
@@ -612,7 +612,7 @@ Defined in: [src/engine/core/math.ts:223](https://github.com/doughtnerd/Tranquil
 static dot(a, b): number;
 ```
 
-Defined in: [src/engine/core/math.ts:219](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L219)
+Defined in: [src/engine/core/vector.ts:189](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L189)
 
 #### Parameters
 
@@ -636,7 +636,7 @@ Defined in: [src/engine/core/math.ts:219](https://github.com/doughtnerd/Tranquil
 static from(v): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:164](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L164)
+Defined in: [src/engine/core/vector.ts:134](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L134)
 
 #### Parameters
 
@@ -660,7 +660,7 @@ static lerp(
 ): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:224](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L224)
+Defined in: [src/engine/core/vector.ts:194](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L194)
 
 #### Parameters
 
@@ -688,7 +688,7 @@ Defined in: [src/engine/core/math.ts:224](https://github.com/doughtnerd/Tranquil
 static scale(a, s): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:218](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L218)
+Defined in: [src/engine/core/vector.ts:188](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L188)
 
 #### Parameters
 
@@ -712,7 +712,7 @@ Defined in: [src/engine/core/math.ts:218](https://github.com/doughtnerd/Tranquil
 static sub(a, b): Vector3;
 ```
 
-Defined in: [src/engine/core/math.ts:217](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L217)
+Defined in: [src/engine/core/vector.ts:187](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/vector.ts#L187)
 
 #### Parameters
 

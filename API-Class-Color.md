@@ -1,6 +1,6 @@
 # Class: Color
 
-Defined in: [src/engine/core/math.ts:623](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L623)
+Defined in: [src/engine/core/color.ts:5](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/color.ts#L5)
 
 RGBA color with components in 0..1.
 
@@ -17,7 +17,7 @@ new Color(
 ): Color;
 ```
 
-Defined in: [src/engine/core/math.ts:624](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L624)
+Defined in: [src/engine/core/color.ts:6](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/color.ts#L6)
 
 #### Parameters
 
@@ -49,7 +49,7 @@ Defined in: [src/engine/core/math.ts:624](https://github.com/doughtnerd/Tranquil
 a: number = 1;
 ```
 
-Defined in: [src/engine/core/math.ts:624](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L624)
+Defined in: [src/engine/core/color.ts:6](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/color.ts#L6)
 
 ***
 
@@ -59,7 +59,7 @@ Defined in: [src/engine/core/math.ts:624](https://github.com/doughtnerd/Tranquil
 b: number = 1;
 ```
 
-Defined in: [src/engine/core/math.ts:624](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L624)
+Defined in: [src/engine/core/color.ts:6](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/color.ts#L6)
 
 ***
 
@@ -69,7 +69,7 @@ Defined in: [src/engine/core/math.ts:624](https://github.com/doughtnerd/Tranquil
 g: number = 1;
 ```
 
-Defined in: [src/engine/core/math.ts:624](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L624)
+Defined in: [src/engine/core/color.ts:6](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/color.ts#L6)
 
 ***
 
@@ -79,7 +79,7 @@ Defined in: [src/engine/core/math.ts:624](https://github.com/doughtnerd/Tranquil
 r: number = 1;
 ```
 
-Defined in: [src/engine/core/math.ts:624](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L624)
+Defined in: [src/engine/core/color.ts:6](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/color.ts#L6)
 
 ## Accessors
 
@@ -91,7 +91,7 @@ Defined in: [src/engine/core/math.ts:624](https://github.com/doughtnerd/Tranquil
 get static black(): Color;
 ```
 
-Defined in: [src/engine/core/math.ts:627](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L627)
+Defined in: [src/engine/core/color.ts:9](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/color.ts#L9)
 
 ##### Returns
 
@@ -107,7 +107,7 @@ Defined in: [src/engine/core/math.ts:627](https://github.com/doughtnerd/Tranquil
 get static white(): Color;
 ```
 
-Defined in: [src/engine/core/math.ts:626](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L626)
+Defined in: [src/engine/core/color.ts:8](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/color.ts#L8)
 
 ##### Returns
 
@@ -121,7 +121,7 @@ Defined in: [src/engine/core/math.ts:626](https://github.com/doughtnerd/Tranquil
 clone(): Color;
 ```
 
-Defined in: [src/engine/core/math.ts:641](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L641)
+Defined in: [src/engine/core/color.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/color.ts#L23)
 
 #### Returns
 
@@ -135,7 +135,7 @@ Defined in: [src/engine/core/math.ts:641](https://github.com/doughtnerd/Tranquil
 toCss(): string;
 ```
 
-Defined in: [src/engine/core/math.ts:647](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L647)
+Defined in: [src/engine/core/color.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/color.ts#L29)
 
 #### Returns
 
@@ -149,7 +149,7 @@ Defined in: [src/engine/core/math.ts:647](https://github.com/doughtnerd/Tranquil
 toHex(): string;
 ```
 
-Defined in: [src/engine/core/math.ts:643](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L643)
+Defined in: [src/engine/core/color.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/color.ts#L25)
 
 #### Returns
 
@@ -163,7 +163,7 @@ Defined in: [src/engine/core/math.ts:643](https://github.com/doughtnerd/Tranquil
 toJSON(): number[];
 ```
 
-Defined in: [src/engine/core/math.ts:651](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L651)
+Defined in: [src/engine/core/color.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/color.ts#L33)
 
 #### Returns
 
@@ -177,7 +177,7 @@ Defined in: [src/engine/core/math.ts:651](https://github.com/doughtnerd/Tranquil
 static from(value): Color;
 ```
 
-Defined in: [src/engine/core/math.ts:633](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L633)
+Defined in: [src/engine/core/color.ts:15](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/color.ts#L15)
 
 Parse hex text (`#rgb`, `#rgba`, `#rrggbb` or `#rrggbbaa`), `[r, g, b, a?]` (0..1) or a Color.
 Throws for text that isn't a hex colour (such as `"red"`) rather than giving NaN components.

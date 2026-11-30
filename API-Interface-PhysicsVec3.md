@@ -1,6 +1,6 @@
 # Interface: PhysicsVec3
 
-Defined in: [src/plugins/physics/runtime/backend.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L26)
+Defined in: [src/plugins/physics/runtime/backend.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L27)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:26](https://github.com/dough
 x: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L27)
+Defined in: [src/plugins/physics/runtime/backend.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L28)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:27](https://github.com/dough
 y: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L28)
+Defined in: [src/plugins/physics/runtime/backend.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L29)
 
 ***
 
@@ -30,4 +30,4 @@ Defined in: [src/plugins/physics/runtime/backend.ts:28](https://github.com/dough
 z: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L29)
+Defined in: [src/plugins/physics/runtime/backend.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L30)

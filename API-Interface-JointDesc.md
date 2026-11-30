@@ -1,6 +1,6 @@
 # Interface: JointDesc\<D\>
 
-Defined in: [src/plugins/physics/runtime/backend.ts:203](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L203)
+Defined in: [src/plugins/physics/runtime/backend.ts:204](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L204)
 
 ## Type Parameters
 
@@ -16,7 +16,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:203](https://github.com/doug
 readonly anchor1: D["vec"];
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:208](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L208)
+Defined in: [src/plugins/physics/runtime/backend.ts:209](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L209)
 
 The joint's anchor in each body's frame.
 
@@ -28,7 +28,7 @@ The joint's anchor in each body's frame.
 readonly anchor2: D["vec"];
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:209](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L209)
+Defined in: [src/plugins/physics/runtime/backend.ts:210](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L210)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:209](https://github.com/doug
 readonly axis?: D["vec"];
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:214](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L214)
+Defined in: [src/plugins/physics/runtime/backend.ts:215](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L215)
 
 2D prismatic joints: the axis in body1's frame.
 
@@ -50,7 +50,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:214](https://github.com/doug
 readonly body1: BackendBody<D>;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:205](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L205)
+Defined in: [src/plugins/physics/runtime/backend.ts:206](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L206)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:205](https://github.com/doug
 readonly body2: BackendBody<D>;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:206](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L206)
+Defined in: [src/plugins/physics/runtime/backend.ts:207](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L207)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:206](https://github.com/doug
 readonly contacts: boolean;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:222](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L222)
+Defined in: [src/plugins/physics/runtime/backend.ts:223](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L223)
 
 Whether the two bodies' colliders collide.
 
@@ -82,7 +82,7 @@ Whether the two bodies' colliders collide.
 readonly damping?: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:218](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L218)
+Defined in: [src/plugins/physics/runtime/backend.ts:219](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L219)
 
 ***
 
@@ -92,7 +92,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:218](https://github.com/doug
 readonly frame1?: D["rot"];
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:211](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L211)
+Defined in: [src/plugins/physics/runtime/backend.ts:212](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L212)
 
 The joint's frame in each body's frame (3D: its x axis is the hinge or slider axis; 2D fixed joints: the angle between the bodies).
 
@@ -104,7 +104,7 @@ The joint's frame in each body's frame (3D: its x axis is the hinge or slider ax
 readonly frame2?: D["rot"];
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:212](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L212)
+Defined in: [src/plugins/physics/runtime/backend.ts:213](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L213)
 
 ***
 
@@ -114,7 +114,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:212](https://github.com/doug
 readonly kind: D["jointKind"];
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:204](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L204)
+Defined in: [src/plugins/physics/runtime/backend.ts:205](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L205)
 
 ***
 
@@ -124,7 +124,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:204](https://github.com/doug
 readonly length?: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:216](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L216)
+Defined in: [src/plugins/physics/runtime/backend.ts:217](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L217)
 
 Rope: its longest; spring: its rest length.
 
@@ -136,7 +136,7 @@ Rope: its longest; spring: its rest length.
 readonly limits?: readonly [number, number] | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:220](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L220)
+Defined in: [src/plugins/physics/runtime/backend.ts:221](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L221)
 
 Revolute and prismatic limits when made.
 
@@ -148,4 +148,4 @@ Revolute and prismatic limits when made.
 readonly stiffness?: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:217](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L217)
+Defined in: [src/plugins/physics/runtime/backend.ts:218](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L218)

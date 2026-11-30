@@ -1,6 +1,6 @@
 # Interface: PhysicsQuat
 
-Defined in: [src/plugins/physics/runtime/backend.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L31)
+Defined in: [src/plugins/physics/runtime/backend.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L32)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:31](https://github.com/dough
 w: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L35)
+Defined in: [src/plugins/physics/runtime/backend.ts:36](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L36)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:35](https://github.com/dough
 x: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L32)
+Defined in: [src/plugins/physics/runtime/backend.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L33)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:32](https://github.com/dough
 y: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L33)
+Defined in: [src/plugins/physics/runtime/backend.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L34)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [src/plugins/physics/runtime/backend.ts:33](https://github.com/dough
 z: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L34)
+Defined in: [src/plugins/physics/runtime/backend.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L35)

@@ -1,6 +1,6 @@
 # Interface: LocaleLanguage
 
-Defined in: [src/engine/localisation/Locale.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L32)
+Defined in: [src/engine/localisation/Locale.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L33)
 
 A shipped language, as `Locale.languages` lists it.
 
@@ -12,7 +12,7 @@ A shipped language, as `Locale.languages` lists it.
 readonly code: string;
 ```
 
-Defined in: [src/engine/localisation/Locale.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L33)
+Defined in: [src/engine/localisation/Locale.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L34)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/engine/localisation/Locale.ts:33](https://github.com/doughtnerd
 readonly direction: "ltr" | "rtl";
 ```
 
-Defined in: [src/engine/localisation/Locale.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L38)
+Defined in: [src/engine/localisation/Locale.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L39)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/engine/localisation/Locale.ts:38](https://github.com/doughtnerd
 readonly fallback: readonly string[];
 ```
 
-Defined in: [src/engine/localisation/Locale.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L37)
+Defined in: [src/engine/localisation/Locale.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L38)
 
 The languages its keys fall back to, in order (its own list, then the project's).
 
@@ -44,6 +44,6 @@ The languages its keys fall back to, in order (its own list, then the project's)
 readonly name: string;
 ```
 
-Defined in: [src/engine/localisation/Locale.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L35)
+Defined in: [src/engine/localisation/Locale.ts:36](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L36)
 
 Its name in itself (`Français`), for a language menu.

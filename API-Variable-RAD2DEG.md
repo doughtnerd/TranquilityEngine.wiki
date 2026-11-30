@@ -4,4 +4,4 @@
 const RAD2DEG: number;
 ```
 
-Defined in: [src/engine/core/math.ts:12](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/math.ts#L12)
+Defined in: [src/engine/core/mathf.ts:4](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/mathf.ts#L4)

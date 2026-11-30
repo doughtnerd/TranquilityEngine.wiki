@@ -4,7 +4,7 @@
 const Audio: object;
 ```
 
-Defined in: [src/plugins/audio/runtime/Audio.ts:257](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/Audio.ts#L257)
+Defined in: [src/plugins/audio/runtime/Audio.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/Audio.ts#L55)
 
 One-shot and global audio helpers.
 
@@ -462,7 +462,7 @@ Fade out every snapshot game code started (the shorthand's way back to the plain
 
 ##### fadeSeconds?
 
-`number` = `0.5`
+`number`
 
 #### Returns
 
