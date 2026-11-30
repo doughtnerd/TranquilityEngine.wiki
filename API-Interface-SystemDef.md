@@ -1,6 +1,6 @@
 # Interface: SystemDef
 
-Defined in: [src/engine/core/systems.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L37)
+Defined in: [src/engine/core/systems.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L38)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/core/systems.ts:37](https://github.com/doughtnerd/Tranqu
 readonly after?: readonly string[];
 ```
 
-Defined in: [src/engine/core/systems.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L41)
+Defined in: [src/engine/core/systems.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L42)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/engine/core/systems.ts:41](https://github.com/doughtnerd/Tranqu
 readonly before?: readonly string[];
 ```
 
-Defined in: [src/engine/core/systems.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L42)
+Defined in: [src/engine/core/systems.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L43)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/engine/core/systems.ts:42](https://github.com/doughtnerd/Tranqu
 readonly name: string;
 ```
 
-Defined in: [src/engine/core/systems.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L39)
+Defined in: [src/engine/core/systems.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L40)
 
 Unique name, e.g. `game.ScrollSystem`. Other systems can order against it.
 
@@ -42,7 +42,7 @@ Unique name, e.g. `game.ScrollSystem`. Other systems can order against it.
 readonly phase: Phase;
 ```
 
-Defined in: [src/engine/core/systems.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L40)
+Defined in: [src/engine/core/systems.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L41)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/engine/core/systems.ts:40](https://github.com/doughtnerd/Tranqu
 readonly predicted?: boolean;
 ```
 
-Defined in: [src/engine/core/systems.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L66)
+Defined in: [src/engine/core/systems.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L67)
 
 A predicted system (ADR 0033 §6, T13; Unity's `PredictedSimulationSystemGroup`): it moves the
 state the owning client predicts. fixedUpdate only. Default false.
@@ -77,7 +77,7 @@ data fields listed in `replicate(def, { predicted })`, behavior fields declared
 readonly query?: readonly QueryTerm[];
 ```
 
-Defined in: [src/engine/core/systems.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L44)
+Defined in: [src/engine/core/systems.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L45)
 
 Rows include only nodes that are active in the hierarchy and have every term.
 
@@ -89,7 +89,7 @@ Rows include only nodes that are active in the hierarchy and have every term.
 readonly worlds?: readonly WorldTag[];
 ```
 
-Defined in: [src/engine/core/systems.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L49)
+Defined in: [src/engine/core/systems.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L50)
 
 Tags of the Worlds this system is meant for (ADR 0032): it runs in Worlds with any of them
 (`"*"`: every World). Default `["default", "local"]`. Adding it to a World by name works regardless.
@@ -102,7 +102,7 @@ Tags of the Worlds this system is meant for (ADR 0032): it runs in Worlds with a
 run(rows, ctx): void;
 ```
 
-Defined in: [src/engine/core/systems.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L68)
+Defined in: [src/engine/core/systems.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L69)
 
 `rows` iterates row by row, and gives typed-array columns for hot loops (`rows.column`, ADR 0064).
 
