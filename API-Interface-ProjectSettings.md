@@ -161,7 +161,7 @@ maxPlayers: number;
 languages: LanguageSettings;
 ```
 
-Defined in: [src/engine/localisation/languages.ts:345](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/languages.ts#L345)
+Defined in: [src/engine/localisation/languages.ts:351](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/languages.ts#L351)
 
 The game's languages for text and audio (ADR 0354 §1, 0356 §3, 0357 §2): codes, reference, default, fallbacks,
 shipping, fonts, direction, voice. Omitted: English only (`localisation/languages.ts`).

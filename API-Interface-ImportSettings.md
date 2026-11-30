@@ -316,6 +316,19 @@ Defined in: [src/engine/scene/importSettings.ts:232](https://github.com/doughtne
 
 ***
 
+### unknownKeys?
+
+```ts
+unknownKeys?: Readonly<Record<string, unknown>>;
+```
+
+Defined in: [src/engine/scene/importSettings.ts:272](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L272)
+
+Top-level keys this engine doesn't know (a newer engine's, a tool's), kept as written so rewriting the sidecar
+doesn't lose them (ADR 0574); written back after the known keys. Absent when there are none.
+
+***
+
 ### upAxis
 
 ```ts

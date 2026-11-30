@@ -1,6 +1,6 @@
 # Class: Decals
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:214](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L214)
+Defined in: [src/plugins/decals/runtime/Decals.ts:219](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L219)
 
 Spawned decals in the current World (see the file comment).
 
@@ -14,7 +14,7 @@ Spawned decals in the current World (see the file comment).
 get static count(): number;
 ```
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:277](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L277)
+Defined in: [src/plugins/decals/runtime/Decals.ts:282](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L282)
 
 How many spawned decals the current World has (fading ones included).
 
@@ -30,7 +30,7 @@ How many spawned decals the current World has (fading ones included).
 static clear(): void;
 ```
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:272](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L272)
+Defined in: [src/plugins/decals/runtime/Decals.ts:277](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L277)
 
 Remove every spawned decal in the current World at once.
 
@@ -46,7 +46,7 @@ Remove every spawned decal in the current World at once.
 static project(options): DecalHandle;
 ```
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:218](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L218)
+Defined in: [src/plugins/decals/runtime/Decals.ts:223](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L223)
 
 Place a 3D decal: a box projecting along its +Z onto the opaque surfaces inside it.
 
@@ -68,7 +68,7 @@ Place a 3D decal: a box projecting along its +Z onto the opaque surfaces inside 
 static stamp(options): DecalHandle;
 ```
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:245](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L245)
+Defined in: [src/plugins/decals/runtime/Decals.ts:250](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L250)
 
 Stamp a 2D decal: a sprite on a sorting layer, optionally clipped to another node's sprite.
 

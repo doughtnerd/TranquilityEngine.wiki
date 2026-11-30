@@ -94,7 +94,7 @@ frame (or immediately when the engine isn't mid-frame). Resolves with the new sc
 static preload(paths): Promise<void>;
 ```
 
-Defined in: [src/engine/scene/SceneManager.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L95)
+Defined in: [src/engine/scene/SceneManager.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L101)
 
 Warm up prefabs and materials ahead of time (ADR 0080): their textures and models load, and the
 renderer draws each once, hidden, so the shader pipelines they need exist before they're spawned.
@@ -123,7 +123,7 @@ await SceneManager.preload(["prefabs/boss.prefab.json"]);
 static unload(scene): void;
 ```
 
-Defined in: [src/engine/scene/SceneManager.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L103)
+Defined in: [src/engine/scene/SceneManager.ts:109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L109)
 
 Unload a scene node and everything in it (at the end of the frame).
 

@@ -532,9 +532,10 @@ Add a point (world space) now, as if the node had passed it: it ages like any ot
 clear(): void;
 ```
 
-Defined in: [src/plugins/lines/runtime/TrailRenderer.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/lines/runtime/TrailRenderer.ts#L65)
+Defined in: [src/plugins/lines/runtime/TrailRenderer.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/lines/runtime/TrailRenderer.ts#L68)
 
 Remove every point: after a teleport, a respawn or a network snap, so the trail doesn't streak across the jump.
+Not an ageing out: `autodestruct` doesn't destroy the node for it.
 
 #### Returns
 

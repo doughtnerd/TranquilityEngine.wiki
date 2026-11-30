@@ -14,7 +14,7 @@ readonly clip?: GameObject | null;
 
 Defined in: [src/plugins/decals/runtime/Decals.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L69)
 
-A node whose sprite clips the stamp (drawn only where it is opaque). Default: none.
+A node whose sprite clips the stamp (drawn only where it is opaque). Default: none. Destroying the node removes the decal.
 
 ***
 
