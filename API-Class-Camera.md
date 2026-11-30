@@ -1,6 +1,6 @@
 # Class: Camera
 
-Defined in: [src/engine/render/components.ts:162](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L162)
+Defined in: [src/engine/render/camera.ts:18](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L18)
 
 Renders the scene from its node's position, looking along +Z (left-handed, ADR 0164).
 
@@ -32,7 +32,7 @@ new Camera(): Camera;
 backgroundColor: Color | null = null;
 ```
 
-Defined in: [src/engine/render/components.ts:173](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L173)
+Defined in: [src/engine/render/camera.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L29)
 
 Clear color; null uses the project's display background color.
 
@@ -44,7 +44,7 @@ Clear color; null uses the project's display background color.
 depth: number = 0;
 ```
 
-Defined in: [src/engine/render/components.ts:171](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L171)
+Defined in: [src/engine/render/camera.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L27)
 
 Cameras render in ascending depth order.
 
@@ -56,7 +56,7 @@ Cameras render in ascending depth order.
 far: number = 1000;
 ```
 
-Defined in: [src/engine/render/components.ts:169](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L169)
+Defined in: [src/engine/render/camera.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L25)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/engine/render/components.ts:169](https://github.com/doughtnerd/
 fieldOfView: number = 60;
 ```
 
-Defined in: [src/engine/render/components.ts:167](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L167)
+Defined in: [src/engine/render/camera.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L23)
 
 Vertical field of view in degrees (perspective).
 
@@ -78,7 +78,7 @@ Vertical field of view in degrees (perspective).
 near: number = 0.1;
 ```
 
-Defined in: [src/engine/render/components.ts:168](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L168)
+Defined in: [src/engine/render/camera.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L24)
 
 ***
 
@@ -88,7 +88,7 @@ Defined in: [src/engine/render/components.ts:168](https://github.com/doughtnerd/
 occlusionCulling: boolean = true;
 ```
 
-Defined in: [src/engine/render/components.ts:201](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L201)
+Defined in: [src/engine/render/camera.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L59)
 
 Skip drawing objects hidden behind others (ADR 0543 §4). Takes effect for perspective cameras drawing to the canvas
 only: orthographic and render-texture cameras never occlusion-cull, and the quality tier can turn it off for every
@@ -102,7 +102,7 @@ camera (`occlusionBuffer`).
 orthographicSize: number = 5;
 ```
 
-Defined in: [src/engine/render/components.ts:165](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L165)
+Defined in: [src/engine/render/camera.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L21)
 
 Half the vertical view size in world units (orthographic).
 
@@ -114,7 +114,7 @@ Half the vertical view size in world units (orthographic).
 pixelPerfect: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:186](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L186)
+Defined in: [src/engine/render/camera.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L42)
 
 Orthographic only. Zooms the view by a whole number so each sprite texel covers an integer
 number of screen (device) pixels, and snaps the camera's position to that pixel grid (ADR 0014).
@@ -128,7 +128,7 @@ number of screen (device) pixels, and snaps the camera's position to that pixel 
 pixelSnapping: boolean = true;
 ```
 
-Defined in: [src/engine/render/components.ts:188](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L188)
+Defined in: [src/engine/render/camera.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L44)
 
 With `pixelPerfect` on, sprites' world positions snap to the texel grid (1 / pixelsPerUnit units) when drawn.
 
@@ -140,7 +140,7 @@ With `pixelPerfect` on, sprites' world positions snap to the texel grid (1 / pix
 projection: Projection = "orthographic";
 ```
 
-Defined in: [src/engine/render/components.ts:163](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L163)
+Defined in: [src/engine/render/camera.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L19)
 
 ***
 
@@ -150,11 +150,13 @@ Defined in: [src/engine/render/components.ts:163](https://github.com/doughtnerd/
 targetTexture: string = "";
 ```
 
-Defined in: [src/engine/render/components.ts:194](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L194)
+Defined in: [src/engine/render/camera.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L52)
 
 A render texture asset (`*.rendertexture.json`, ADR 0109) to draw into instead of the canvas.
 Materials, sprites and UI images that name the same asset show what the camera sees (a frame
 later: cameras drawing into textures draw after the ones on the canvas). Empty: the canvas.
+A camera drawing into a texture draws on the texture's pixels, ignoring its viewport rectangle: its
+aspect, rays and screen points are the texture's (pixels from its top-left), as in Unity (ADR 0558).
 
 ***
 
@@ -164,7 +166,7 @@ later: cameras drawing into textures draw after the ones on the canvas). Empty: 
 viewportPosition: Vector2;
 ```
 
-Defined in: [src/engine/render/components.ts:178](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L178)
+Defined in: [src/engine/render/camera.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L34)
 
 The camera's rectangle on the canvas: the bottom-left corner as fractions of the canvas, like
 Unity's Viewport Rect (ADR 0056). The default 0,0 / 1,1 covers the whole canvas.
@@ -177,7 +179,7 @@ Unity's Viewport Rect (ADR 0056). The default 0,0 / 1,1 covers the whole canvas.
 viewportSize: Vector2;
 ```
 
-Defined in: [src/engine/render/components.ts:180](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L180)
+Defined in: [src/engine/render/camera.ts:36](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L36)
 
 The camera's rectangle on the canvas: its width and height as fractions of the canvas (ADR 0056).
 
@@ -191,9 +193,9 @@ The camera's rectangle on the canvas: its width and height as fractions of the c
 get aspect(): number;
 ```
 
-Defined in: [src/engine/render/components.ts:235](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L235)
+Defined in: [src/engine/render/camera.ts:97](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L97)
 
-Width / height of the camera's viewport rectangle on the canvas (ADR 0073).
+Width / height of what the camera draws: its viewport rectangle on the canvas, or its render texture (ADR 0073, 0558). The renderer draws at this aspect.
 
 ##### Returns
 
@@ -405,7 +407,7 @@ Throws for a World no Engine owns.
 get static main(): Camera | null;
 ```
 
-Defined in: [src/engine/render/components.ts:204](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L204)
+Defined in: [src/engine/render/camera.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L62)
 
 The enabled camera with the lowest depth in the current World (ADR 0032).
 
@@ -454,10 +456,10 @@ World throws.
 screenPointToRay(point): Ray;
 ```
 
-Defined in: [src/engine/render/components.ts:301](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L301)
+Defined in: [src/engine/render/camera.ts:163](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L163)
 
 The world ray through a canvas point in pixels, origin top-left, as `Input.mousePosition`
-(ADR 0073). Perspective rays start at the camera; orthographic rays are parallel to its view
+(ADR 0073); for a camera drawing into a render texture, a point in the texture's pixels (ADR 0558). Perspective rays start at the camera; orthographic rays are parallel to its view
 direction and start on the camera's plane.
 
 #### Parameters
@@ -478,7 +480,7 @@ direction and start on the camera's plane.
 viewportPointToRay(point): Ray;
 ```
 
-Defined in: [src/engine/render/components.ts:307](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L307)
+Defined in: [src/engine/render/camera.ts:169](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L169)
 
 Like `screenPointToRay`, from viewport coordinates 0 to 1 with the origin bottom-left, as in Unity.
 
@@ -500,11 +502,12 @@ Like `screenPointToRay`, from viewport coordinates 0 to 1 with the origin bottom
 worldToScreenPoint(p): Vector3;
 ```
 
-Defined in: [src/engine/render/components.ts:316](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L316)
+Defined in: [src/engine/render/camera.ts:179](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L179)
 
 A world point's place on the canvas: x and y in pixels (origin top-left, like
 `Input.mousePosition`), z the distance in front of the camera along its view direction (negative
-means behind it, where x and y are mirrored and not meaningful) (ADR 0073).
+means behind it, where x and y are mirrored and not meaningful) (ADR 0073). A camera drawing into a
+render texture answers in the texture's pixels (ADR 0558).
 
 #### Parameters
 

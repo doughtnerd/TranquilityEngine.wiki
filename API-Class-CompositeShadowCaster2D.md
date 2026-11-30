@@ -1,6 +1,6 @@
 # Class: CompositeShadowCaster2D
 
-Defined in: [src/engine/render/components.ts:150](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L150)
+Defined in: [src/engine/render/components.ts:148](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L148)
 
 Merges the ShadowCaster2Ds on its node and below it into one caster (ADR 0415, Unity's Composite Shadow Caster 2D):
 their outlines cast together with these settings (their own are ignored), and edges inside another member's outline
@@ -34,7 +34,7 @@ new CompositeShadowCaster2D(): CompositeShadowCaster2D;
 castShadows: boolean = true;
 ```
 
-Defined in: [src/engine/render/components.ts:151](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L151)
+Defined in: [src/engine/render/components.ts:149](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L149)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/engine/render/components.ts:151](https://github.com/doughtnerd/
 selfShadows: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:153](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L153)
+Defined in: [src/engine/render/components.ts:151](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L151)
 
 Shadow the members' interiors too. Off: what lies behind is dark and their faces stay lit.
 
@@ -56,7 +56,7 @@ Shadow the members' interiors too. Off: what lies behind is dark and their faces
 shadowMask: string[] = [];
 ```
 
-Defined in: [src/engine/render/components.ts:155](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L155)
+Defined in: [src/engine/render/components.ts:153](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L153)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/engine/render/components.ts:155](https://github.com/doughtnerd/
 targetSortingLayers: string[] = [];
 ```
 
-Defined in: [src/engine/render/components.ts:154](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L154)
+Defined in: [src/engine/render/components.ts:152](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L152)
 
 ## Accessors
 
