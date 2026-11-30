@@ -1,6 +1,6 @@
 # Class: CameraShake
 
-Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L22)
+Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L21)
 
 Base class for everything attached to a node: built-in engine components and user
 GameBehaviors (ADR 0007, 0009). Instances are created by the engine
@@ -34,7 +34,7 @@ new CameraShake(): CameraShake;
 amplitudeGain: number = 1;
 ```
 
-Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L26)
+Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L25)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:26](https://github.
 channels: string[] = [];
 ```
 
-Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L32)
+Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L31)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:32](https://github.
 frequencyGain: number = 1;
 ```
 
-Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L28)
+Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L27)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:28](https://github.
 impulseGain: number = 1;
 ```
 
-Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L30)
+Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L29)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:30](https://github.
 noise: "none" | "handheldSubtle" | "handheld" | "handheldWild" | "shake6D" = "none";
 ```
 
-Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L24)
+Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L23)
 
 ***
 
@@ -84,7 +84,7 @@ Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:24](https://github.
 positionScale: Vector3;
 ```
 
-Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L34)
+Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L33)
 
 ***
 
@@ -94,7 +94,7 @@ Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:34](https://github.
 rotationScale: Vector3;
 ```
 
-Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:36](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L36)
+Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L35)
 
 ***
 
@@ -104,7 +104,7 @@ Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:36](https://github.
 seed: number = 0;
 ```
 
-Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L44)
+Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L43)
 
 ***
 
@@ -114,7 +114,7 @@ Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:44](https://github.
 timeMode: "scaled" | "unscaled" = "scaled";
 ```
 
-Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L42)
+Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L41)
 
 ***
 
@@ -124,7 +124,7 @@ Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:42](https://github.
 use2DDistance: boolean = false;
 ```
 
-Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L40)
+Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L39)
 
 ***
 
@@ -134,7 +134,7 @@ Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:40](https://github.
 useCameraSpace: boolean = true;
 ```
 
-Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L38)
+Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L37)
 
 ## Accessors
 
@@ -250,7 +250,7 @@ The node this component is on.
 get offsetPosition(): Vector3;
 ```
 
-Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L52)
+Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L51)
 
 This frame's shake movement, in the camera's space (world units).
 
@@ -268,7 +268,7 @@ This frame's shake movement, in the camera's space (world units).
 get offsetRotation(): Vector3;
 ```
 
-Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L57)
+Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L56)
 
 This frame's shake turn, in degrees (pitch X, yaw Y, roll Z).
 
@@ -413,7 +413,7 @@ shake(
 ): void;
 ```
 
-Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L65)
+Defined in: [src/plugins/camera-shake/runtime/CameraShake.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/camera-shake/runtime/CameraShake.ts#L64)
 
 Shake this camera only, now, with no position or falloff: screen shake for a hit taken, a UI moment. `strength`
 1 moves the view about 0.25 world units; `duration` defaults to the preset's.
