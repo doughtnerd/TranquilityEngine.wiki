@@ -26,7 +26,7 @@ readonly layer?: AnimatorLayer;
 
 Defined in: [src/plugins/animation/runtime/types.ts:118](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/types.ts#L118)
 
-Stop what plays on this layer of the implicit graph.
+Stop what plays on this layer of the implicit graph (on an Animator with a graph, without `slot`: ignored with a warning).
 
 ***
 
