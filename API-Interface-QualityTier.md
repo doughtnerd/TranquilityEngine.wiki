@@ -182,7 +182,7 @@ particles: ParticleQuality;
 
 Defined in: [src/engine/core/graphics.ts:117](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L117)
 
-Particle budget (ADR 0057): scales every ParticleSystem's emission and max particles by `PARTICLE_SCALE`.
+Particle budget (ADR 0057): scales every ParticleSystem's emission rates and bursts by `PARTICLE_SCALE` (not its particle limit).
 
 ***
 

@@ -26,7 +26,7 @@ speed: number;
 
 Defined in: [src/engine/render/water/gerstner.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/gerstner.ts#L29)
 
-Units per second; 0 uses the deep-water speed √(g·L/2π).
+Units per second; 0 uses the deep-water speed √(g·L/2π), and a negative speed runs the wave backward.
 
 ***
 

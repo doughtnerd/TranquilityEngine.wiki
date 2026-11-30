@@ -168,7 +168,7 @@ waves: WaterWave[];
 
 Defined in: [src/engine/render/water/WaterSurface.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L46)
 
-Up to 8 waves: `direction` (degrees, 0 = +X), `wavelength`, `steepness` 0–1, `speed` (0: deep-water speed).
+Up to 8 waves: `direction` (degrees, 0 = +X), `wavelength`, `steepness` 0–1, `speed` (0: deep-water speed; negative: backward).
 
 ***
 
