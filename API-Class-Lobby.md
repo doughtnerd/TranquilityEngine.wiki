@@ -1,6 +1,6 @@
 # Class: Lobby
 
-Defined in: [src/engine/net/lobby/client.ts:427](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L427)
+Defined in: [src/engine/net/lobby/client.ts:539](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L539)
 
 Lobbies and matchmaking (ADR 0068), client side: static and page-wide, usable from any World.
 Menus poll its state.
@@ -21,13 +21,32 @@ if (Lobby.state === "room") Lobby.setReady(true);
 get static error(): string;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:455](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L455)
+Defined in: [src/engine/net/lobby/client.ts:567](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L567)
 
 The last refusal or disconnect reason ("" for none).
 
 ##### Returns
 
 `string`
+
+***
+
+### matchLoading
+
+#### Get Signature
+
+```ts
+get static matchLoading(): LoadProgress | null;
+```
+
+Defined in: [src/engine/net/lobby/client.ts:595](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L595)
+
+While a match loads behind the menu (ADR 0616): how far it has come (`progress` 0..1, `phase`), for a
+loading bar. Non-null from the lobby starting the match until the match World takes the screen.
+
+##### Returns
+
+[`LoadProgress`](API-Interface-LoadProgress) \| `null`
 
 ***
 
@@ -39,7 +58,7 @@ The last refusal or disconnect reason ("" for none).
 get static matchWorld(): WorldHandle | null;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:475](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L475)
+Defined in: [src/engine/net/lobby/client.ts:587](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L587)
 
 The match client World while a match plays, else null.
 
@@ -57,7 +76,7 @@ The match client World while a match plays, else null.
 get static me(): LobbyMe | null;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:470](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L470)
+Defined in: [src/engine/net/lobby/client.ts:582](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L582)
 
 The player's slot and whether they host their room, or null outside a room.
 
@@ -75,7 +94,7 @@ The player's slot and whether they host their room, or null outside a room.
 get static room(): LobbyRoom | null;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:465](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L465)
+Defined in: [src/engine/net/lobby/client.ts:577](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L577)
 
 The room the player is in (members, ready flags, host, settings, countdown), or null.
 
@@ -93,7 +112,7 @@ The room the player is in (members, ready flags, host, settings, countdown), or 
 get static rooms(): readonly LobbyRoomInfo[];
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:460](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L460)
+Defined in: [src/engine/net/lobby/client.ts:572](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L572)
 
 Public rooms: code, name, member count, settings.
 
@@ -111,7 +130,7 @@ readonly [`LobbyRoomInfo`](API-Interface-LobbyRoomInfo)[]
 get static state(): LobbyState;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:450](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L450)
+Defined in: [src/engine/net/lobby/client.ts:562](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L562)
 
 `"offline" | "connecting" | "lobby" | "room" | "starting" | "match"`.
 
@@ -131,7 +150,7 @@ static connect(
 ): void;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:441](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L441)
+Defined in: [src/engine/net/lobby/client.ts:553](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L553)
 
 Connect to a lobby server (`"ws://host:7777"`), or `"local"` to run the project's lobby World in this page. Returns at once.
 
@@ -161,7 +180,7 @@ Connect to a lobby server (`"ws://host:7777"`), or `"local"` to run the project'
 static createRoom(options?): void;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:483](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L483)
+Defined in: [src/engine/net/lobby/client.ts:603](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L603)
 
 #### Parameters
 
@@ -191,7 +210,7 @@ Defined in: [src/engine/net/lobby/client.ts:483](https://github.com/doughtnerd/T
 static disconnect(): void;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:445](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L445)
+Defined in: [src/engine/net/lobby/client.ts:557](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L557)
 
 #### Returns
 
@@ -205,7 +224,7 @@ Defined in: [src/engine/net/lobby/client.ts:445](https://github.com/doughtnerd/T
 static host(world, options): void;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:434](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L434)
+Defined in: [src/engine/net/lobby/client.ts:546](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L546)
 
 Turn on the lobby service in a server World (as a World config's `"lobby"` does).
 
@@ -231,7 +250,7 @@ Turn on the lobby service in a server World (as a World config's `"lobby"` does)
 static joinRoom(code): void;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:487](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L487)
+Defined in: [src/engine/net/lobby/client.ts:607](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L607)
 
 #### Parameters
 
@@ -251,7 +270,7 @@ Defined in: [src/engine/net/lobby/client.ts:487](https://github.com/doughtnerd/T
 static kick(slot): void;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:505](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L505)
+Defined in: [src/engine/net/lobby/client.ts:625](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L625)
 
 Host only.
 
@@ -273,7 +292,7 @@ Host only.
 static leaveMatch(): void;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:515](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L515)
+Defined in: [src/engine/net/lobby/client.ts:635](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L635)
 
 Leave the running match and go back to the room.
 
@@ -289,7 +308,7 @@ Leave the running match and go back to the room.
 static leaveRoom(): void;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:491](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L491)
+Defined in: [src/engine/net/lobby/client.ts:611](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L611)
 
 #### Returns
 
@@ -303,7 +322,7 @@ Defined in: [src/engine/net/lobby/client.ts:491](https://github.com/doughtnerd/T
 static quickMatch(settings?): void;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:479](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L479)
+Defined in: [src/engine/net/lobby/client.ts:599](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L599)
 
 #### Parameters
 
@@ -323,7 +342,7 @@ Defined in: [src/engine/net/lobby/client.ts:479](https://github.com/doughtnerd/T
 static setReady(ready): void;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:495](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L495)
+Defined in: [src/engine/net/lobby/client.ts:615](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L615)
 
 #### Parameters
 
@@ -343,7 +362,7 @@ Defined in: [src/engine/net/lobby/client.ts:495](https://github.com/doughtnerd/T
 static setSetting(key, value): void;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:500](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L500)
+Defined in: [src/engine/net/lobby/client.ts:620](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L620)
 
 Host only.
 
@@ -369,7 +388,7 @@ Host only.
 static start(): void;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:510](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L510)
+Defined in: [src/engine/net/lobby/client.ts:630](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L630)
 
 Host only: start once the room has `minPlayers`.
 

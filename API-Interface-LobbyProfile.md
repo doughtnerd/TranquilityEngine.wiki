@@ -1,6 +1,6 @@
 # Interface: LobbyProfile
 
-Defined in: [src/engine/net/lobby/client.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L32)
+Defined in: [src/engine/net/lobby/client.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L39)
 
 The player as the lobby shows them to others.
 
@@ -12,4 +12,4 @@ The player as the lobby shows them to others.
 readonly name: string;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L33)
+Defined in: [src/engine/net/lobby/client.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L40)

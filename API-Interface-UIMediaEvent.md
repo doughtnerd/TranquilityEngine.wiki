@@ -22,8 +22,8 @@ The element's component.
 
 ```ts
 readonly type: 
-  | "waiting"
   | "playing"
+  | "waiting"
   | "error"
   | "play"
   | "pause"

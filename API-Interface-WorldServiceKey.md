@@ -1,6 +1,6 @@
 # Interface: WorldServiceKey\<T\>
 
-Defined in: [src/engine/core/worldServices.ts:351](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worldServices.ts#L351)
+Defined in: [src/engine/core/worldServices.ts:393](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worldServices.ts#L393)
 
 A typed key for a World service, made by `defineWorldService`.
 
@@ -18,7 +18,7 @@ A typed key for a World service, made by `defineWorldService`.
 readonly __service?: T;
 ```
 
-Defined in: [src/engine/core/worldServices.ts:354](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worldServices.ts#L354)
+Defined in: [src/engine/core/worldServices.ts:396](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worldServices.ts#L396)
 
 Type only: never set.
 
@@ -30,4 +30,4 @@ Type only: never set.
 readonly id: string;
 ```
 
-Defined in: [src/engine/core/worldServices.ts:352](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worldServices.ts#L352)
+Defined in: [src/engine/core/worldServices.ts:394](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worldServices.ts#L394)

@@ -2301,8 +2301,8 @@ Defined in: [src/engine/ui/components.ts:704](https://github.com/doughtnerd/Tran
 
 ##### type
 
-  \| `"waiting"`
   \| `"playing"`
+  \| `"waiting"`
   \| `"error"`
   \| `"play"`
   \| `"pause"`
@@ -2342,8 +2342,8 @@ Defined in: [src/engine/ui/components.ts:700](https://github.com/doughtnerd/Tran
 
 ##### type
 
-  \| `"waiting"`
   \| `"playing"`
+  \| `"waiting"`
   \| `"error"`
   \| `"play"`
   \| `"pause"`

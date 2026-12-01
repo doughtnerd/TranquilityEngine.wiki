@@ -1,6 +1,6 @@
 # Interface: LobbyConnectOptions
 
-Defined in: [src/engine/net/lobby/client.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L37)
+Defined in: [src/engine/net/lobby/client.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L44)
 
 Options for `Lobby.connect`.
 
@@ -12,7 +12,7 @@ Options for `Lobby.connect`.
 readonly link?: Readonly<Record<string, unknown>>;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L41)
+Defined in: [src/engine/net/lobby/client.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L48)
 
 Other link options for the lobby connection (timeouts, loopback conditions).
 
@@ -24,6 +24,6 @@ Other link options for the lobby connection (timeouts, loopback conditions).
 readonly transport?: string;
 ```
 
-Defined in: [src/engine/net/lobby/client.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L39)
+Defined in: [src/engine/net/lobby/client.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/lobby/client.ts#L46)
 
 The transport: by default `"websocket"` for a `ws://` or `wss://` address, else `"loopback"`.

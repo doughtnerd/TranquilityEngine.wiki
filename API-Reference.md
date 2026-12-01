@@ -142,6 +142,7 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [Water](API-Class-Water)
 - [WaterSurface](API-Class-WaterSurface)
 - [WaterWake](API-Class-WaterWake)
+- [WorldUnloadedError](API-Class-WorldUnloadedError)
 
 ## Interfaces
 
@@ -263,6 +264,7 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [Lighting2DSettings](API-Interface-Lighting2DSettings)
 - [LineOptions](API-Interface-LineOptions)
 - [LinkConfig](API-Interface-LinkConfig)
+- [LoadProgress](API-Interface-LoadProgress)
 - [LoadSceneOptions](API-Interface-LoadSceneOptions)
 - [LobbyConnectOptions](API-Interface-LobbyConnectOptions)
 - [LobbyMe](API-Interface-LobbyMe)
@@ -388,6 +390,7 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [VoxelLink2D](API-Interface-VoxelLink2D)
 - [WaterSample](API-Interface-WaterSample)
 - [WaterWave](API-Interface-WaterWave)
+- [WorldChange](API-Interface-WorldChange)
 - [WorldConfig](API-Interface-WorldConfig)
 - [WorldHandle](API-Interface-WorldHandle)
 - [WorldServiceKey](API-Interface-WorldServiceKey)
@@ -452,6 +455,8 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [Light2DType](API-Type-Light2DType)
 - [LightType](API-Type-LightType)
 - [ListFieldType](API-Type-ListFieldType)
+- [LoadPhase](API-Type-LoadPhase)
+- [LoadProgressCallback](API-Type-LoadProgressCallback)
 - [LobbyRoomState](API-Type-LobbyRoomState)
 - [LobbyState](API-Type-LobbyState)
 - [LodFade](API-Type-LodFade)
@@ -560,6 +565,8 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [Vec3Input](API-Type-Vec3Input)
 - [WaterWakeMode](API-Type-WaterWakeMode)
 - [WorldKind](API-Type-WorldKind)
+- [WorldLoadOptions](API-Type-WorldLoadOptions)
+- [WorldState](API-Type-WorldState)
 - [WorldTag](API-Type-WorldTag)
 
 ## Variables
@@ -640,6 +647,7 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [UIPreferences](API-Variable-UIPreferences)
 - [vec2](API-Variable-vec2)
 - [vec3](API-Variable-vec3)
+- [WORLD\_STATES](API-Variable-WORLD_STATES)
 
 ## Functions
 

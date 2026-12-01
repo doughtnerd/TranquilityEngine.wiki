@@ -1,6 +1,6 @@
 # Class: AudioSource
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L56)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:60](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L60)
 
 Plays a clip from its node. With `spatial` on it sounds from the node's position, panning and
 fading with distance from the World's AudioListener (ADR 0074).
@@ -8,6 +8,10 @@ fading with distance from the World's AudioListener (ADR 0074).
 ## Extends
 
 - [`Component`](API-Class-Component)
+
+## Implements
+
+- `AwakeWaiter`
 
 ## Constructors
 
@@ -33,7 +37,7 @@ new AudioSource(): AudioSource;
 ambisonicYaw: number = 0;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L87)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L91)
 
 ***
 
@@ -43,7 +47,7 @@ Defined in: [src/plugins/audio/runtime/AudioSource.ts:87](https://github.com/dou
 clip: string = "";
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L62)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L66)
 
 What to play: a clip (an audio file) or a playlist (`*.playlist.json`, ADR 0343). For a playlist, `loop` and `spatial`
 come from the asset and `minDistance`/`maxDistance` stretch its attenuation; `volume` and `pitch` still apply on top.
@@ -57,7 +61,7 @@ An old audio event file (`*.audioevent.json`) is refused with a message naming t
 dopplerLevel: number = 1;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L84)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L88)
 
 ***
 
@@ -67,7 +71,7 @@ Defined in: [src/plugins/audio/runtime/AudioSource.ts:84](https://github.com/dou
 loop: boolean = false;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L64)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L68)
 
 ***
 
@@ -77,7 +81,7 @@ Defined in: [src/plugins/audio/runtime/AudioSource.ts:64](https://github.com/dou
 maxDistance: number = 100;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L73)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:77](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L77)
 
 Spatial: the distance where the falloff stops, in metres.
 
@@ -89,7 +93,7 @@ Spatial: the distance where the falloff stops, in metres.
 minDistance: number = 1;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L71)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L75)
 
 Spatial: full volume inside this distance, in metres.
 
@@ -101,7 +105,7 @@ Spatial: full volume inside this distance, in metres.
 occlusion: boolean = true;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L83)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L87)
 
 ***
 
@@ -111,7 +115,7 @@ Defined in: [src/plugins/audio/runtime/AudioSource.ts:83](https://github.com/dou
 output: string = "";
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L78)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:82](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L82)
 
 The mixer bus this sound plays on (ADR 0097): a bus name from the project's Audio settings. Empty is Master.
 
@@ -123,7 +127,7 @@ The mixer bus this sound plays on (ADR 0097): a bus name from the project's Audi
 pitch: number = 1;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L67)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L71)
 
 Playback speed and pitch: 1 is normal, 2 an octave up.
 
@@ -135,7 +139,7 @@ Playback speed and pitch: 1 is normal, 2 an octave up.
 playOnAwake: boolean = true;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L65)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L69)
 
 ***
 
@@ -145,7 +149,7 @@ Defined in: [src/plugins/audio/runtime/AudioSource.ts:65](https://github.com/dou
 priority: number = 128;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L80)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L84)
 
 0..255. Mostly decides who is stolen when a voice limit is hit.
 
@@ -157,7 +161,7 @@ Defined in: [src/plugins/audio/runtime/AudioSource.ts:80](https://github.com/dou
 reverbSend: number = 1;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:85](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L85)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L89)
 
 ***
 
@@ -167,7 +171,7 @@ Defined in: [src/plugins/audio/runtime/AudioSource.ts:85](https://github.com/dou
 reverbSendCurve: Curve;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:86](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L86)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L90)
 
 ***
 
@@ -177,7 +181,7 @@ Defined in: [src/plugins/audio/runtime/AudioSource.ts:86](https://github.com/dou
 rolloff: Rolloff = "inverse";
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L75)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:79](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L79)
 
 Spatial: how volume falls between `minDistance` and `maxDistance`.
 
@@ -189,7 +193,7 @@ Spatial: how volume falls between `minDistance` and `maxDistance`.
 spatial: boolean = false;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L69)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L73)
 
 Sound from the node's position instead of flat. On the Babylon fallback, clips that stream play flat.
 
@@ -201,7 +205,7 @@ Sound from the node's position instead of flat. On the Babylon fallback, clips t
 volume: number = 1;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L63)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L67)
 
 ## Accessors
 
@@ -295,7 +299,7 @@ True when enabled, the node is active in the hierarchy, and the node is in a loa
 get isPlaying(): boolean;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:131](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L131)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:135](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L135)
 
 ##### Returns
 
@@ -333,7 +337,7 @@ The node this component is on.
 get occlusionGain(): number;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:120](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L120)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L124)
 
 ADR 0162 §1.2 (`occlusionGain`: the field `occlusion` holds the switch): the playing sound's smoothed dry occlusion gain, 1 open (and while not playing).
 
@@ -374,7 +378,7 @@ node when this component lives on a component node (ADR 0009).
 get panner(): AudioPanner | null;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:126](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L126)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:130](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L130)
 
 ADR 0162 §1.2: the panner the playing sound uses, or null when not playing (or on a backend without panners).
 
@@ -437,7 +441,7 @@ The Transform of the node this component is on, if it has one.
 get velocity(): Vector3;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:112](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L112)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:116](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L116)
 
 ADR 0162 §1.2: the source's velocity in world units per second (Doppler). Read-only: the Doppler pass's estimate (zero while not playing, or on a backend without it).
 
@@ -477,7 +481,7 @@ Throws for a World no Engine owns.
 getParameter(name): string | number | undefined;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:206](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L206)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:210](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L210)
 
 One of the playing playlist's parameters (else a global one); undefined for a clip or when not playing.
 
@@ -532,7 +536,7 @@ World throws.
 pause(): void;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:186](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L186)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:190](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L190)
 
 #### Returns
 
@@ -546,7 +550,7 @@ Defined in: [src/plugins/audio/runtime/AudioSource.ts:186](https://github.com/do
 play(): void;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:136](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L136)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:140](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L140)
 
 #### Returns
 
@@ -560,7 +564,7 @@ Defined in: [src/plugins/audio/runtime/AudioSource.ts:136](https://github.com/do
 release(): void;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:214](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L214)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:218](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L218)
 
 Key-off: the playing playlist's held loops, or a looping sample's held loop (ADR 0342, its sidecar's first loop),
 end by their exit settings. Does nothing for a clip without a held loop.
@@ -577,7 +581,7 @@ end by their exit settings. Does nothing for a clip without a held loop.
 resume(): void;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:193](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L193)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:197](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L197)
 
 #### Returns
 
@@ -591,7 +595,7 @@ Defined in: [src/plugins/audio/runtime/AudioSource.ts:193](https://github.com/do
 setParameter(name, value): void;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:201](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L201)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:205](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L205)
 
 Set one of the playing playlist's own parameters. Does nothing for a clip.
 
@@ -617,7 +621,7 @@ Set one of the playing playlist's own parameters. Does nothing for a clip.
 stop(): void;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioSource.ts:232](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L232)
+Defined in: [src/plugins/audio/runtime/AudioSource.ts:236](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioSource.ts#L236)
 
 #### Returns
 

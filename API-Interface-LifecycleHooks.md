@@ -375,6 +375,39 @@ Every fixed step after onTriggerEnter while the two still overlap (ADR 0093).
 
 ***
 
+### onWorldPause()?
+
+```ts
+onWorldPause?(): void;
+```
+
+Defined in: [src/engine/core/Component.ts:207](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L207)
+
+The World was paused (ADR 0615, `WorldHandle.pause()`): it stops stepping, and its sounds pause. Called once, at
+the transition; a paused World's scripts don't run until `onWorldResume`.
+
+#### Returns
+
+`void`
+
+***
+
+### onWorldResume()?
+
+```ts
+onWorldResume?(): void;
+```
+
+Defined in: [src/engine/core/Component.ts:209](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L209)
+
+The World was resumed after `onWorldPause` (ADR 0615). Content that waited held gets only `start`, at activation.
+
+#### Returns
+
+`void`
+
+***
+
 ### start()?
 
 ```ts

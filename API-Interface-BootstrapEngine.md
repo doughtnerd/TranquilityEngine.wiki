@@ -1,6 +1,6 @@
 # Interface: BootstrapEngine
 
-Defined in: [src/engine/core/worlds.ts:113](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L113)
+Defined in: [src/engine/core/worlds.ts:124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L124)
 
 What a code bootstrap can do with the Engine.
 
@@ -12,7 +12,7 @@ What a code bootstrap can do with the Engine.
 readonly settings: ProjectSettings;
 ```
 
-Defined in: [src/engine/core/worlds.ts:116](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L116)
+Defined in: [src/engine/core/worlds.ts:127](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L127)
 
 ## Methods
 
@@ -22,7 +22,7 @@ Defined in: [src/engine/core/worlds.ts:116](https://github.com/doughtnerd/Tranqu
 createWorld(config): WorldHandle;
 ```
 
-Defined in: [src/engine/core/worlds.ts:114](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L114)
+Defined in: [src/engine/core/worlds.ts:125](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L125)
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [src/engine/core/worlds.ts:114](https://github.com/doughtnerd/Tranqu
 findWorld(name): WorldHandle | null;
 ```
 
-Defined in: [src/engine/core/worlds.ts:115](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L115)
+Defined in: [src/engine/core/worlds.ts:126](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L126)
 
 #### Parameters
 

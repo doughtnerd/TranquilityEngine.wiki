@@ -1,6 +1,6 @@
 # Interface: SystemSelection
 
-Defined in: [src/engine/core/worlds.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L23)
+Defined in: [src/engine/core/worlds.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L26)
 
 Systems to add to or leave out of a World by name, on top of those its tags select.
 
@@ -12,7 +12,7 @@ Systems to add to or leave out of a World by name, on top of those its tags sele
 exclude?: readonly string[];
 ```
 
-Defined in: [src/engine/core/worlds.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L27)
+Defined in: [src/engine/core/worlds.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L30)
 
 Catalog systems left out even though their filter matches.
 
@@ -24,6 +24,6 @@ Catalog systems left out even though their filter matches.
 include?: readonly string[];
 ```
 
-Defined in: [src/engine/core/worlds.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L25)
+Defined in: [src/engine/core/worlds.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L28)
 
 Catalog systems added even though their `worlds` filter doesn't match the World's tags.

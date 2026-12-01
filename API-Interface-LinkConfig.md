@@ -1,6 +1,6 @@
 # Interface: LinkConfig
 
-Defined in: [src/engine/core/worlds.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L75)
+Defined in: [src/engine/core/worlds.ts:86](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L86)
 
 A transport link between two Worlds (ADR 0033).
 
@@ -12,7 +12,7 @@ A transport link between two Worlds (ADR 0033).
 from: string;
 ```
 
-Defined in: [src/engine/core/worlds.ts:77](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L77)
+Defined in: [src/engine/core/worlds.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L88)
 
 The client side: the World that connects.
 
@@ -24,7 +24,7 @@ The client side: the World that connects.
 options?: Record<string, unknown>;
 ```
 
-Defined in: [src/engine/core/worlds.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L90)
+Defined in: [src/engine/core/worlds.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L101)
 
 Settings for the link and its transport: `address` (where the server listens; loopback makes
 one up per Engine and server World), `port` (WebSocket servers, Node only), `url` (where a
@@ -41,7 +41,7 @@ as loopback's `latencyMs`, `jitterMs` and `loss`.
 to: string;
 ```
 
-Defined in: [src/engine/core/worlds.ts:79](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L79)
+Defined in: [src/engine/core/worlds.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L90)
 
 The server side: the World that listens.
 
@@ -53,6 +53,6 @@ The server side: the World that listens.
 transport: string;
 ```
 
-Defined in: [src/engine/core/worlds.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L81)
+Defined in: [src/engine/core/worlds.ts:92](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L92)
 
 A registered transport name: `"loopback"`, `"websocket"`, …

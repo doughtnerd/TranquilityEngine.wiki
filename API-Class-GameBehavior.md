@@ -1,6 +1,6 @@
 # Abstract Class: GameBehavior
 
-Defined in: [src/engine/core/Component.ts:261](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L261)
+Defined in: [src/engine/core/Component.ts:269](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L269)
 
 A user script. Subclass it, implement lifecycle methods, and attach it to nodes.
 
@@ -45,7 +45,7 @@ new GameBehavior(): GameBehavior;
 static executionOrder: number = 0;
 ```
 
-Defined in: [src/engine/core/Component.ts:263](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L263)
+Defined in: [src/engine/core/Component.ts:271](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L271)
 
 Lower values run earlier within the same hook.
 
@@ -59,7 +59,7 @@ Lower values run earlier within the same hook.
 get abortSignal(): AbortSignal;
 ```
 
-Defined in: [src/engine/core/Component.ts:284](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L284)
+Defined in: [src/engine/core/Component.ts:292](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L292)
 
 Aborted when this behavior is disabled or destroyed. Use it for fetch and other non-engine async work.
 
@@ -137,7 +137,7 @@ Unity-style alias for `node`.
 get input(): BehaviorInput;
 ```
 
-Defined in: [src/engine/core/Component.ts:278](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L278)
+Defined in: [src/engine/core/Component.ts:286](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L286)
 
 The input of the player controlling this behavior's node (ADR 0336, 0337): the pawn's actions
 (the nearest node up with `ControlledBy` or an action set), else player 0's.
@@ -269,7 +269,7 @@ The Transform of the node this component is on, if it has one.
 get wait(): Waits;
 ```
 
-Defined in: [src/engine/core/Component.ts:269](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L269)
+Defined in: [src/engine/core/Component.ts:277](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L277)
 
 Engine-scheduled waits that respect pause and time scale, cancelled on disable/destroy (ADR 0018).
 
@@ -770,6 +770,47 @@ Every fixed step after onTriggerEnter while the two still overlap (ADR 0093).
 #### Inherited from
 
 [`LifecycleHooks`](API-Interface-LifecycleHooks).[`onTriggerStay`](API-Interface-LifecycleHooks#ontriggerstay)
+
+***
+
+### onWorldPause()?
+
+```ts
+onWorldPause?(): void;
+```
+
+Defined in: [src/engine/core/Component.ts:207](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L207)
+
+The World was paused (ADR 0615, `WorldHandle.pause()`): it stops stepping, and its sounds pause. Called once, at
+the transition; a paused World's scripts don't run until `onWorldResume`.
+
+#### Returns
+
+`void`
+
+#### Inherited from
+
+[`LifecycleHooks`](API-Interface-LifecycleHooks).[`onWorldPause`](API-Interface-LifecycleHooks#onworldpause)
+
+***
+
+### onWorldResume()?
+
+```ts
+onWorldResume?(): void;
+```
+
+Defined in: [src/engine/core/Component.ts:209](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L209)
+
+The World was resumed after `onWorldPause` (ADR 0615). Content that waited held gets only `start`, at activation.
+
+#### Returns
+
+`void`
+
+#### Inherited from
+
+[`LifecycleHooks`](API-Interface-LifecycleHooks).[`onWorldResume`](API-Interface-LifecycleHooks#onworldresume)
 
 ***
 

@@ -2082,8 +2082,8 @@ Defined in: [src/engine/ui/components.ts:619](https://github.com/doughtnerd/Tran
 
 ##### type
 
-  \| `"waiting"`
   \| `"playing"`
+  \| `"waiting"`
   \| `"error"`
   \| `"play"`
   \| `"pause"`
@@ -2125,8 +2125,8 @@ Listen to a media event (`play`, `pause`, `ended`, `timeupdate`, `volumechange`,
 
 ##### type
 
-  \| `"waiting"`
   \| `"playing"`
+  \| `"waiting"`
   \| `"error"`
   \| `"play"`
   \| `"pause"`

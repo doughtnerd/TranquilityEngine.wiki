@@ -30,7 +30,7 @@ Audio mixer buses, snapshots, ducking and the backend (ADR 0097, 0098): `audio.j
 autoload: string[];
 ```
 
-Defined in: [src/engine/core/settings.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L88)
+Defined in: [src/engine/core/settings.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L93)
 
 Scene/prefab files instanced under the World root at startup; they persist across scene loads (ADR 0016).
 
@@ -46,7 +46,7 @@ Scene/prefab files instanced under the World root at startup; they persist acros
 bootstrap?: BootstrapSetting;
 ```
 
-Defined in: [src/engine/core/settings.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L90)
+Defined in: [src/engine/core/settings.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L95)
 
 Which Worlds the Engine creates at start (ADR 0032). Omitted: the default bootstrap, one World.
 
@@ -107,7 +107,7 @@ Reference resolution. The canvas keeps this aspect ratio and scales to fit its c
 graphics: GraphicsSettings;
 ```
 
-Defined in: [src/engine/core/settings.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L75)
+Defined in: [src/engine/core/settings.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L80)
 
 Graphics quality tiers (ADR 0050). Omitted: Low, Medium, High and Ultra, defaulting to High.
 
@@ -123,7 +123,7 @@ Graphics quality tiers (ADR 0050). Omitted: Low, Medium, High and Ultra, default
 input: object;
 ```
 
-Defined in: [src/engine/core/settings.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L81)
+Defined in: [src/engine/core/settings.ts:86](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L86)
 
 Input players (ADR 0337): how players join, and how many local players there can be. `single` (default):
 player 0 owns every device; `onePerDevice`: the keyboard and pointer are one player, each gamepad another;
@@ -284,7 +284,7 @@ Named collision layers (max 16). Index 0 is the default layer.
 plugins?: PluginSettings;
 ```
 
-Defined in: [src/engine/core/settings.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L95)
+Defined in: [src/engine/core/settings.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/settings.ts#L100)
 
 Per-project plugin enabling (ADR 0133): only what's off is stored, so new first-party plugins default on.
 A plugin is also off when one it depends on is. Names are read by the hosts (`resolveEnabledPlugins`).
@@ -319,6 +319,15 @@ pixelsPerUnit: number;
 ```
 
 Default sprite pixels per world unit (ADR 0014).
+
+#### recordWarmUp
+
+```ts
+recordWarmUp: boolean;
+```
+
+Whether editor play mode records the content whose shaders the warm-up missed into the scene's warm file
+(`<scene>.warm.json`, ADR 0616 §3), which later loads warm. Optional in `project.json`: true.
 
 #### sortingLayers
 
