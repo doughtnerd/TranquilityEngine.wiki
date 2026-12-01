@@ -146,7 +146,7 @@ sortOrder: number = 0;
 
 Defined in: [src/plugins/ui/runtime/UIView.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIView.ts#L69)
 
-Screen canvases draw (and take the pointer) in ascending order: higher is on top.
+Screen canvases draw (and take the pointer) in ascending order: higher is on top. A whole number, as Unity's (ADR 0662): a fraction sorts rounded.
 
 ***
 

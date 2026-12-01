@@ -66,6 +66,20 @@ loaded and replicated as usual.
 
 ***
 
+### integer?
+
+```ts
+integer?: boolean;
+```
+
+Defined in: [src/engine/core/registry.ts:167](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L167)
+
+For a `Number` field (or each item of a `[Number]` list): it holds whole numbers, as an order in layer does (ADR 0657).
+The Inspector edits it as an integer, and scene and prefab files are read rounded (`Math.round`). A value code sets
+isn't rounded: what reads the field rounds it where that matters.
+
+***
+
 ### kind?
 
 ```ts

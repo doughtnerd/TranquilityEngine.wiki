@@ -8,7 +8,7 @@ function registerComponent(
 ): void;
 ```
 
-Defined in: [src/engine/core/registry.ts:269](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L269)
+Defined in: [src/engine/core/registry.ts:275](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L275)
 
 Register a component class under a stable id. Usually applied with `@behavior` / `@component`.
 

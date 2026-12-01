@@ -133,7 +133,7 @@ sortOrder: number = 0;
 
 Defined in: [src/engine/ui/components.ts:122](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L122)
 
-Screen canvases draw (and take the pointer) in ascending order: higher is on top.
+Screen canvases draw (and take the pointer) in ascending order: higher is on top. A whole number, as Unity's (ADR 0662): a fraction sorts rounded.
 
 ## Accessors
 

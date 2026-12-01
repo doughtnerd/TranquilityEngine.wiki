@@ -4,7 +4,7 @@
 function field(type, options?): (_value, context) => void;
 ```
 
-Defined in: [src/engine/core/registry.ts:294](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L294)
+Defined in: [src/engine/core/registry.ts:300](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L300)
 
 Field decorator: declare a serializable field and its type (and, for netcode, how it replicates).
 

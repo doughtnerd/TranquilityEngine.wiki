@@ -58,7 +58,7 @@ get battery():
   | null;
 ```
 
-Defined in: [src/engine/input/facade.ts:313](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L313)
+Defined in: [src/engine/input/facade.ts:334](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L334)
 
 The battery of the player's gamepads: `level` 0..1 and whether it's `charging` (plugged in),
 for the paired gamepad with the lowest level when there are several. Null when none of them
@@ -83,7 +83,7 @@ browser's Gamepad API; desktop builds and WebHID pads in Chromium can).
 get devices(): GameObject[];
 ```
 
-Defined in: [src/engine/input/facade.ts:246](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L246)
+Defined in: [src/engine/input/facade.ts:267](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L267)
 
 The device nodes paired with this player.
 
@@ -209,6 +209,30 @@ Seconds the action has been actuated (hold progress, charge).
 
 ***
 
+### hasBindingChanges()
+
+```ts
+hasBindingChanges(action?): boolean;
+```
+
+Defined in: [src/engine/input/facade.ts:223](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L223)
+
+Whether the player has binding changes `resetBindings` would drop: replaced controls, added mappings or removed
+ones. With `action` (bare or `"set.Id:action"`), only that action's, so a per-action Reset can be disabled when
+there's nothing to reset (ADR 0661). Throws for an action no set has, as `resetBindings` does.
+
+#### Parameters
+
+##### action?
+
+`string`
+
+#### Returns
+
+`boolean`
+
+***
+
 ### held()
 
 ```ts
@@ -235,7 +259,7 @@ Defined in: [src/engine/input/facade.ts:113](https://github.com/doughtnerd/Tranq
 loadBindings(profile?): Promise<boolean>;
 ```
 
-Defined in: [src/engine/input/facade.ts:235](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L235)
+Defined in: [src/engine/input/facade.ts:256](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L256)
 
 Load what `saveBindings` saved (a format 1 file is upgraded); false if nothing was saved, or the file is from a
 newer Myco (refused with a warning, the bindings unchanged).
@@ -316,7 +340,7 @@ Defined in: [src/engine/input/facade.ts:125](https://github.com/doughtnerd/Tranq
 pair(device): void;
 ```
 
-Defined in: [src/engine/input/facade.ts:252](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L252)
+Defined in: [src/engine/input/facade.ts:273](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L273)
 
 Pair a device node with this player (taking it from any other).
 
@@ -479,7 +503,7 @@ rumble(
 ): void;
 ```
 
-Defined in: [src/engine/input/facade.ts:265](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L265)
+Defined in: [src/engine/input/facade.ts:286](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L286)
 
 Rumble the player's gamepads: `low` and `high` motor strengths 0..1, for `durationMs`.
 
@@ -513,7 +537,7 @@ rumbleTriggers(
 ): void;
 ```
 
-Defined in: [src/engine/input/facade.ts:273](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L273)
+Defined in: [src/engine/input/facade.ts:294](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L294)
 
 Rumble the triggers (DualSense and Xbox impulse triggers; where the device and platform can).
 
@@ -543,7 +567,7 @@ Rumble the triggers (DualSense and Xbox impulse triggers; where the device and p
 saveBindings(profile?): Promise<void>;
 ```
 
-Defined in: [src/engine/input/facade.ts:224](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L224)
+Defined in: [src/engine/input/facade.ts:245](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L245)
 
 Save the binding changes and accessibility with the game's settings, as
 `input.<profile>.json` (default `player<index>`), in profile format 2.
@@ -570,7 +594,7 @@ setLight(
 ): void;
 ```
 
-Defined in: [src/engine/input/facade.ts:292](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L292)
+Defined in: [src/engine/input/facade.ts:313](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L313)
 
 Set the light bar colour (0..255 each; DualSense and DualShock 4, on desktop and through WebHID in Chromium).
 
@@ -600,7 +624,7 @@ Set the light bar colour (0..255 each; DualSense and DualShock 4, on desktop and
 setSensors(enabled): void;
 ```
 
-Defined in: [src/engine/input/facade.ts:300](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L300)
+Defined in: [src/engine/input/facade.ts:321](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L321)
 
 Turn gyro and accelerometer reports on or off (desktop, and WebHID in Chromium; off by default, they cost battery).
 
@@ -622,7 +646,7 @@ Turn gyro and accelerometer reports on or off (desktop, and WebHID in Chromium; 
 setTriggerEffect(trigger, effect): void;
 ```
 
-Defined in: [src/engine/input/facade.ts:284](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L284)
+Defined in: [src/engine/input/facade.ts:305](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L305)
 
 Set an adaptive trigger effect: resistance, a weapon's click, vibration (DualSense, on
 desktop and in Chromium browsers through WebHID). `{ mode: "off" }` frees the trigger.
@@ -717,7 +741,7 @@ in the profile's removals (`resetBindings` brings it back). False when there was
 unpair(device): void;
 ```
 
-Defined in: [src/engine/input/facade.ts:259](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L259)
+Defined in: [src/engine/input/facade.ts:280](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L280)
 
 Unpair a device node from this player.
 

@@ -210,7 +210,7 @@ or the address of a server elsewhere, such as a dedicated server's `"ws://host:7
 destroy(): void;
 ```
 
-Defined in: [src/engine/core/worlds.ts:211](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L211)
+Defined in: [src/engine/core/worlds.ts:212](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L212)
 
 #### Returns
 
@@ -334,10 +334,11 @@ Use `load(path, options)`.
 onChange(listener): () => void;
 ```
 
-Defined in: [src/engine/core/worlds.ts:216](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L216)
+Defined in: [src/engine/core/worlds.ts:218](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L218)
 
-Called after each change of `state`, `loading`, `ready` or `holdPending`, at the end of a frame. A change asked for
-inside a listener waits until the listeners have run. Returns the unsubscribe; listeners go when the World does.
+Called after each change of `state`, `loading`, `ready` or `holdPending`. A state change is reported at the end of the
+World's frame (at once between frames); the loading flags when a load begins or settles. A change asked for inside a
+listener waits until the listeners have run. Returns the unsubscribe; listeners go when the World does.
 
 #### Parameters
 
@@ -357,11 +358,12 @@ inside a listener waits until the listeners have run. Returns the unsubscribe; l
 pause(options?): void;
 ```
 
-Defined in: [src/engine/core/worlds.ts:202](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L202)
+Defined in: [src/engine/core/worlds.ts:203](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L203)
 
 Pausing a World stops its input and UI too: for a pause menu, set `Time.timeScale = 0` instead. `pause()` is for a
 World nobody is looking at (the menu behind a match): it stops stepping, its sounds pause (faded over
-`audioFadeMs`, default a few milliseconds), and its network stays connected (ADR 0615). Server Worlds can't pause.
+`audioFadeMs`, default a few milliseconds), and its network stays connected (ADR 0615). Server Worlds can't pause,
+and an activating World throws (await `activate()` first). A held World paused resumes held.
 
 #### Parameters
 
@@ -403,7 +405,7 @@ Defined in: [src/engine/core/worlds.ts:181](https://github.com/doughtnerd/Tranqu
 resume(): void;
 ```
 
-Defined in: [src/engine/core/worlds.ts:204](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L204)
+Defined in: [src/engine/core/worlds.ts:205](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L205)
 
 Undo `pause()`: back to `playing`, or to `held` if it was held.
 
@@ -435,7 +437,7 @@ readonly `string`[]
 unload(): Promise<void>;
 ```
 
-Defined in: [src/engine/core/worlds.ts:209](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L209)
+Defined in: [src/engine/core/worlds.ts:210](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L210)
 
 Tear the World down (ADR 0615): `alive` is false at once, pending loads reject, its sounds fade out; resolves once
 it's destroyed. The Engine's last World can't be unloaded (dispose the Engine instead).

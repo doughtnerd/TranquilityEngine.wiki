@@ -1,6 +1,6 @@
 # Class: AudioZone
 
-Defined in: [src/plugins/audio/runtime/AudioZone.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L47)
+Defined in: [src/plugins/audio/runtime/AudioZone.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L48)
 
 Base class for everything attached to a node: built-in engine components and user
 GameBehaviors (ADR 0007, 0009). Instances are created by the engine
@@ -34,7 +34,7 @@ new AudioZone(): AudioZone;
 bottom: number = 0;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioZone.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L56)
+Defined in: [src/plugins/audio/runtime/AudioZone.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L57)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/plugins/audio/runtime/AudioZone.ts:56](https://github.com/dough
 center: Vector3;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioZone.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L52)
+Defined in: [src/plugins/audio/runtime/AudioZone.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L53)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/plugins/audio/runtime/AudioZone.ts:52](https://github.com/dough
 depth: number = 10;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioZone.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L54)
+Defined in: [src/plugins/audio/runtime/AudioZone.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L55)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [src/plugins/audio/runtime/AudioZone.ts:54](https://github.com/dough
 feather: number = 5;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioZone.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L50)
+Defined in: [src/plugins/audio/runtime/AudioZone.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L51)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [src/plugins/audio/runtime/AudioZone.ts:50](https://github.com/dough
 heard: "edge" | "inside" = "edge";
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioZone.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L49)
+Defined in: [src/plugins/audio/runtime/AudioZone.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L50)
 
 ***
 
@@ -84,7 +84,7 @@ Defined in: [src/plugins/audio/runtime/AudioZone.ts:49](https://github.com/dough
 sound: string = "";
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioZone.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L48)
+Defined in: [src/plugins/audio/runtime/AudioZone.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L49)
 
 ***
 
@@ -94,7 +94,7 @@ Defined in: [src/plugins/audio/runtime/AudioZone.ts:48](https://github.com/dough
 top: number = 10;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioZone.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L57)
+Defined in: [src/plugins/audio/runtime/AudioZone.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L58)
 
 ***
 
@@ -104,7 +104,7 @@ Defined in: [src/plugins/audio/runtime/AudioZone.ts:57](https://github.com/dough
 volume: number = 0;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioZone.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L51)
+Defined in: [src/plugins/audio/runtime/AudioZone.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L52)
 
 ***
 
@@ -114,7 +114,7 @@ Defined in: [src/plugins/audio/runtime/AudioZone.ts:51](https://github.com/dough
 width: number = 10;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioZone.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L53)
+Defined in: [src/plugins/audio/runtime/AudioZone.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L54)
 
 ***
 
@@ -124,7 +124,7 @@ Defined in: [src/plugins/audio/runtime/AudioZone.ts:53](https://github.com/dough
 yaw: number = 0;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioZone.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L55)
+Defined in: [src/plugins/audio/runtime/AudioZone.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L56)
 
 ## Accessors
 
@@ -136,7 +136,7 @@ Defined in: [src/plugins/audio/runtime/AudioZone.ts:55](https://github.com/dough
 get distance(): number;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioZone.ts:106](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L106)
+Defined in: [src/plugins/audio/runtime/AudioZone.ts:107](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L107)
 
 Distance from the listener to the box, metres (0 inside), as of the last frame.
 
@@ -236,7 +236,7 @@ True when enabled, the node is active in the hierarchy, and the node is in a loa
 get isPlaying(): boolean;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioZone.ts:92](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L92)
+Defined in: [src/plugins/audio/runtime/AudioZone.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L93)
 
 Whether the zone's sound is playing.
 
@@ -299,7 +299,7 @@ node when this component lives on a component node (ADR 0009).
 get spread(): number;
 ```
 
-Defined in: [src/plugins/audio/runtime/AudioZone.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L103)
+Defined in: [src/plugins/audio/runtime/AudioZone.ts:104](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/AudioZone.ts#L104)
 
 The spread the zone's sound has now, degrees (ADR 0347): `min(180, 40 + 600/max(3, d))` for an edge zone heard
 from outside, 360 around the listener (inside an edge zone, and for an inside zone). Its voices play with it.
