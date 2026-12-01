@@ -6,7 +6,7 @@
 function worldService<T>(key): T | null;
 ```
 
-Defined in: [src/engine/core/worldServices.ts:422](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worldServices.ts#L422)
+Defined in: [src/engine/core/worldServices.ts:427](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worldServices.ts#L427)
 
 The service `key` names in a World, or null while that World isn't running it. Without a World,
 the current one (the World whose frame is running, else the Engine's default World).
@@ -33,7 +33,7 @@ the current one (the World whose frame is running, else the Engine's default Wor
 function worldService<T>(world, key): T | null;
 ```
 
-Defined in: [src/engine/core/worldServices.ts:423](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worldServices.ts#L423)
+Defined in: [src/engine/core/worldServices.ts:428](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worldServices.ts#L428)
 
 The service `key` names in a World, or null while that World isn't running it. Without a World,
 the current one (the World whose frame is running, else the Engine's default World).
