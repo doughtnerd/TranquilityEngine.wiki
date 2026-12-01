@@ -44,7 +44,7 @@ Scaled seconds since the last frame (0 while paused).
 get static fixedAlpha(): number;
 ```
 
-Defined in: [src/engine/core/Time.ts:17](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L17)
+Defined in: [src/engine/core/Time.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L21)
 
 0..1 progress between fixed steps.
 
@@ -76,7 +76,9 @@ Seconds per fixed step (default 1/60).
 set static fixedDeltaTime(value): void;
 ```
 
-Defined in: [src/engine/core/Time.ts:12](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L12)
+Defined in: [src/engine/core/Time.ts:13](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L13)
+
+Throws a RangeError for 0, a negative or a non-finite step (ADR 0635): fixed steps need time to pass.
 
 ##### Parameters
 
@@ -98,7 +100,7 @@ Defined in: [src/engine/core/Time.ts:12](https://github.com/doughtnerd/Tranquili
 get static fixedTime(): number;
 ```
 
-Defined in: [src/engine/core/Time.ts:15](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L15)
+Defined in: [src/engine/core/Time.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L19)
 
 ##### Returns
 
@@ -114,7 +116,7 @@ Defined in: [src/engine/core/Time.ts:15](https://github.com/doughtnerd/Tranquili
 get static frameCount(): number;
 ```
 
-Defined in: [src/engine/core/Time.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L21)
+Defined in: [src/engine/core/Time.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L29)
 
 ##### Returns
 
@@ -130,7 +132,7 @@ Defined in: [src/engine/core/Time.ts:21](https://github.com/doughtnerd/Tranquili
 get static network(): NetworkTime | undefined;
 ```
 
-Defined in: [src/engine/core/Time.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L24)
+Defined in: [src/engine/core/Time.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L32)
 
 Network ticks and round-trip time on a World linked by a transport (ADR 0033); undefined otherwise.
 
@@ -148,7 +150,7 @@ Network ticks and round-trip time on a World linked by a transport (ADR 0033); u
 get static realtimeSinceStartup(): number;
 ```
 
-Defined in: [src/engine/core/Time.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L22)
+Defined in: [src/engine/core/Time.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L30)
 
 ##### Returns
 
@@ -164,7 +166,7 @@ Defined in: [src/engine/core/Time.ts:22](https://github.com/doughtnerd/Tranquili
 get static time(): number;
 ```
 
-Defined in: [src/engine/core/Time.ts:14](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L14)
+Defined in: [src/engine/core/Time.ts:18](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L18)
 
 Scaled seconds since the world started.
 
@@ -182,7 +184,7 @@ Scaled seconds since the world started.
 get static timeScale(): number;
 ```
 
-Defined in: [src/engine/core/Time.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L19)
+Defined in: [src/engine/core/Time.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L23)
 
 1 = normal speed, 0 = paused (fixed steps stop; update keeps running with deltaTime 0).
 
@@ -196,7 +198,9 @@ Defined in: [src/engine/core/Time.ts:19](https://github.com/doughtnerd/Tranquili
 set static timeScale(value): void;
 ```
 
-Defined in: [src/engine/core/Time.ts:20](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L20)
+Defined in: [src/engine/core/Time.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Time.ts#L25)
+
+Negative values count as 0; NaN and Infinity throw a RangeError (ADR 0635): they'd make game time NaN.
 
 ##### Parameters
 
