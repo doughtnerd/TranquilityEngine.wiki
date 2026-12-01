@@ -16,6 +16,6 @@ type WorldLoadOptions =
 };
 ```
 
-Defined in: [src/engine/core/worlds.ts:217](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L217)
+Defined in: [src/engine/core/worlds.ts:220](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L220)
 
 `WorldHandle.load`'s options (ADR 0615).

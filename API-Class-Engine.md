@@ -41,7 +41,7 @@ Defined in: [src/engine/boot/Engine.ts:96](https://github.com/doughtnerd/Tranqui
 get isRunning(): boolean;
 ```
 
-Defined in: [src/engine/boot/Engine.ts:432](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L432)
+Defined in: [src/engine/boot/Engine.ts:433](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L433)
 
 True while the requestAnimationFrame loop is running.
 
@@ -102,7 +102,7 @@ Create a World in this Engine. See `Engine.createWorld`. Its scenes load in the 
 dispose(): void;
 ```
 
-Defined in: [src/engine/boot/Engine.ts:553](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L553)
+Defined in: [src/engine/boot/Engine.ts:554](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L554)
 
 Stop the loop, destroy every World's nodes (scripts get onDestroy, audio stops), release GPU resources, then
 release the project context (ADR 0319): the asset sources it was given go, and storage goes back to the backend
@@ -146,7 +146,7 @@ A handle on one of this Engine's Worlds, by name, or null.
 start(): void;
 ```
 
-Defined in: [src/engine/boot/Engine.ts:437](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L437)
+Defined in: [src/engine/boot/Engine.ts:438](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L438)
 
 Start the requestAnimationFrame loop.
 
@@ -162,7 +162,7 @@ Start the requestAnimationFrame loop.
 step(dt): void;
 ```
 
-Defined in: [src/engine/boot/Engine.ts:462](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L462)
+Defined in: [src/engine/boot/Engine.ts:463](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L463)
 
 Advance one frame by `dt` real seconds. Used by the loop; call it directly in tests.
 As in Unity's player loop, every unpaused World steps once, in creation order, each on its
@@ -186,7 +186,7 @@ own clock (ADR 0032). Afterwards the default World is current again.
 stop(): void;
 ```
 
-Defined in: [src/engine/boot/Engine.ts:451](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L451)
+Defined in: [src/engine/boot/Engine.ts:452](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/boot/Engine.ts#L452)
 
 #### Returns
 

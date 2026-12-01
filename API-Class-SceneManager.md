@@ -94,7 +94,7 @@ frame (or immediately when the engine isn't mid-frame). Resolves with the new sc
 static preload(paths): Promise<void>;
 ```
 
-Defined in: [src/engine/scene/SceneManager.ts:231](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L231)
+Defined in: [src/engine/scene/SceneManager.ts:232](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L232)
 
 Warm up prefabs and materials ahead of time (ADR 0080): their textures and models load, and the
 renderer draws each once, hidden, so the shader pipelines they need exist before they're spawned.
@@ -123,7 +123,7 @@ await SceneManager.preload(["prefabs/boss.prefab.json"]);
 static unload(scene): void;
 ```
 
-Defined in: [src/engine/scene/SceneManager.ts:239](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L239)
+Defined in: [src/engine/scene/SceneManager.ts:240](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L240)
 
 Unload a scene node and everything in it (at the end of the frame).
 
@@ -145,10 +145,11 @@ Unload a scene node and everything in it (at the end of the frame).
 static whenReady(): Promise<void>;
 ```
 
-Defined in: [src/engine/scene/SceneManager.ts:217](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L217)
+Defined in: [src/engine/scene/SceneManager.ts:218](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L218)
 
 Resolves when the current World has no load in flight and the latest reached readiness (ADR 0616): at once if
-nothing is loading; rejects if that load failed or the World is unloaded first.
+nothing is loading; rejects if that load failed, if the newest replacing load failed (a later additive load doesn't
+hide it, ADR 0619), or if the World is unloaded first.
 
 #### Returns
 

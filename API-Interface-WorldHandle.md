@@ -51,7 +51,7 @@ readonly loadProgress: LoadProgress | null;
 
 Defined in: [src/engine/core/worlds.ts:157](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L157)
 
-How far the current load has come (ADR 0616), or null while nothing is loading.
+How far the current load has come (ADR 0616): the newest replacing load's while one is in flight, else the newest additive load's; null while nothing is loading.
 
 ***
 
@@ -120,7 +120,7 @@ Defined in: [src/engine/core/worlds.ts:142](https://github.com/doughtnerd/Tranqu
 activate(): Promise<void>;
 ```
 
-Defined in: [src/engine/core/worlds.ts:175](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L175)
+Defined in: [src/engine/core/worlds.ts:178](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L178)
 
 Release a held World (ADR 0615): `activating` runs its deferred `start()` calls hidden, a few milliseconds a frame,
 then it plays. Resolves once it's `playing`.
@@ -137,7 +137,7 @@ then it plays. Resolves once it's `playing`.
 addresses(): readonly string[];
 ```
 
-Defined in: [src/engine/core/worlds.ts:193](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L193)
+Defined in: [src/engine/core/worlds.ts:196](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L196)
 
 Where this World listens (ADR 0067). Empty if it doesn't.
 
@@ -153,7 +153,7 @@ readonly `string`[]
 addSystem(name): void;
 ```
 
-Defined in: [src/engine/core/worlds.ts:177](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L177)
+Defined in: [src/engine/core/worlds.ts:180](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L180)
 
 Add a catalog system by name. Throws for unknown names.
 
@@ -179,7 +179,7 @@ connect(
 ): void;
 ```
 
-Defined in: [src/engine/core/worlds.ts:185](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L185)
+Defined in: [src/engine/core/worlds.ts:188](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L188)
 
 Join this World (client side) to `server` over a transport (ADR 0033): a World of this page,
 or the address of a server elsewhere, such as a dedicated server's `"ws://host:7777"` (ADR 0036).
@@ -210,7 +210,7 @@ or the address of a server elsewhere, such as a dedicated server's `"ws://host:7
 destroy(): void;
 ```
 
-Defined in: [src/engine/core/worlds.ts:208](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L208)
+Defined in: [src/engine/core/worlds.ts:211](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L211)
 
 #### Returns
 
@@ -248,7 +248,7 @@ Defined in: [src/engine/core/worlds.ts:160](https://github.com/doughtnerd/Tranqu
 listen(transport, options?): Promise<string>;
 ```
 
-Defined in: [src/engine/core/worlds.ts:191](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L191)
+Defined in: [src/engine/core/worlds.ts:194](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L194)
 
 Make this World a server and listen over a transport (ADR 0067). Resolves with the address
 clients connect to; rejects with a reason. Options: `port`, `host`, `path`, `address`,
@@ -334,7 +334,7 @@ Use `load(path, options)`.
 onChange(listener): () => void;
 ```
 
-Defined in: [src/engine/core/worlds.ts:213](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L213)
+Defined in: [src/engine/core/worlds.ts:216](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L216)
 
 Called after each change of `state`, `loading`, `ready` or `holdPending`, at the end of a frame. A change asked for
 inside a listener waits until the listeners have run. Returns the unsubscribe; listeners go when the World does.
@@ -357,7 +357,7 @@ inside a listener waits until the listeners have run. Returns the unsubscribe; l
 pause(options?): void;
 ```
 
-Defined in: [src/engine/core/worlds.ts:199](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L199)
+Defined in: [src/engine/core/worlds.ts:202](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L202)
 
 Pausing a World stops its input and UI too: for a pause menu, set `Time.timeScale = 0` instead. `pause()` is for a
 World nobody is looking at (the menu behind a match): it stops stepping, its sounds pause (faded over
@@ -383,7 +383,7 @@ World nobody is looking at (the menu behind a match): it stops stepping, its sou
 removeSystem(name): void;
 ```
 
-Defined in: [src/engine/core/worlds.ts:178](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L178)
+Defined in: [src/engine/core/worlds.ts:181](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L181)
 
 #### Parameters
 
@@ -403,7 +403,7 @@ Defined in: [src/engine/core/worlds.ts:178](https://github.com/doughtnerd/Tranqu
 resume(): void;
 ```
 
-Defined in: [src/engine/core/worlds.ts:201](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L201)
+Defined in: [src/engine/core/worlds.ts:204](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L204)
 
 Undo `pause()`: back to `playing`, or to `held` if it was held.
 
@@ -419,7 +419,7 @@ Undo `pause()`: back to `playing`, or to `held` if it was held.
 systems(): readonly string[];
 ```
 
-Defined in: [src/engine/core/worlds.ts:180](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L180)
+Defined in: [src/engine/core/worlds.ts:183](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L183)
 
 The World's systems by name, in execution order per phase.
 
@@ -435,7 +435,7 @@ readonly `string`[]
 unload(): Promise<void>;
 ```
 
-Defined in: [src/engine/core/worlds.ts:206](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L206)
+Defined in: [src/engine/core/worlds.ts:209](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L209)
 
 Tear the World down (ADR 0615): `alive` is false at once, pending loads reject, its sounds fade out; resolves once
 it's destroyed. The Engine's last World can't be unloaded (dispose the Engine instead).
@@ -452,9 +452,10 @@ it's destroyed. The Engine's last World can't be unloaded (dispose the Engine in
 whenReady(): Promise<void>;
 ```
 
-Defined in: [src/engine/core/worlds.ts:170](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L170)
+Defined in: [src/engine/core/worlds.ts:173](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/worlds.ts#L173)
 
-Resolves when no load is pending and the latest is ready; at once if nothing is loading; rejects if it failed.
+Resolves when no load is pending and the latest is ready; at once if nothing is loading. Rejects if the latest load
+failed, or the newest replacing load did (even when a later additive load succeeded).
 
 #### Returns
 
