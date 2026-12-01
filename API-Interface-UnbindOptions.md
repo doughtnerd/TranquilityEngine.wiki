@@ -1,6 +1,6 @@
 # Interface: UnbindOptions
 
-Defined in: [src/engine/input/rebind.ts:180](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L180)
+Defined in: [src/engine/input/rebind.ts:200](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L200)
 
 Options for `PlayerInput.unbind`.
 
@@ -12,7 +12,7 @@ Options for `PlayerInput.unbind`.
 readonly context?: string;
 ```
 
-Defined in: [src/engine/input/rebind.ts:184](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L184)
+Defined in: [src/engine/input/rebind.ts:204](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L204)
 
 Only this context's mapping (default: the first, by priority, that has the action for those devices).
 
@@ -24,6 +24,6 @@ Only this context's mapping (default: the first, by priority, that has the actio
 readonly device: DeviceGroup;
 ```
 
-Defined in: [src/engine/input/rebind.ts:182](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L182)
+Defined in: [src/engine/input/rebind.ts:202](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L202)
 
 Which devices' mapping to remove: `keyboard` (with the pointer), `gamepad`, `touch` or `pen`.

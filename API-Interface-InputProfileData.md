@@ -1,6 +1,6 @@
 # Interface: InputProfileData
 
-Defined in: [src/engine/input/profiles.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L45)
+Defined in: [src/engine/input/profiles.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L46)
 
 What `input.<profile>.json` holds (format 2; format 1 files are upgraded on load).
 
@@ -12,7 +12,7 @@ What `input.<profile>.json` holds (format 2; format 1 files are upgraded on load
 accessibility: InputAccessibility;
 ```
 
-Defined in: [src/engine/input/profiles.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L53)
+Defined in: [src/engine/input/profiles.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L54)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/engine/input/profiles.ts:53](https://github.com/doughtnerd/Tran
 additions: Record<string, MappingSpec[]>;
 ```
 
-Defined in: [src/engine/input/profiles.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L50)
+Defined in: [src/engine/input/profiles.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L51)
 
 Mappings the player added, by context, in the context assets' mapping shape.
 
@@ -34,7 +34,7 @@ Mappings the player added, by context, in the context assets' mapping shape.
 format: 2;
 ```
 
-Defined in: [src/engine/input/profiles.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L46)
+Defined in: [src/engine/input/profiles.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L47)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/engine/input/profiles.ts:46](https://github.com/doughtnerd/Tran
 overrides: Record<string, string>;
 ```
 
-Defined in: [src/engine/input/profiles.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L48)
+Defined in: [src/engine/input/profiles.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L49)
 
 Control replacements: `"<context>/<mapping index>/<action>/<part>"` → control path. Parts: control, up, down, left, right, negative, positive, modifier0…
 
@@ -56,6 +56,6 @@ Control replacements: `"<context>/<mapping index>/<action>/<part>"` → control 
 removals: Record<string, InputProfileRemoval[]>;
 ```
 
-Defined in: [src/engine/input/profiles.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L52)
+Defined in: [src/engine/input/profiles.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L53)
 
 Mappings the player removed from a context's own mappings, by context.

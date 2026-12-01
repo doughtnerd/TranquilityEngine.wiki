@@ -1,6 +1,6 @@
 # Interface: RebindOptions
 
-Defined in: [src/engine/input/rebind.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L62)
+Defined in: [src/engine/input/rebind.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L69)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/input/rebind.ts:62](https://github.com/doughtnerd/Tranqu
 readonly add?: boolean;
 ```
 
-Defined in: [src/engine/input/rebind.ts:79](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L79)
+Defined in: [src/engine/input/rebind.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L89)
 
 Add a mapping instead of replacing one: the next press becomes a new single-control mapping of
 the action for the `device` group (with `chord`, the controls pressed together become a chord).
@@ -20,12 +20,13 @@ the action for the `device` group (with `chord`, the controls pressed together b
 ### cancel?
 
 ```ts
-readonly cancel?: string;
+readonly cancel?: string | readonly string[];
 ```
 
-Defined in: [src/engine/input/rebind.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L64)
+Defined in: [src/engine/input/rebind.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L74)
 
-A control that cancels instead of binding (default `<Keyboard>/escape`).
+The control, or controls, that cancel instead of binding (default `DEFAULT_REBIND_CANCEL`: `<Keyboard>/escape` and
+`<Gamepad>/select`, the back button). An empty list: only `timeout` ends the rebind without a press.
 
 ***
 
@@ -35,7 +36,7 @@ A control that cancels instead of binding (default `<Keyboard>/escape`).
 readonly chord?: boolean;
 ```
 
-Defined in: [src/engine/input/rebind.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L89)
+Defined in: [src/engine/input/rebind.ts:99](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L99)
 
 Bind the controls pressed together: the main control and every control held with it become the
 mapping's `control` and `modifier0`…. Default: true for a modifier composite's main control
@@ -51,7 +52,7 @@ for Shift+B, or Ctrl+Shift+B).
 readonly context?: string;
 ```
 
-Defined in: [src/engine/input/rebind.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L74)
+Defined in: [src/engine/input/rebind.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L84)
 
 Only this context's mapping (default: the first, by priority, that has the action for those
 devices). With `add`, the context the new mapping goes into (default: the first, by priority,
@@ -65,7 +66,7 @@ that has a mapping of the action, else the default context).
 readonly device?: DeviceGroup;
 ```
 
-Defined in: [src/engine/input/rebind.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L66)
+Defined in: [src/engine/input/rebind.ts:76](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L76)
 
 Which devices' mapping to rebind: `keyboard` (with the pointer), `gamepad`, `touch` or `pen`. Default: the group of the family the player last used.
 
@@ -77,7 +78,7 @@ Which devices' mapping to rebind: `keyboard` (with the pointer), `gamepad`, `tou
 readonly part?: string;
 ```
 
-Defined in: [src/engine/input/rebind.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L68)
+Defined in: [src/engine/input/rebind.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L78)
 
 For a composite: the part to rebind (`up`, `down`, `left`, `right`, `negative`, `positive`, `control`, `modifier0`…).
 
@@ -89,6 +90,6 @@ For a composite: the part to rebind (`up`, `down`, `left`, `right`, `negative`, 
 readonly timeout?: number;
 ```
 
-Defined in: [src/engine/input/rebind.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L81)
+Defined in: [src/engine/input/rebind.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L91)
 
 Give up after this many seconds (reported as canceled). Default: wait.

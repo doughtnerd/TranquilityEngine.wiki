@@ -48,7 +48,7 @@ Vector or axis actions whose Y (or value) is flipped: look inversion.
 repeat?: object;
 ```
 
-Defined in: [src/engine/input/profiles.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L35)
+Defined in: [src/engine/input/profiles.ts:36](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/profiles.ts#L36)
 
 Repeat rate: a button action kept triggered (held, past any hold trigger) performs again
 `delay` seconds after it first performed, then every `interval` seconds while it stays
@@ -56,7 +56,8 @@ triggered: each repeat sets `performed` for that frame (and tick) and appends a 
 `ActionEvent`, as a key repeat does, so menus step through items while a direction is held.
 `actions` limits it to those button actions (bare or `"set.Id:action"` names); without it,
 every button action repeats. `delay` must be at least 0 and `interval` above 0. At most one
-repeat per frame.
+repeat per frame. `enabled: false` turns repeat off while keeping its timing and actions (a
+settings screen's switch, saved with the profile, ADR 0656); absent or true, it's on.
 
 #### actions?
 
@@ -68,6 +69,12 @@ actions?: string[];
 
 ```ts
 delay: number;
+```
+
+#### enabled?
+
+```ts
+enabled?: boolean;
 ```
 
 #### interval

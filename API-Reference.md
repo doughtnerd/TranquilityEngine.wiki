@@ -595,6 +595,7 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [CUBEMAP\_FORMAT](API-Variable-CUBEMAP_FORMAT)
 - [DEFAULT\_CONTEXT](API-Variable-DEFAULT_CONTEXT)
 - [DEFAULT\_CONTEXT\_PATH](API-Variable-DEFAULT_CONTEXT_PATH)
+- [DEFAULT\_REBIND\_CANCEL](API-Variable-DEFAULT_REBIND_CANCEL)
 - [DEFAULT\_SEND\_CURVE](API-Variable-DEFAULT_SEND_CURVE)
 - [DEG2RAD](API-Variable-DEG2RAD)
 - [DeviceEvents](API-Variable-DeviceEvents)
