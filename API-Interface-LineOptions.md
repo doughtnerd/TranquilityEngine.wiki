@@ -1,6 +1,6 @@
 # Interface: LineOptions
 
-Defined in: [src/plugins/audio/runtime/localisation/lines.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L45)
+Defined in: [src/plugins/audio/runtime/localisation/lines.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L46)
 
 Options for `Audio.line` (ADR 0354 §5): the play options, plus a node it plays from and follows.
 
@@ -115,7 +115,7 @@ reach the playlist this way. Flat playlists ignore them.
 node?: GameObject;
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/lines.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L47)
+Defined in: [src/plugins/audio/runtime/localisation/lines.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L48)
 
 Plays from and follows this node's world position (a flat template ignores it).
 

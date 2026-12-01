@@ -1,6 +1,6 @@
 # Interface: SayOptions
 
-Defined in: [src/plugins/audio/runtime/dialogue/dialogueSystem.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/dialogue/dialogueSystem.ts#L40)
+Defined in: [src/plugins/audio/runtime/dialogue/dialogueSystem.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/dialogue/dialogueSystem.ts#L46)
 
 Options for `Audio.say` (ADR 0355 §5).
 
@@ -16,7 +16,7 @@ Options for `Audio.say` (ADR 0355 §5).
 args?: Record<string, string>;
 ```
 
-Defined in: [src/plugins/audio/runtime/dialogue/dialogueSystem.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/dialogue/dialogueSystem.ts#L42)
+Defined in: [src/plugins/audio/runtime/dialogue/dialogueSystem.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/dialogue/dialogueSystem.ts#L48)
 
 A value per argument name (labels); arguments not given read their global parameter, else their default.
 
@@ -60,7 +60,7 @@ Override the playlist's bus.
 channel?: string;
 ```
 
-Defined in: [src/plugins/audio/runtime/dialogue/dialogueSystem.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/dialogue/dialogueSystem.ts#L44)
+Defined in: [src/plugins/audio/runtime/dialogue/dialogueSystem.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/dialogue/dialogueSystem.ts#L50)
 
 The speaker channel; default the picked line's speaker, else the event name.
 
@@ -135,7 +135,7 @@ reach the playlist this way. Flat playlists ignore them.
 node?: GameObject;
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/lines.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L47)
+Defined in: [src/plugins/audio/runtime/localisation/lines.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L48)
 
 Plays from and follows this node's world position (a flat template ignores it).
 
@@ -235,7 +235,7 @@ Play at this world point (a spatial playlist; flat ones ignore it).
 priority?: number;
 ```
 
-Defined in: [src/plugins/audio/runtime/dialogue/dialogueSystem.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/dialogue/dialogueSystem.ts#L46)
+Defined in: [src/plugins/audio/runtime/dialogue/dialogueSystem.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/dialogue/dialogueSystem.ts#L52)
 
 0..100; default the event's, else the line's table priority.
 
@@ -295,6 +295,6 @@ Linear gain multiplier, default 1.
 whenBusy?: "drop" | "queue" | "interrupt";
 ```
 
-Defined in: [src/plugins/audio/runtime/dialogue/dialogueSystem.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/dialogue/dialogueSystem.ts#L48)
+Defined in: [src/plugins/audio/runtime/dialogue/dialogueSystem.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/dialogue/dialogueSystem.ts#L54)
 
 Overrides the event's `whenBusy`.

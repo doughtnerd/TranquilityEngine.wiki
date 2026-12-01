@@ -1,6 +1,6 @@
 # Interface: AudioLineHandle
 
-Defined in: [src/plugins/audio/runtime/localisation/lines.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L54)
+Defined in: [src/plugins/audio/runtime/localisation/lines.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L55)
 
 ADR 0354 §5, 0355 §5: a voice-over line's handle (`Audio.line`, `Audio.say`).
 
@@ -16,7 +16,7 @@ ADR 0354 §5, 0355 §5: a voice-over line's handle (`Audio.line`, `Audio.say`).
 readonly duration: number;
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/lines.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L62)
+Defined in: [src/plugins/audio/runtime/localisation/lines.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L63)
 
 Seconds of the heard file, or the subtitle's reading time for a subtitle-only line.
 
@@ -28,7 +28,7 @@ Seconds of the heard file, or the subtitle's reading time for a subtitle-only li
 readonly event: string | null;
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/lines.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L67)
+Defined in: [src/plugins/audio/runtime/localisation/lines.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L68)
 
 ADR 0355 §5: the dialogue event that said it; null for `Audio.line`.
 
@@ -40,7 +40,7 @@ ADR 0355 §5: the dialogue event that said it; null for `Audio.line`.
 readonly finished: Promise<LineEnd>;
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/lines.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L63)
+Defined in: [src/plugins/audio/runtime/localisation/lines.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L64)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [src/plugins/audio/runtime/localisation/lines.ts:63](https://github.
 readonly key: string;
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/lines.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L55)
+Defined in: [src/plugins/audio/runtime/localisation/lines.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L56)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/plugins/audio/runtime/localisation/lines.ts:55](https://github.
 readonly language: string | null;
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/lines.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L58)
+Defined in: [src/plugins/audio/runtime/localisation/lines.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L59)
 
 The language actually heard (after fallback); null when nothing plays (subtitle-only, refused).
 
@@ -120,7 +120,7 @@ ADR 0162 §1.1: the panner the sound uses ("flat", "equalPower", "hrtf", "bed" o
 readonly path: readonly string[] | null;
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/lines.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L69)
+Defined in: [src/plugins/audio/runtime/localisation/lines.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L70)
 
 ADR 0355 §5: the event's path that matched; null for `Audio.line`.
 
@@ -196,7 +196,7 @@ Why it isn't audible (while `playing`) or why it ended early ("stolen", "failed"
 readonly speaker: string | null;
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/lines.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L56)
+Defined in: [src/plugins/audio/runtime/localisation/lines.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L57)
 
 ***
 
@@ -206,7 +206,7 @@ Defined in: [src/plugins/audio/runtime/localisation/lines.ts:56](https://github.
 readonly state: "playing" | "ended" | "queued";
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/lines.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L65)
+Defined in: [src/plugins/audio/runtime/localisation/lines.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L66)
 
 ADR 0355 §5: waiting in its speaker channel's queue, playing, or over.
 
@@ -218,7 +218,7 @@ ADR 0355 §5: waiting in its speaker channel's queue, playing, or over.
 readonly text: string | null;
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/lines.ts:60](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L60)
+Defined in: [src/plugins/audio/runtime/localisation/lines.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L61)
 
 The subtitle in the subtitle language, read live; null without one.
 
@@ -496,7 +496,7 @@ Fire the stinger whose `trigger` is `name`. True when accepted; false when unkno
 viseme(): AudioViseme | null;
 ```
 
-Defined in: [src/plugins/audio/runtime/localisation/lines.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L71)
+Defined in: [src/plugins/audio/runtime/localisation/lines.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/audio/runtime/localisation/lines.ts#L72)
 
 The mouth shape at the heard time (ADR 0354 §7); null without lip-sync data or while nothing plays.
 
