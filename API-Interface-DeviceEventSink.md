@@ -1,6 +1,6 @@
 # Interface: DeviceEventSink
 
-Defined in: [src/engine/input/devices.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L71)
+Defined in: [src/engine/input/devices.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L74)
 
 What an adapter reports. Positions and movement are in CSS pixels, the pointer relative to the canvas.
 
@@ -12,7 +12,7 @@ What an adapter reports. Positions and movement are in CSS pixels, the pointer r
 buttonDown(button): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L74)
+Defined in: [src/engine/input/devices.ts:77](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L77)
 
 #### Parameters
 
@@ -32,7 +32,7 @@ Defined in: [src/engine/input/devices.ts:74](https://github.com/doughtnerd/Tranq
 buttonUp(button): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L75)
+Defined in: [src/engine/input/devices.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L78)
 
 #### Parameters
 
@@ -56,7 +56,7 @@ gamepadAxis(
 ): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L88)
+Defined in: [src/engine/input/devices.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L91)
 
 A gamepad axis's value, -1..1, +Y down (wire convention).
 
@@ -90,7 +90,7 @@ gamepadBattery(
 ): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:97](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L97)
+Defined in: [src/engine/input/devices.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L100)
 
 The battery: `level` 0..1, or -1 when unknown or wired without a battery; `charging` while plugged in.
 
@@ -124,7 +124,7 @@ gamepadButton(
 ): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:86](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L86)
+Defined in: [src/engine/input/devices.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L89)
 
 A gamepad button's value, 0..1 (digital buttons send 0 or 1). `index` is the wire index.
 
@@ -154,7 +154,7 @@ A gamepad button's value, 0..1 (digital buttons send 0 or 1). `index` is the wir
 gamepadConnected(info): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L83)
+Defined in: [src/engine/input/devices.ts:86](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L86)
 
 A gamepad was plugged in (or was already there when the adapter started).
 
@@ -176,7 +176,7 @@ A gamepad was plugged in (or was already there when the adapter started).
 gamepadDisconnected(id): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L84)
+Defined in: [src/engine/input/devices.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L87)
 
 #### Parameters
 
@@ -202,7 +202,7 @@ gamepadSensor(
 ): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L90)
+Defined in: [src/engine/input/devices.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L93)
 
 Motion sensors (the SDL adapter): gyro in rad/s, accelerometer in m/s².
 
@@ -246,7 +246,7 @@ gamepadTouch(
 ): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L95)
+Defined in: [src/engine/input/devices.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L98)
 
 A touchpad finger (0 or 1; DualSense, DualShock 4): `down` while it touches (each move reports
 it again), false when it lifts. `x`, `y` are 0..1 of the touchpad, origin top-left, +Y down.
@@ -285,7 +285,7 @@ it again), false when it lifts. `x`, `y` are 0..1 of the touchpad, origin top-le
 keyDown(key): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L72)
+Defined in: [src/engine/input/devices.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L75)
 
 #### Parameters
 
@@ -305,7 +305,7 @@ Defined in: [src/engine/input/devices.ts:72](https://github.com/doughtnerd/Tranq
 keyUp(key): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L73)
+Defined in: [src/engine/input/devices.ts:76](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L76)
 
 #### Parameters
 
@@ -325,7 +325,7 @@ Defined in: [src/engine/input/devices.ts:73](https://github.com/doughtnerd/Tranq
 move(dx, dy): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L78)
+Defined in: [src/engine/input/devices.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L81)
 
 #### Parameters
 
@@ -356,7 +356,7 @@ penAt(
 ): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:111](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L111)
+Defined in: [src/engine/input/devices.ts:114](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L114)
 
 Where the pen is, hovering or touching: canvas pixels, pressure 0..1, tilt in degrees (-90..90,
 +X right, +Y toward the user) and twist in degrees (0..359), as a `PointerEvent` reports them.
@@ -400,7 +400,7 @@ The DOM adapter also reports the pen as the pointer.
 penButtonDown(button): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:113](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L113)
+Defined in: [src/engine/input/devices.ts:116](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L116)
 
 A pen button: 0 the tip touching, 1 the barrel button, 2 the eraser touching (`PEN_BUTTONS`).
 
@@ -422,7 +422,7 @@ A pen button: 0 the tip touching, 1 the barrel button, 2 the eraser touching (`P
 penButtonUp(button): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:114](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L114)
+Defined in: [src/engine/input/devices.ts:117](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L117)
 
 #### Parameters
 
@@ -442,7 +442,7 @@ Defined in: [src/engine/input/devices.ts:114](https://github.com/doughtnerd/Tran
 penLeave(): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:116](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L116)
+Defined in: [src/engine/input/devices.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L119)
 
 The pen left the range where it's sensed: its buttons are released.
 
@@ -458,7 +458,7 @@ The pen left the range where it's sensed: its buttons are released.
 pointerAt(x, y): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:77](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L77)
+Defined in: [src/engine/input/devices.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L80)
 
 The pointer is at canvas pixels now (not queued: a press reads where it happened).
 
@@ -484,7 +484,7 @@ The pointer is at canvas pixels now (not queued: a press reads where it happened
 releaseAll(): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L81)
+Defined in: [src/engine/input/devices.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L84)
 
 The devices lost focus: everything held is released.
 
@@ -500,7 +500,7 @@ The devices lost focus: everything held is released.
 scroll(dx, dy): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:79](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L79)
+Defined in: [src/engine/input/devices.ts:82](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L82)
 
 #### Parameters
 
@@ -528,7 +528,7 @@ touchEnd(
 ): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:105](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L105)
+Defined in: [src/engine/input/devices.ts:108](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L108)
 
 The finger lifted (or the browser cancelled it) at canvas pixels.
 
@@ -562,7 +562,7 @@ touchMove(
 ): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L103)
+Defined in: [src/engine/input/devices.ts:106](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L106)
 
 #### Parameters
 
@@ -594,7 +594,7 @@ touchStart(
 ): void;
 ```
 
-Defined in: [src/engine/input/devices.ts:102](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L102)
+Defined in: [src/engine/input/devices.ts:105](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/devices.ts#L105)
 
 A finger touched the touchscreen at canvas pixels. `id` is the adapter's (the DOM's `pointerId`),
 the same until it lifts. The DOM adapter also reports the primary touch as the pointer.

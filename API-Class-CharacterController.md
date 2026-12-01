@@ -1,6 +1,6 @@
 # Class: CharacterController
 
-Defined in: [src/plugins/physics/runtime/CharacterController.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L41)
+Defined in: [src/plugins/physics/runtime/CharacterController.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L42)
 
 A character that moves by `move(motion)` and slides along what it hits instead of being pushed
 by forces (ADR 0005, 0091), on Rapier's kinematic character controller. Its shape is an upright
@@ -55,7 +55,7 @@ Offset from the node's origin, in local units.
 height: number = 2;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L43)
+Defined in: [src/plugins/physics/runtime/CharacterController.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L44)
 
 ***
 
@@ -97,7 +97,7 @@ Collision layer name from project settings.
 mass: number = 1;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L55)
+Defined in: [src/plugins/physics/runtime/CharacterController.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L56)
 
 How heavy it is when pushing bodies.
 
@@ -123,7 +123,7 @@ Defined in: [src/plugins/physics/runtime/Collider.ts:24](https://github.com/doug
 moveWithPlatforms: boolean = true;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L57)
+Defined in: [src/plugins/physics/runtime/CharacterController.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L58)
 
 Ride kinematic and dynamic bodies it stands on (moving platforms), moving with them each fixed step.
 
@@ -135,7 +135,7 @@ Ride kinematic and dynamic bodies it stands on (moving platforms), moving with t
 pushBodies: boolean = true;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L53)
+Defined in: [src/plugins/physics/runtime/CharacterController.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L54)
 
 Push dynamic bodies it runs into.
 
@@ -147,7 +147,7 @@ Push dynamic bodies it runs into.
 radius: number = 0.5;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L42)
+Defined in: [src/plugins/physics/runtime/CharacterController.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L43)
 
 ***
 
@@ -157,7 +157,7 @@ Defined in: [src/plugins/physics/runtime/CharacterController.ts:42](https://gith
 skinWidth: number = 0.02;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L49)
+Defined in: [src/plugins/physics/runtime/CharacterController.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L50)
 
 Gap kept between the capsule and what it touches, in units. Small but not zero.
 
@@ -169,7 +169,7 @@ Gap kept between the capsule and what it touches, in units. Small but not zero.
 slopeLimit: number = 45;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L45)
+Defined in: [src/plugins/physics/runtime/CharacterController.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L46)
 
 The steepest slope it walks up, in degrees; steeper ones are walls.
 
@@ -181,7 +181,7 @@ The steepest slope it walks up, in degrees; steeper ones are walls.
 snapToGround: number = 0.2;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L51)
+Defined in: [src/plugins/physics/runtime/CharacterController.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L52)
 
 How far down it sticks to the ground when walking off small drops or down slopes, in units (0: never).
 
@@ -193,7 +193,7 @@ How far down it sticks to the ground when walking off small drops or down slopes
 stepOffset: number = 0.3;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L47)
+Defined in: [src/plugins/physics/runtime/CharacterController.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L48)
 
 The highest step it climbs without jumping, in units (0: none).
 
@@ -207,7 +207,7 @@ The highest step it climbs without jumping, in units (0: none).
 get attachedRigidbody(): RigidBody | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController.ts:79](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L79)
+Defined in: [src/plugins/physics/runtime/CharacterController.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L80)
 
 Never attached to a body: a character controller moves itself.
 
@@ -229,7 +229,7 @@ Never attached to a body: a character controller moves itself.
 get collisionFlags(): CollisionFlags;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L69)
+Defined in: [src/plugins/physics/runtime/CharacterController.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L70)
 
 Which sides touched something during the last `move`.
 
@@ -329,7 +329,7 @@ True when enabled, the node is active in the hierarchy, and the node is in a loa
 get isGrounded(): boolean;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L64)
+Defined in: [src/plugins/physics/runtime/CharacterController.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L65)
 
 True if the last `move` ended on the ground (or snapped to it).
 
@@ -437,7 +437,7 @@ The Transform of the node this component is on, if it has one.
 get velocity(): Vector3;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L74)
+Defined in: [src/plugins/physics/runtime/CharacterController.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L75)
 
 The velocity of the last `move`: how far it actually went, over the frame's `deltaTime`. Returns a copy.
 
@@ -510,12 +510,13 @@ World throws.
 move(motion): CollisionFlags;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L89)
+Defined in: [src/plugins/physics/runtime/CharacterController.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L91)
 
 Move by `motion` (world units), sliding along walls, climbing slopes and steps, and stopping at
 obstacles. The node moves at once. Returns which sides it touched; `onControllerColliderHit`
 runs on the node's behaviors for each collider it hit. Before 3D physics has created the
-controller (its first fixed step), the node moves unobstructed.
+controller (its first fixed step), the node moves unobstructed. A disabled controller (or one on an inactive node)
+doesn't move, with one warning (ADR 0631).
 
 #### Parameters
 
@@ -535,7 +536,7 @@ controller (its first fixed step), the node moves unobstructed.
 simpleMove(speed): boolean;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController.ts:109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L109)
+Defined in: [src/plugins/physics/runtime/CharacterController.ts:112](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController.ts#L112)
 
 Walk at `speed` (units per second, its vertical part ignored) for this frame, falling with the
 World's gravity when not grounded. Returns `isGrounded`.

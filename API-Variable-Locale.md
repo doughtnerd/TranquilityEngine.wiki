@@ -4,7 +4,7 @@
 const Locale: object;
 ```
 
-Defined in: [src/engine/localisation/Locale.ts:249](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L249)
+Defined in: [src/engine/localisation/Locale.ts:254](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/localisation/Locale.ts#L254)
 
 Localised text and formatting (ADR 0356 §6). `Locale.t("menu.start")` is the message in the current language, the key
 itself (with one warning) when no language of its chain has it; `Locale.setLanguage("fr")` switches every text.
@@ -248,7 +248,8 @@ setLanguage(code): Promise<void>;
 Switch to a shipped language: its strings and fonts load first, then `language`, `epoch` and the `onChange`
 listeners change together, and the choice is remembered for the next start (when the project remembers it). An
 unknown or unshipped code rejects with one warning and changes nothing; a later switch supersedes this one (which
-then resolves without switching).
+then resolves without switching). Switching to the current language changes nothing and calls no listener (it still
+supersedes a pending switch, and is remembered).
 
 #### Parameters
 

@@ -4,7 +4,7 @@
 const InputPlayers: object;
 ```
 
-Defined in: [src/engine/input/facade.ts:331](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L331)
+Defined in: [src/engine/input/facade.ts:332](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/facade.ts#L332)
 
 Local players (ADR 0337): who has joined, joining and leaving by hand (`input.join: "manual"`).
 

@@ -4,7 +4,7 @@
 function defineTrigger<P>(name, factory): void;
 ```
 
-Defined in: [src/engine/input/triggers.ts:248](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/triggers.ts#L248)
+Defined in: [src/engine/input/triggers.ts:252](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/triggers.ts#L252)
 
 Register a trigger kind that contexts (`*.input.json`, `defineInputContext`) and inline
 mappings can name: `{ "action": "jump", "control": "…", "triggers": [{ "game.doubleHold": { "min": 0.3 } }] }`.

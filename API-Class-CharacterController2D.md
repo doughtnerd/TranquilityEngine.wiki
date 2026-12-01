@@ -1,6 +1,6 @@
 # Class: CharacterController2D
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L32)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L33)
 
 The 2D CharacterController (ADR 0091): an upright capsule (`radius`, `height` with the caps
 included) that moves by `move(motion)`, sliding along what it hits, climbing slopes up to
@@ -52,7 +52,7 @@ Offset from the node's origin, in local units.
 height: number = 2;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L34)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L35)
 
 ***
 
@@ -94,7 +94,7 @@ Collision layer name from project settings.
 mass: number = 1;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L45)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L46)
 
 How heavy it is when pushing bodies.
 
@@ -120,7 +120,7 @@ Defined in: [src/plugins/physics/runtime/Collider2D.ts:26](https://github.com/do
 moveWithPlatforms: boolean = true;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L47)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L48)
 
 Ride kinematic and dynamic bodies it stands on (moving platforms), moving with them each fixed step.
 
@@ -132,7 +132,7 @@ Ride kinematic and dynamic bodies it stands on (moving platforms), moving with t
 oneWay: boolean = false;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L49)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L50)
 
 A character controller is never a one-way platform itself; it honours other colliders' `oneWay` (ADR 0439).
 
@@ -148,7 +148,7 @@ A character controller is never a one-way platform itself; it honours other coll
 pushBodies: boolean = true;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L43)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L44)
 
 ***
 
@@ -158,7 +158,7 @@ Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:43](https://gi
 radius: number = 0.5;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L33)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L34)
 
 ***
 
@@ -168,7 +168,7 @@ Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:33](https://gi
 skinWidth: number = 0.02;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L40)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L41)
 
 Gap kept between the capsule and what it touches, in units.
 
@@ -180,7 +180,7 @@ Gap kept between the capsule and what it touches, in units.
 slopeLimit: number = 45;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:36](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L36)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L37)
 
 The steepest slope it walks up, in degrees.
 
@@ -192,7 +192,7 @@ The steepest slope it walks up, in degrees.
 snapToGround: number = 0.2;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L42)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L43)
 
 How far down it sticks to the ground, in units (0: never).
 
@@ -204,7 +204,7 @@ How far down it sticks to the ground, in units (0: never).
 stepOffset: number = 0.3;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L38)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L39)
 
 The highest step it climbs, in units (0: none).
 
@@ -218,7 +218,7 @@ The highest step it climbs, in units (0: none).
 get attachedRigidbody(): RigidBody2D | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L70)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L71)
 
 The body this collider is attached to: the nearest active RigidBody2D on this node or an ancestor.
 
@@ -240,7 +240,7 @@ The body this collider is attached to: the nearest active RigidBody2D on this no
 get collisionFlags(): CollisionFlags;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L61)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L62)
 
 Which sides touched something during the last `move`.
 
@@ -340,7 +340,7 @@ True when enabled, the node is active in the hierarchy, and the node is in a loa
 get isGrounded(): boolean;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L56)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L57)
 
 True if the last `move` ended on the ground.
 
@@ -448,7 +448,7 @@ The Transform of the node this component is on, if it has one.
 get velocity(): Vector2;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L66)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L67)
 
 The velocity of the last `move` (distance moved over the frame's `deltaTime`). Returns a copy.
 
@@ -488,7 +488,7 @@ Throws for a World no Engine owns.
 dropThrough(): void;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L98)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L100)
 
 Pass down through every one-way collider it stands on or overlaps now (ADR 0439): Down + Jump on a plank. One-way
 colliders reached later still hold it, so the next platform below catches it; solid colliders always do. Does
@@ -539,7 +539,7 @@ World throws.
 move(motion): CollisionFlags;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L75)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:76](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L76)
 
 Move by `motion`, sliding along what it hits. The node moves at once. See CharacterController.move.
 
@@ -561,7 +561,7 @@ Move by `motion`, sliding along what it hits. The node moves at once. See Charac
 simpleMove(speed): boolean;
 ```
 
-Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L103)
+Defined in: [src/plugins/physics/runtime/CharacterController2D.ts:105](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/CharacterController2D.ts#L105)
 
 Walk at `speed.x` units per second for this frame, falling with gravity when not grounded. Returns `isGrounded`.
 
