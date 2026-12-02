@@ -1,6 +1,6 @@
 # Class: UITextArea
 
-Defined in: [src/engine/ui/components.ts:905](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L905)
+Defined in: [src/engine/ui/components.ts:912](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L912)
 
 ADR 0428: a multi-line text field (HTML's `<textarea>`): an input field whose Enter starts a new line, whose text
 wraps at its width (`wrap` `soft`) and which scrolls (ADR 0427) when its text is taller than its `rows`.
@@ -17,7 +17,7 @@ wraps at its width (`wrap` `soft`) and which scrolls (ADR 0427) when its text is
 new UITextArea(): UITextArea;
 ```
 
-Defined in: [src/engine/ui/components.ts:911](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L911)
+Defined in: [src/engine/ui/components.ts:918](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L918)
 
 #### Returns
 
@@ -35,7 +35,7 @@ Defined in: [src/engine/ui/components.ts:911](https://github.com/doughtnerd/Tran
 alignContent: UIAlignContent = "stretch";
 ```
 
-Defined in: [src/engine/ui/components.ts:223](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L223)
+Defined in: [src/engine/ui/components.ts:230](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L230)
 
 How wrapped lines share the space across the direction (only with `flexWrap`).
 
@@ -65,7 +65,7 @@ Defined in: [src/engine/ui/components.ts:148](https://github.com/doughtnerd/Tran
 alignSelf: UIAlignSelf = "auto";
 ```
 
-Defined in: [src/engine/ui/components.ts:221](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L221)
+Defined in: [src/engine/ui/components.ts:228](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L228)
 
 This element's alignment across its parent's direction; `auto` takes the parent's `alignItems`.
 
@@ -81,7 +81,7 @@ This element's alignment across its parent's direction; `auto` takes the parent'
 aspectRatio: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:232](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L232)
+Defined in: [src/engine/ui/components.ts:239](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L239)
 
 Width divided by height, kept when only one of them is set (`aspect-ratio: 16 / 9`); 0: none.
 
@@ -97,7 +97,7 @@ Width divided by height, kept when only one of them is set (`aspect-ratio: 16 / 
 backdropBlur: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:370](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L370)
+Defined in: [src/engine/ui/components.ts:377](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L377)
 
 #### Inherited from
 
@@ -111,7 +111,7 @@ Defined in: [src/engine/ui/components.ts:370](https://github.com/doughtnerd/Tran
 backdropBrightness: number = 1;
 ```
 
-Defined in: [src/engine/ui/components.ts:371](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L371)
+Defined in: [src/engine/ui/components.ts:378](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L378)
 
 #### Inherited from
 
@@ -125,7 +125,7 @@ Defined in: [src/engine/ui/components.ts:371](https://github.com/doughtnerd/Tran
 backdropContrast: number = 1;
 ```
 
-Defined in: [src/engine/ui/components.ts:372](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L372)
+Defined in: [src/engine/ui/components.ts:379](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L379)
 
 #### Inherited from
 
@@ -139,7 +139,7 @@ Defined in: [src/engine/ui/components.ts:372](https://github.com/doughtnerd/Tran
 backdropDropShadowBlur: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:382](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L382)
+Defined in: [src/engine/ui/components.ts:389](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L389)
 
 #### Inherited from
 
@@ -153,7 +153,7 @@ Defined in: [src/engine/ui/components.ts:382](https://github.com/doughtnerd/Tran
 backdropDropShadowColor: Color | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:379](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L379)
+Defined in: [src/engine/ui/components.ts:386](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L386)
 
 #### Inherited from
 
@@ -167,7 +167,7 @@ Defined in: [src/engine/ui/components.ts:379](https://github.com/doughtnerd/Tran
 backdropDropShadowOffsetX: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:380](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L380)
+Defined in: [src/engine/ui/components.ts:387](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L387)
 
 #### Inherited from
 
@@ -181,7 +181,7 @@ Defined in: [src/engine/ui/components.ts:380](https://github.com/doughtnerd/Tran
 backdropDropShadowOffsetY: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:381](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L381)
+Defined in: [src/engine/ui/components.ts:388](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L388)
 
 #### Inherited from
 
@@ -195,7 +195,7 @@ Defined in: [src/engine/ui/components.ts:381](https://github.com/doughtnerd/Tran
 backdropGrayscale: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:373](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L373)
+Defined in: [src/engine/ui/components.ts:380](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L380)
 
 #### Inherited from
 
@@ -209,7 +209,7 @@ Defined in: [src/engine/ui/components.ts:373](https://github.com/doughtnerd/Tran
 backdropHueRotate: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:374](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L374)
+Defined in: [src/engine/ui/components.ts:381](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L381)
 
 #### Inherited from
 
@@ -223,7 +223,7 @@ Defined in: [src/engine/ui/components.ts:374](https://github.com/doughtnerd/Tran
 backdropInvert: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:375](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L375)
+Defined in: [src/engine/ui/components.ts:382](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L382)
 
 #### Inherited from
 
@@ -237,7 +237,7 @@ Defined in: [src/engine/ui/components.ts:375](https://github.com/doughtnerd/Tran
 backdropOpacity: number = 1;
 ```
 
-Defined in: [src/engine/ui/components.ts:376](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L376)
+Defined in: [src/engine/ui/components.ts:383](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L383)
 
 #### Inherited from
 
@@ -251,7 +251,7 @@ Defined in: [src/engine/ui/components.ts:376](https://github.com/doughtnerd/Tran
 backdropSaturate: number = 1;
 ```
 
-Defined in: [src/engine/ui/components.ts:377](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L377)
+Defined in: [src/engine/ui/components.ts:384](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L384)
 
 #### Inherited from
 
@@ -265,7 +265,7 @@ Defined in: [src/engine/ui/components.ts:377](https://github.com/doughtnerd/Tran
 backdropSepia: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:378](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L378)
+Defined in: [src/engine/ui/components.ts:385](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L385)
 
 #### Inherited from
 
@@ -279,7 +279,7 @@ Defined in: [src/engine/ui/components.ts:378](https://github.com/doughtnerd/Tran
 backgroundColor: Color | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:389](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L389)
+Defined in: [src/engine/ui/components.ts:396](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L396)
 
 Null: transparent.
 
@@ -295,7 +295,7 @@ Null: transparent.
 backgroundImage: string = "";
 ```
 
-Defined in: [src/engine/ui/components.ts:416](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L416)
+Defined in: [src/engine/ui/components.ts:423](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L423)
 
 Drawn over the background: `url(asset:images/wood.png)` (stretched to the box), `linear-gradient(angle, stops…)`
 or `radial-gradient(stops…)` (a circle at the centre), stops being a colour and an optional position in `%`.
@@ -313,7 +313,7 @@ A gradient replaces `backgroundColor`. Empty: none.
 borderBottomLeftRadius: number = -1;
 ```
 
-Defined in: [src/engine/ui/components.ts:410](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L410)
+Defined in: [src/engine/ui/components.ts:417](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L417)
 
 #### Inherited from
 
@@ -327,7 +327,7 @@ Defined in: [src/engine/ui/components.ts:410](https://github.com/doughtnerd/Tran
 borderBottomRightRadius: number = -1;
 ```
 
-Defined in: [src/engine/ui/components.ts:409](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L409)
+Defined in: [src/engine/ui/components.ts:416](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L416)
 
 #### Inherited from
 
@@ -341,7 +341,7 @@ Defined in: [src/engine/ui/components.ts:409](https://github.com/doughtnerd/Tran
 borderBottomWidth: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:399](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L399)
+Defined in: [src/engine/ui/components.ts:406](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L406)
 
 #### Inherited from
 
@@ -355,7 +355,7 @@ Defined in: [src/engine/ui/components.ts:399](https://github.com/doughtnerd/Tran
 borderColor: Color = Color.black;
 ```
 
-Defined in: [src/engine/ui/components.ts:394](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L394)
+Defined in: [src/engine/ui/components.ts:401](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L401)
 
 #### Inherited from
 
@@ -369,7 +369,7 @@ Defined in: [src/engine/ui/components.ts:394](https://github.com/doughtnerd/Tran
 borderLeftWidth: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:400](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L400)
+Defined in: [src/engine/ui/components.ts:407](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L407)
 
 #### Inherited from
 
@@ -383,7 +383,7 @@ Defined in: [src/engine/ui/components.ts:400](https://github.com/doughtnerd/Tran
 borderRadius: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:391](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L391)
+Defined in: [src/engine/ui/components.ts:398](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L398)
 
 Every corner's radius, for the corners whose own radius below is -1.
 
@@ -399,7 +399,7 @@ Every corner's radius, for the corners whose own radius below is -1.
 borderRightWidth: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:398](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L398)
+Defined in: [src/engine/ui/components.ts:405](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L405)
 
 #### Inherited from
 
@@ -413,7 +413,7 @@ Defined in: [src/engine/ui/components.ts:398](https://github.com/doughtnerd/Tran
 borderTopLeftRadius: number = -1;
 ```
 
-Defined in: [src/engine/ui/components.ts:407](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L407)
+Defined in: [src/engine/ui/components.ts:414](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L414)
 
 One corner's radius in UI pixels; -1 (the default) takes `borderRadius`. A stylesheet's `border-radius` with two
 to four values sets these, as CSS does (top-left, top-right, bottom-right, bottom-left).
@@ -430,7 +430,7 @@ to four values sets these, as CSS does (top-left, top-right, bottom-right, botto
 borderTopRightRadius: number = -1;
 ```
 
-Defined in: [src/engine/ui/components.ts:408](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L408)
+Defined in: [src/engine/ui/components.ts:415](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L415)
 
 #### Inherited from
 
@@ -444,7 +444,7 @@ Defined in: [src/engine/ui/components.ts:408](https://github.com/doughtnerd/Tran
 borderTopWidth: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:397](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L397)
+Defined in: [src/engine/ui/components.ts:404](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L404)
 
 The border's width on one side (`border-top-width` …). Null (the default): `borderWidth`. Unequal sides draw each side as its own edge.
 
@@ -460,7 +460,7 @@ The border's width on one side (`border-top-width` …). Null (the default): `bo
 borderWidth: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:393](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L393)
+Defined in: [src/engine/ui/components.ts:400](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L400)
 
 The border's width on every side (`border-width` takes one to four values; `border` a width, `solid` or `none`, and a colour).
 
@@ -490,7 +490,7 @@ Defined in: [src/engine/ui/components.ts:162](https://github.com/doughtnerd/Tran
 boxShadowBlur: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:427](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L427)
+Defined in: [src/engine/ui/components.ts:434](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L434)
 
 How far the shadow blurs, in UI pixels (CSS's blur radius).
 
@@ -506,7 +506,7 @@ How far the shadow blurs, in UI pixels (CSS's blur radius).
 boxShadowColor: Color | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:421](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L421)
+Defined in: [src/engine/ui/components.ts:428](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L428)
 
 A shadow under the background, `box-shadow: offset-x offset-y blur colour` in a stylesheet (ADR 0422). It's
 drawn by the background, so a panel without a `backgroundColor` or gradient casts none. Null: no shadow.
@@ -523,7 +523,7 @@ drawn by the background, so a panel without a `backgroundColor` or gradient cast
 boxShadowOffsetX: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:423](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L423)
+Defined in: [src/engine/ui/components.ts:430](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L430)
 
 The shadow's offset to the right, in UI pixels.
 
@@ -539,7 +539,7 @@ The shadow's offset to the right, in UI pixels.
 boxShadowOffsetY: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:425](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L425)
+Defined in: [src/engine/ui/components.ts:432](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L432)
 
 The shadow's offset down, in UI pixels.
 
@@ -555,7 +555,7 @@ The shadow's offset down, in UI pixels.
 color: Color = Color.white;
 ```
 
-Defined in: [src/engine/ui/components.ts:839](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L839)
+Defined in: [src/engine/ui/components.ts:846](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L846)
 
 #### Inherited from
 
@@ -569,7 +569,7 @@ Defined in: [src/engine/ui/components.ts:839](https://github.com/doughtnerd/Tran
 direction: UIDirection | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:299](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L299)
+Defined in: [src/engine/ui/components.ts:306](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L306)
 
 ADR 0432: its direction (CSS `direction`, HTML `dir`); null (the default) takes its parent's, and a canvas is `ltr`.
 In `rtl` a row lays out from the right and a scroller's horizontal scrolling starts at the right: `scrollX` is 0
@@ -605,7 +605,7 @@ Defined in: [src/engine/ui/components.ts:175](https://github.com/doughtnerd/Tran
 draggable: boolean = false;
 ```
 
-Defined in: [src/engine/ui/components.ts:305](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L305)
+Defined in: [src/engine/ui/components.ts:312](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L312)
 
 ADR 0426: a pointer press on it (or inside it) that moves starts a UI drag: `dragstart` on it, `drag` while it
 moves, `dragenter`/`dragover`/`dragleave` on the elements under the pointer, `drop` where it's released (if a
@@ -623,7 +623,7 @@ moves, `dragenter`/`dragover`/`dragleave` on the elements under the pointer, `dr
 filterBlur: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:343](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L343)
+Defined in: [src/engine/ui/components.ts:350](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L350)
 
 `blur()`: a Gaussian blur, its standard deviation in UI pixels. 0: none.
 
@@ -639,7 +639,7 @@ Defined in: [src/engine/ui/components.ts:343](https://github.com/doughtnerd/Tran
 filterBrightness: number = 1;
 ```
 
-Defined in: [src/engine/ui/components.ts:345](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L345)
+Defined in: [src/engine/ui/components.ts:352](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L352)
 
 `brightness()`: 1 as it is, 0 black, above 1 brighter.
 
@@ -655,7 +655,7 @@ Defined in: [src/engine/ui/components.ts:345](https://github.com/doughtnerd/Tran
 filterContrast: number = 1;
 ```
 
-Defined in: [src/engine/ui/components.ts:347](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L347)
+Defined in: [src/engine/ui/components.ts:354](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L354)
 
 `contrast()`: 1 as it is, 0 flat grey.
 
@@ -671,7 +671,7 @@ Defined in: [src/engine/ui/components.ts:347](https://github.com/doughtnerd/Tran
 filterDropShadowBlur: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:365](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L365)
+Defined in: [src/engine/ui/components.ts:372](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L372)
 
 #### Inherited from
 
@@ -685,7 +685,7 @@ Defined in: [src/engine/ui/components.ts:365](https://github.com/doughtnerd/Tran
 filterDropShadowColor: Color | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:361](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L361)
+Defined in: [src/engine/ui/components.ts:368](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L368)
 
 `drop-shadow()`'s colour: a shadow of what's drawn (its shape, not its box). Null: none.
 
@@ -701,7 +701,7 @@ Defined in: [src/engine/ui/components.ts:361](https://github.com/doughtnerd/Tran
 filterDropShadowOffsetX: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:363](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L363)
+Defined in: [src/engine/ui/components.ts:370](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L370)
 
 The drop shadow's offset right and down, and its blur, in UI pixels.
 
@@ -717,7 +717,7 @@ The drop shadow's offset right and down, and its blur, in UI pixels.
 filterDropShadowOffsetY: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:364](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L364)
+Defined in: [src/engine/ui/components.ts:371](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L371)
 
 #### Inherited from
 
@@ -731,7 +731,7 @@ Defined in: [src/engine/ui/components.ts:364](https://github.com/doughtnerd/Tran
 filterGrayscale: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:349](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L349)
+Defined in: [src/engine/ui/components.ts:356](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L356)
 
 `grayscale()`: 0 as it is, 1 fully grey.
 
@@ -747,7 +747,7 @@ Defined in: [src/engine/ui/components.ts:349](https://github.com/doughtnerd/Tran
 filterHueRotate: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:351](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L351)
+Defined in: [src/engine/ui/components.ts:358](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L358)
 
 `hue-rotate()`, in degrees.
 
@@ -763,7 +763,7 @@ Defined in: [src/engine/ui/components.ts:351](https://github.com/doughtnerd/Tran
 filterInvert: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:353](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L353)
+Defined in: [src/engine/ui/components.ts:360](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L360)
 
 `invert()`: 0 as it is, 1 inverted.
 
@@ -779,7 +779,7 @@ Defined in: [src/engine/ui/components.ts:353](https://github.com/doughtnerd/Tran
 filterOpacity: number = 1;
 ```
 
-Defined in: [src/engine/ui/components.ts:355](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L355)
+Defined in: [src/engine/ui/components.ts:362](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L362)
 
 `opacity()`: like `opacity`, applied as a filter step (after the ones before it). 1 as it is.
 
@@ -795,7 +795,7 @@ Defined in: [src/engine/ui/components.ts:355](https://github.com/doughtnerd/Tran
 filterSaturate: number = 1;
 ```
 
-Defined in: [src/engine/ui/components.ts:357](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L357)
+Defined in: [src/engine/ui/components.ts:364](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L364)
 
 `saturate()`: 1 as it is, 0 grey, above 1 more saturated.
 
@@ -811,7 +811,7 @@ Defined in: [src/engine/ui/components.ts:357](https://github.com/doughtnerd/Tran
 filterSepia: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:359](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L359)
+Defined in: [src/engine/ui/components.ts:366](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L366)
 
 `sepia()`: 0 as it is, 1 fully sepia.
 
@@ -827,7 +827,7 @@ Defined in: [src/engine/ui/components.ts:359](https://github.com/doughtnerd/Tran
 flexBasis: UILength = "auto";
 ```
 
-Defined in: [src/engine/ui/components.ts:230](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L230)
+Defined in: [src/engine/ui/components.ts:237](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L237)
 
 Its size along the parent's direction before growing and shrinking: pixels, a percentage, or `"auto"` (its `width`/`height`).
 
@@ -875,7 +875,7 @@ How much of the parent's free space this element takes, relative to its siblings
 flexShrink: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:228](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L228)
+Defined in: [src/engine/ui/components.ts:235](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L235)
 
 How much this element shrinks, relative to its siblings, when they don't fit. Null (the default): its kind's,
 as before: text shrinks (and wraps to what's left), other elements keep their size.
@@ -892,7 +892,7 @@ as before: text shrinks (and wraps to what's left), other elements keep their si
 flexWrap: UIFlexWrap = "nowrap";
 ```
 
-Defined in: [src/engine/ui/components.ts:219](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L219)
+Defined in: [src/engine/ui/components.ts:226](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L226)
 
 Whether children that don't fit on one line wrap onto more (`wrap-reverse`: new lines go before the first).
 
@@ -908,7 +908,7 @@ Whether children that don't fit on one line wrap onto more (`wrap-reverse`: new 
 focusable: boolean = true;
 ```
 
-Defined in: [src/engine/ui/components.ts:731](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L731)
+Defined in: [src/engine/ui/components.ts:738](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L738)
 
 False takes it out of focus: navigation skips it and a click doesn't focus it.
 
@@ -924,7 +924,7 @@ False takes it out of focus: navigation skips it and a click doesn't focus it.
 focusColor: Color;
 ```
 
-Defined in: [src/engine/ui/components.ts:738](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L738)
+Defined in: [src/engine/ui/components.ts:745](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L745)
 
 Drawn while it has focus and the last UI input was navigation, not the pointer.
 
@@ -940,7 +940,7 @@ Drawn while it has focus and the last UI input was navigation, not the pointer.
 font: string = "";
 ```
 
-Defined in: [src/engine/ui/components.ts:837](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L837)
+Defined in: [src/engine/ui/components.ts:844](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L844)
 
 A font file in the project, as `UIText.font`; empty is the bundled Inter. The text is drawn at weight 400.
 
@@ -956,7 +956,7 @@ A font file in the project, as `UIText.font`; empty is the bundled Inter. The te
 fontSize: number = 16;
 ```
 
-Defined in: [src/engine/ui/components.ts:838](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L838)
+Defined in: [src/engine/ui/components.ts:845](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L845)
 
 #### Inherited from
 
@@ -1000,7 +1000,7 @@ Defined in: [src/engine/ui/components.ts:157](https://github.com/doughtnerd/Tran
 inert: boolean = false;
 ```
 
-Defined in: [src/engine/ui/components.ts:196](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L196)
+Defined in: [src/engine/ui/components.ts:203](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L203)
 
 HTML's `inert`: the element and everything inside it are drawn as before but take no part in interaction: the
 pointer passes through them (to what's behind), and they can't take focus or be navigated to (focus inside leaves).
@@ -1018,7 +1018,7 @@ Svelte's outros set it on outroing elements.
 interactable: boolean = true;
 ```
 
-Defined in: [src/engine/ui/components.ts:736](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L736)
+Defined in: [src/engine/ui/components.ts:743](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L743)
 
 False: it ignores the pointer (it still blocks it from the game), can't take focus, and matches `:disabled` (HTML's
 `disabled` attribute sets it false). ADR 0428: every control has it (buttons, fields, checkboxes, sliders, selects…).
@@ -1079,7 +1079,7 @@ Space around the element, on every side.
 marginBottom: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:210](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L210)
+Defined in: [src/engine/ui/components.ts:217](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L217)
 
 #### Inherited from
 
@@ -1093,7 +1093,7 @@ Defined in: [src/engine/ui/components.ts:210](https://github.com/doughtnerd/Tran
 marginLeft: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:211](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L211)
+Defined in: [src/engine/ui/components.ts:218](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L218)
 
 #### Inherited from
 
@@ -1107,7 +1107,7 @@ Defined in: [src/engine/ui/components.ts:211](https://github.com/doughtnerd/Tran
 marginRight: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:209](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L209)
+Defined in: [src/engine/ui/components.ts:216](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L216)
 
 #### Inherited from
 
@@ -1121,7 +1121,7 @@ Defined in: [src/engine/ui/components.ts:209](https://github.com/doughtnerd/Tran
 marginTop: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:208](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L208)
+Defined in: [src/engine/ui/components.ts:215](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L215)
 
 Space around the element on one side (`margin-top` …; the `margin` shorthand takes one to four values). Null: `margin`.
 
@@ -1137,7 +1137,7 @@ Space around the element on one side (`margin-top` …; the `margin` shorthand t
 max: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:855](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L855)
+Defined in: [src/engine/ui/components.ts:862](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L862)
 
 #### Inherited from
 
@@ -1151,7 +1151,7 @@ Defined in: [src/engine/ui/components.ts:855](https://github.com/doughtnerd/Tran
 maxHeight: UILength = "none";
 ```
 
-Defined in: [src/engine/ui/components.ts:217](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L217)
+Defined in: [src/engine/ui/components.ts:224](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L224)
 
 #### Inherited from
 
@@ -1165,7 +1165,7 @@ Defined in: [src/engine/ui/components.ts:217](https://github.com/doughtnerd/Tran
 maxLength: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:835](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L835)
+Defined in: [src/engine/ui/components.ts:842](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L842)
 
 0: no limit.
 
@@ -1181,7 +1181,7 @@ Defined in: [src/engine/ui/components.ts:835](https://github.com/doughtnerd/Tran
 maxWidth: UILength = "none";
 ```
 
-Defined in: [src/engine/ui/components.ts:216](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L216)
+Defined in: [src/engine/ui/components.ts:223](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L223)
 
 The largest size layout gives it: pixels, a percentage of the parent, or `"none"` (no maximum).
 
@@ -1197,7 +1197,7 @@ The largest size layout gives it: pixels, a percentage of the parent, or `"none"
 min: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:854](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L854)
+Defined in: [src/engine/ui/components.ts:861](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L861)
 
 ADR 0428, `number` fields: the lowest and highest values the arrow keys step to (null: no limit), and the step.
 
@@ -1213,7 +1213,7 @@ ADR 0428, `number` fields: the lowest and highest values the arrow keys step to 
 minHeight: UILength = "auto";
 ```
 
-Defined in: [src/engine/ui/components.ts:214](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L214)
+Defined in: [src/engine/ui/components.ts:221](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L221)
 
 #### Inherited from
 
@@ -1227,7 +1227,7 @@ Defined in: [src/engine/ui/components.ts:214](https://github.com/doughtnerd/Tran
 minWidth: UILength = "auto";
 ```
 
-Defined in: [src/engine/ui/components.ts:213](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L213)
+Defined in: [src/engine/ui/components.ts:220](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L220)
 
 The smallest size layout gives it: pixels, a percentage of the parent, or `"auto"` (no minimum).
 
@@ -1243,7 +1243,7 @@ The smallest size layout gives it: pixels, a percentage of the parent, or `"auto
 navDown: GameObject | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:743](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L743)
+Defined in: [src/engine/ui/components.ts:750](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L750)
 
 #### Inherited from
 
@@ -1257,7 +1257,7 @@ Defined in: [src/engine/ui/components.ts:743](https://github.com/doughtnerd/Tran
 navigation: UINavigationMode = "auto";
 ```
 
-Defined in: [src/engine/ui/components.ts:740](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L740)
+Defined in: [src/engine/ui/components.ts:747](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L747)
 
 `auto`: explicit neighbours, else the nearest element that way; `explicit`: neighbours only; `none`: `navigate` doesn't leave it.
 
@@ -1273,7 +1273,7 @@ Defined in: [src/engine/ui/components.ts:740](https://github.com/doughtnerd/Tran
 navLeft: GameObject | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:744](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L744)
+Defined in: [src/engine/ui/components.ts:751](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L751)
 
 #### Inherited from
 
@@ -1287,7 +1287,7 @@ Defined in: [src/engine/ui/components.ts:744](https://github.com/doughtnerd/Tran
 navRight: GameObject | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:745](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L745)
+Defined in: [src/engine/ui/components.ts:752](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L752)
 
 #### Inherited from
 
@@ -1301,7 +1301,7 @@ Defined in: [src/engine/ui/components.ts:745](https://github.com/doughtnerd/Tran
 navUp: GameObject | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:742](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L742)
+Defined in: [src/engine/ui/components.ts:749](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L749)
 
 Explicit neighbours: where `navigate` up, down, left and right goes from here (null: the search, in `auto`).
 
@@ -1333,7 +1333,7 @@ Defined in: [src/engine/ui/components.ts:167](https://github.com/doughtnerd/Tran
 overflow: UIOverflow = "visible";
 ```
 
-Defined in: [src/engine/ui/components.ts:240](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L240)
+Defined in: [src/engine/ui/components.ts:247](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L247)
 
 `hidden` clips its children to its padding box (inside its border): they are drawn and take the pointer only
 there. It also draws them together, at its own place in the order (as an element with a `zIndex` does).
@@ -1353,7 +1353,7 @@ two axes (`overflowX`, `overflowY`).
 overflowX: UIOverflow | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:242](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L242)
+Defined in: [src/engine/ui/components.ts:249](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L249)
 
 ADR 0427: the horizontal axis's overflow (`overflow-x`); null (the default) takes `overflow`.
 
@@ -1369,7 +1369,7 @@ ADR 0427: the horizontal axis's overflow (`overflow-x`); null (the default) take
 overflowY: UIOverflow | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:244](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L244)
+Defined in: [src/engine/ui/components.ts:251](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L251)
 
 ADR 0427: the vertical axis's overflow (`overflow-y`); null takes `overflow`.
 
@@ -1385,7 +1385,7 @@ ADR 0427: the vertical axis's overflow (`overflow-y`); null takes `overflow`.
 overscrollBehavior: UIOverscrollBehavior = "auto";
 ```
 
-Defined in: [src/engine/ui/components.ts:257](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L257)
+Defined in: [src/engine/ui/components.ts:264](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L264)
 
 ADR 0427: `contain` or `none`: once it can't scroll further, the wheel and drags don't go on to scroll its ancestors.
 
@@ -1417,7 +1417,7 @@ Space inside the element, on every side.
 paddingBottom: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:205](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L205)
+Defined in: [src/engine/ui/components.ts:212](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L212)
 
 #### Inherited from
 
@@ -1431,7 +1431,7 @@ Defined in: [src/engine/ui/components.ts:205](https://github.com/doughtnerd/Tran
 paddingLeft: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:206](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L206)
+Defined in: [src/engine/ui/components.ts:213](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L213)
 
 #### Inherited from
 
@@ -1445,7 +1445,7 @@ Defined in: [src/engine/ui/components.ts:206](https://github.com/doughtnerd/Tran
 paddingRight: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:204](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L204)
+Defined in: [src/engine/ui/components.ts:211](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L211)
 
 #### Inherited from
 
@@ -1459,7 +1459,7 @@ Defined in: [src/engine/ui/components.ts:204](https://github.com/doughtnerd/Tran
 paddingTop: number | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:203](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L203)
+Defined in: [src/engine/ui/components.ts:210](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L210)
 
 Space inside the element on one side (`padding-top` …; the `padding` shorthand takes one to four values, as in
 CSS). Null (the default): `padding`, the all-sides value.
@@ -1476,7 +1476,7 @@ CSS). Null (the default): `padding`, the all-sides value.
 placeholder: string = "";
 ```
 
-Defined in: [src/engine/ui/components.ts:833](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L833)
+Defined in: [src/engine/ui/components.ts:840](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L840)
 
 #### Inherited from
 
@@ -1490,7 +1490,7 @@ Defined in: [src/engine/ui/components.ts:833](https://github.com/doughtnerd/Tran
 placeholderColor: Color;
 ```
 
-Defined in: [src/engine/ui/components.ts:841](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L841)
+Defined in: [src/engine/ui/components.ts:848](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L848)
 
 The placeholder's colour: browsers' default, `darkgray` (#a9a9a9, Chromium's user-agent stylesheet), legible on light and dark fields.
 
@@ -1506,7 +1506,7 @@ The placeholder's colour: browsers' default, `darkgray` (#a9a9a9, Chromium's use
 placeholderFontStyle: UIFontStyle = "normal";
 ```
 
-Defined in: [src/engine/ui/components.ts:843](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L843)
+Defined in: [src/engine/ui/components.ts:850](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L850)
 
 ADR 0432: the placeholder's slant (`::placeholder`'s `font-style`): `italic` or `oblique` draw it italic.
 
@@ -1573,7 +1573,7 @@ Defined in: [src/engine/ui/components.ts:161](https://github.com/doughtnerd/Tran
 rotate: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:326](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L326)
+Defined in: [src/engine/ui/components.ts:333](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L333)
 
 How far it's drawn turned clockwise about its transform origin, in degrees (`rotate: 45deg`, `0.25turn`, `1rad`).
 
@@ -1589,7 +1589,7 @@ How far it's drawn turned clockwise about its transform origin, in degrees (`rot
 rows: number = 2;
 ```
 
-Defined in: [src/engine/ui/components.ts:907](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L907)
+Defined in: [src/engine/ui/components.ts:914](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L914)
 
 Its height in lines when `height` is `auto`.
 
@@ -1601,7 +1601,7 @@ Its height in lines when `height` is `auto`.
 scaleX: number = 1;
 ```
 
-Defined in: [src/engine/ui/components.ts:323](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L323)
+Defined in: [src/engine/ui/components.ts:330](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L330)
 
 How much it's drawn stretched across (`scale: 2` sets both; `scale: 2 1` each), about its transform origin. 1: as laid out.
 
@@ -1617,7 +1617,7 @@ How much it's drawn stretched across (`scale: 2` sets both; `scale: 2 1` each), 
 scaleY: number = 1;
 ```
 
-Defined in: [src/engine/ui/components.ts:324](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L324)
+Defined in: [src/engine/ui/components.ts:331](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L331)
 
 #### Inherited from
 
@@ -1631,7 +1631,7 @@ Defined in: [src/engine/ui/components.ts:324](https://github.com/doughtnerd/Tran
 scrollbarGutter: UIScrollbarGutter = "auto";
 ```
 
-Defined in: [src/engine/ui/components.ts:269](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L269)
+Defined in: [src/engine/ui/components.ts:276](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L276)
 
 ADR 0432: whether the vertical scrollbar's space is kept (`scrollbar-gutter`): `auto` draws the bar over the content;
 `stable` (on an element that clips) reserves it beside the padding box, on the bar's side, whether or not the bar
@@ -1649,7 +1649,7 @@ shows, so `clientWidth` is smaller and the content doesn't move when it appears;
 scrollbarThumbColor: Color | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:261](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L261)
+Defined in: [src/engine/ui/components.ts:268](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L268)
 
 ADR 0427: its scrollbars' thumb colour (`scrollbar-color: thumb track`); null: the default, a light grey.
 
@@ -1665,7 +1665,7 @@ ADR 0427: its scrollbars' thumb colour (`scrollbar-color: thumb track`); null: t
 scrollbarTrackColor: Color | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:263](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L263)
+Defined in: [src/engine/ui/components.ts:270](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L270)
 
 ADR 0427: its scrollbars' track colour; null: the default, a faint dark strip.
 
@@ -1681,7 +1681,7 @@ ADR 0427: its scrollbars' track colour; null: the default, a faint dark strip.
 scrollbarWidth: UIScrollbarWidth = "auto";
 ```
 
-Defined in: [src/engine/ui/components.ts:259](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L259)
+Defined in: [src/engine/ui/components.ts:266](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L266)
 
 ADR 0427: its scrollbars' thickness (`scrollbar-width`): `auto`, `thin` or `none`.
 
@@ -1697,7 +1697,7 @@ ADR 0427: its scrollbars' thickness (`scrollbar-width`): `auto`, `thin` or `none
 scrollBehavior: UIScrollBehavior = "auto";
 ```
 
-Defined in: [src/engine/ui/components.ts:255](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L255)
+Defined in: [src/engine/ui/components.ts:262](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L262)
 
 ADR 0427: `smooth` animates scripted scrolling (`scrollTo`, `scrollBy`, `scrollIntoView` and navigation's); `auto` jumps.
 
@@ -1713,7 +1713,7 @@ ADR 0427: `smooth` animates scripted scrolling (`scrollTo`, `scrollBy`, `scrollI
 scrollMarginBottom: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:292](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L292)
+Defined in: [src/engine/ui/components.ts:299](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L299)
 
 #### Inherited from
 
@@ -1727,7 +1727,7 @@ Defined in: [src/engine/ui/components.ts:292](https://github.com/doughtnerd/Tran
 scrollMarginLeft: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:293](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L293)
+Defined in: [src/engine/ui/components.ts:300](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L300)
 
 #### Inherited from
 
@@ -1741,7 +1741,7 @@ Defined in: [src/engine/ui/components.ts:293](https://github.com/doughtnerd/Tran
 scrollMarginRight: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:291](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L291)
+Defined in: [src/engine/ui/components.ts:298](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L298)
 
 #### Inherited from
 
@@ -1755,7 +1755,7 @@ Defined in: [src/engine/ui/components.ts:291](https://github.com/doughtnerd/Tran
 scrollMarginTop: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:290](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L290)
+Defined in: [src/engine/ui/components.ts:297](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L297)
 
 ADR 0432: this element's snap area outset from its border box (`scroll-margin`), UI pixels per side.
 
@@ -1771,7 +1771,7 @@ ADR 0432: this element's snap area outset from its border box (`scroll-margin`),
 scrollPaddingBottom: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:287](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L287)
+Defined in: [src/engine/ui/components.ts:294](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L294)
 
 #### Inherited from
 
@@ -1785,7 +1785,7 @@ Defined in: [src/engine/ui/components.ts:287](https://github.com/doughtnerd/Tran
 scrollPaddingLeft: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:288](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L288)
+Defined in: [src/engine/ui/components.ts:295](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L295)
 
 #### Inherited from
 
@@ -1799,7 +1799,7 @@ Defined in: [src/engine/ui/components.ts:288](https://github.com/doughtnerd/Tran
 scrollPaddingRight: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:286](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L286)
+Defined in: [src/engine/ui/components.ts:293](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L293)
 
 #### Inherited from
 
@@ -1813,7 +1813,7 @@ Defined in: [src/engine/ui/components.ts:286](https://github.com/doughtnerd/Tran
 scrollPaddingTop: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:285](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L285)
+Defined in: [src/engine/ui/components.ts:292](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L292)
 
 ADR 0432: a scroller's snapport inset from its padding box (`scroll-padding`), UI pixels per side.
 
@@ -1829,7 +1829,7 @@ ADR 0432: a scroller's snapport inset from its padding box (`scroll-padding`), U
 scrollSnapAlignBlock: UIScrollSnapAlign = "none";
 ```
 
-Defined in: [src/engine/ui/components.ts:279](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L279)
+Defined in: [src/engine/ui/components.ts:286](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L286)
 
 ADR 0432: how this element lines up in its scroller when snapped, vertically (`scroll-snap-align`'s first value).
 
@@ -1845,7 +1845,7 @@ ADR 0432: how this element lines up in its scroller when snapped, vertically (`s
 scrollSnapAlignInline: UIScrollSnapAlign = "none";
 ```
 
-Defined in: [src/engine/ui/components.ts:281](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L281)
+Defined in: [src/engine/ui/components.ts:288](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L288)
 
 ADR 0432: …and horizontally (`scroll-snap-align`'s second value; one value sets both).
 
@@ -1861,7 +1861,7 @@ ADR 0432: …and horizontally (`scroll-snap-align`'s second value; one value set
 scrollSnapAxis: UIScrollSnapAxis = "none";
 ```
 
-Defined in: [src/engine/ui/components.ts:275](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L275)
+Defined in: [src/engine/ui/components.ts:282](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L282)
 
 ADR 0432: CSS Scroll Snap on a scroller (`scroll-snap-type: <axis> [mandatory | proximity]`): the axes it snaps
 on. After the wheel settles, a touch drag's momentum, keys, `scrollTo`/`scrollBy`, `scrollIntoView` and
@@ -1879,7 +1879,7 @@ navigation, it rests where a descendant's `scroll-snap-align` says; after a layo
 scrollSnapStop: UIScrollSnapStop = "normal";
 ```
 
-Defined in: [src/engine/ui/components.ts:283](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L283)
+Defined in: [src/engine/ui/components.ts:290](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L290)
 
 ADR 0432: `always`: a scroll gesture stops at this element's snap position rather than passing over it.
 
@@ -1895,7 +1895,7 @@ ADR 0432: `always`: a scroll gesture stops at this element's snap position rathe
 scrollSnapStrictness: UIScrollSnapStrictness = "proximity";
 ```
 
-Defined in: [src/engine/ui/components.ts:277](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L277)
+Defined in: [src/engine/ui/components.ts:284](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L284)
 
 ADR 0432: `mandatory` always rests on a snap position; `proximity` (the default) only near one.
 
@@ -1911,7 +1911,7 @@ ADR 0432: `mandatory` always rests on a snap position; `proximity` (the default)
 scrollX: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:252](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L252)
+Defined in: [src/engine/ui/components.ts:259](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L259)
 
 ADR 0427: how far its content is scrolled right and down, in UI pixels (`scrollLeft`/`scrollTop` on the web).
 Scripts write them; the UI core keeps them between 0 and how far the content reaches past its padding box, at
@@ -1931,7 +1931,7 @@ toward the other, as CSSOM's offsets are.
 scrollY: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:253](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L253)
+Defined in: [src/engine/ui/components.ts:260](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L260)
 
 #### Inherited from
 
@@ -1945,7 +1945,7 @@ Defined in: [src/engine/ui/components.ts:253](https://github.com/doughtnerd/Tran
 selectionBackgroundColor: Color | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:847](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L847)
+Defined in: [src/engine/ui/components.ts:854](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L854)
 
 ADR 0432: painted behind selected text while typing (`::selection`'s `background-color`); null: the default highlight.
 
@@ -1961,7 +1961,7 @@ ADR 0432: painted behind selected text while typing (`::selection`'s `background
 selectionColor: Color | null = null;
 ```
 
-Defined in: [src/engine/ui/components.ts:845](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L845)
+Defined in: [src/engine/ui/components.ts:852](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L852)
 
 ADR 0432: selected text's colour while typing (`::selection`'s `color`); null keeps the text's.
 
@@ -1977,7 +1977,7 @@ ADR 0432: selected text's colour while typing (`::selection`'s `color`); null ke
 step: number = 1;
 ```
 
-Defined in: [src/engine/ui/components.ts:856](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L856)
+Defined in: [src/engine/ui/components.ts:863](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L863)
 
 #### Inherited from
 
@@ -2005,7 +2005,7 @@ Defined in: [src/engine/ui/components.ts:160](https://github.com/doughtnerd/Tran
 transformMatrix: string = "";
 ```
 
-Defined in: [src/engine/ui/components.ts:338](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L338)
+Defined in: [src/engine/ui/components.ts:345](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L345)
 
 ADR 0430: a full 2D matrix applied after translate, rotate and scale, as `matrix(a, b, c, d, e, f)` (pixels); "" (the
 default) for none. A stylesheet's `transform` list that doesn't fold into the three (one with `skew()`, `skewX()`,
@@ -2023,7 +2023,7 @@ default) for none. A stylesheet's `transform` list that doesn't fold into the th
 transformOriginX: UILength = "50%";
 ```
 
-Defined in: [src/engine/ui/components.ts:331](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L331)
+Defined in: [src/engine/ui/components.ts:338](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L338)
 
 The point it turns and scales about, across its own box: pixels from its left edge, or a percentage of its width
 (`transform-origin: left top`, `25% 75%`, `10px 4px`). Default: the middle.
@@ -2040,7 +2040,7 @@ The point it turns and scales about, across its own box: pixels from its left ed
 transformOriginY: UILength = "50%";
 ```
 
-Defined in: [src/engine/ui/components.ts:332](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L332)
+Defined in: [src/engine/ui/components.ts:339](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L339)
 
 #### Inherited from
 
@@ -2054,7 +2054,7 @@ Defined in: [src/engine/ui/components.ts:332](https://github.com/doughtnerd/Tran
 translateX: UILength = "0";
 ```
 
-Defined in: [src/engine/ui/components.ts:319](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L319)
+Defined in: [src/engine/ui/components.ts:326](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L326)
 
 How far the element is drawn moved right: pixels, or a percentage of its own width (`"50%"`). A stylesheet's
 `translate: x y` or `transform: translate(x, y)` sets it with `translateY`. (The `translate` attribute stays
@@ -2072,7 +2072,7 @@ HTML's localisation marker: in markup write `transform="translate(…)"` or `tra
 translateY: UILength = "0";
 ```
 
-Defined in: [src/engine/ui/components.ts:321](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L321)
+Defined in: [src/engine/ui/components.ts:328](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L328)
 
 How far it's drawn moved down: pixels, or a percentage of its own height.
 
@@ -2088,7 +2088,7 @@ How far it's drawn moved down: pixels, or a percentage of its own height.
 type: UIInputType = "text";
 ```
 
-Defined in: [src/engine/ui/components.ts:852](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L852)
+Defined in: [src/engine/ui/components.ts:859](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L859)
 
 ADR 0428: `text`; `password`, drawn as dots; or `number`, whose arrow keys (while typing) step `value` by `step`
 between `min` and `max`. The value stays text, as on the web.
@@ -2105,7 +2105,7 @@ between `min` and `max`. The value stays text, as on the web.
 value: string = "";
 ```
 
-Defined in: [src/engine/ui/components.ts:832](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L832)
+Defined in: [src/engine/ui/components.ts:839](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L839)
 
 #### Inherited from
 
@@ -2163,13 +2163,32 @@ Pixels (`120`), a percentage of the parent (`"50%"`) or `"auto"` (sized by its c
 
 ***
 
+### willChange
+
+```ts
+willChange: string = "auto";
+```
+
+Defined in: [src/engine/ui/components.ts:197](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L197)
+
+CSS `will-change` (ADR 0666): anything but `auto` draws the element and its descendants in their own layer, a texture
+drawn as a quad, so a change inside it redraws only that texture and moving it redraws nothing. For what moves or
+changes often (a marker, a minimap, a clock); everything else is cheapest left in the canvas's base texture. Values
+as in CSS (`transform`, `contents`, `opacity`, a comma list); not inherited.
+
+#### Inherited from
+
+[`UIInputField`](API-Class-UIInputField).[`willChange`](API-Class-UIInputField#willchange)
+
+***
+
 ### wrap
 
 ```ts
 wrap: UITextAreaWrap = "soft";
 ```
 
-Defined in: [src/engine/ui/components.ts:909](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L909)
+Defined in: [src/engine/ui/components.ts:916](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L916)
 
 `soft`: lines wrap at its width; `off`: only at line breaks.
 
@@ -2181,7 +2200,7 @@ Defined in: [src/engine/ui/components.ts:909](https://github.com/doughtnerd/Tran
 zIndex: number = 0;
 ```
 
-Defined in: [src/engine/ui/components.ts:310](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L310)
+Defined in: [src/engine/ui/components.ts:317](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L317)
 
 Draw and pointer order among its siblings (higher on top, then document order), as in CSS. A non-zero value
 draws the element and its children together, ordered within it.
@@ -2200,7 +2219,7 @@ draws the element and its children together, ordered within it.
 get changed(): boolean;
 ```
 
-Defined in: [src/engine/ui/components.ts:768](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L768)
+Defined in: [src/engine/ui/components.ts:775](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L775)
 
 ADR 0428: true for the one frame the player changed it (typed, toggled, dragged, chose), in every phase of that frame; a script's write never counts.
 
@@ -2222,7 +2241,7 @@ ADR 0428: true for the one frame the player changed it (typed, toggled, dragged,
 get enabled(): boolean;
 ```
 
-Defined in: [src/engine/core/Component.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L62)
+Defined in: [src/engine/core/Component.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L63)
 
 ##### Returns
 
@@ -2234,7 +2253,7 @@ Defined in: [src/engine/core/Component.ts:62](https://github.com/doughtnerd/Tran
 set enabled(value): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L66)
+Defined in: [src/engine/core/Component.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L67)
 
 ##### Parameters
 
@@ -2260,7 +2279,7 @@ Defined in: [src/engine/core/Component.ts:66](https://github.com/doughtnerd/Tran
 get focused(): boolean;
 ```
 
-Defined in: [src/engine/ui/components.ts:873](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L873)
+Defined in: [src/engine/ui/components.ts:880](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L880)
 
 True while it has focus. Set it to focus the field and start typing in it (as a click does), or to
 unfocus it; one element in a World has focus, so focusing one unfocuses the others.
@@ -2275,7 +2294,7 @@ unfocus it; one element in a World has focus, so focusing one unfocuses the othe
 set focused(value): void;
 ```
 
-Defined in: [src/engine/ui/components.ts:877](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L877)
+Defined in: [src/engine/ui/components.ts:884](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L884)
 
 True while it has focus (a click, a script or navigation gave it). Set it to focus or unfocus it.
 
@@ -2303,7 +2322,7 @@ True while it has focus (a click, a script or navigation gave it). Set it to foc
 get focusedChanged(): boolean;
 ```
 
-Defined in: [src/engine/ui/components.ts:761](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L761)
+Defined in: [src/engine/ui/components.ts:768](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L768)
 
 True for the one frame the player (the pointer or navigation) gave it focus or took it away, in every phase of that frame.
 
@@ -2325,7 +2344,7 @@ True for the one frame the player (the pointer or navigation) gave it focus or t
 get gameObject(): GameObject;
 ```
 
-Defined in: [src/engine/core/Component.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L42)
+Defined in: [src/engine/core/Component.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L43)
 
 Unity-style alias for `node`.
 
@@ -2347,7 +2366,7 @@ Unity-style alias for `node`.
 get isActiveAndEnabled(): boolean;
 ```
 
-Defined in: [src/engine/core/Component.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L73)
+Defined in: [src/engine/core/Component.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L74)
 
 True when enabled, the node is active in the hierarchy, and the node is in a loaded world.
 
@@ -2369,7 +2388,7 @@ True when enabled, the node is active in the hierarchy, and the node is in a loa
 get node(): GameObject;
 ```
 
-Defined in: [src/engine/core/Component.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L37)
+Defined in: [src/engine/core/Component.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L38)
 
 The node this component is on.
 
@@ -2391,7 +2410,7 @@ The node this component is on.
 get owner(): GameObject;
 ```
 
-Defined in: [src/engine/core/Component.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L50)
+Defined in: [src/engine/core/Component.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L51)
 
 The node this component acts for: the node itself when attached directly, or the parent
 node when this component lives on a component node (ADR 0009).
@@ -2414,7 +2433,7 @@ node when this component lives on a component node (ADR 0009).
 get submitted(): boolean;
 ```
 
-Defined in: [src/engine/ui/components.ts:890](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L890)
+Defined in: [src/engine/ui/components.ts:897](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L897)
 
 True for the one frame Enter was pressed in the field while typing (never in a `UITextArea`, where Enter starts a line).
 
@@ -2436,7 +2455,7 @@ True for the one frame Enter was pressed in the field while typing (never in a `
 get time(): Readonly<TimeState>;
 ```
 
-Defined in: [src/engine/core/Component.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L98)
+Defined in: [src/engine/core/Component.ts:99](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L99)
 
 This component's World's clock (ADR 0032): the same values as `Time`, but safe to read
 outside the World's frame too (after an `await`, say).
@@ -2459,7 +2478,7 @@ outside the World's frame too (after an `await`, say).
 get transform(): Transform;
 ```
 
-Defined in: [src/engine/core/Component.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L56)
+Defined in: [src/engine/core/Component.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L57)
 
 The Transform of the node this component is on, if it has one.
 
@@ -2481,7 +2500,7 @@ The Transform of the node this component is on, if it has one.
 get typing(): boolean;
 ```
 
-Defined in: [src/engine/ui/components.ts:885](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L885)
+Defined in: [src/engine/ui/components.ts:892](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L892)
 
 True while it takes the keyboard: from a click, a script's `focused = true` or `submit`, until Escape, Tab or navigation leaves it.
 
@@ -2503,7 +2522,7 @@ True while it takes the keyboard: from a click, a script's `focused = true` or `
 get world(): WorldHandle;
 ```
 
-Defined in: [src/engine/core/Component.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L87)
+Defined in: [src/engine/core/Component.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L88)
 
 A handle on this component's World (ADR 0132): the same one `Engine.findWorld` returns. Load
 a scene into it, pause, connect or destroy it: `this.world.loadScene("scenes/level2.scene.json")`.
@@ -2525,7 +2544,7 @@ Throws for a World no Engine owns.
 instantiate(prefabPath, options?): GameObject;
 ```
 
-Defined in: [src/engine/core/Component.ts:108](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L108)
+Defined in: [src/engine/core/Component.ts:109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L109)
 
 Instantiate a prefab in this component's World (ADR 0034), like `GameObject.instantiate`.
 Use it in code that may run after an `await`: by then the frame is over and the current World

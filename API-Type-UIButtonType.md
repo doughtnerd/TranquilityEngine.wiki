@@ -4,6 +4,6 @@
 type UIButtonType = "submit" | "reset" | "button";
 ```
 
-Defined in: [src/engine/ui/components.ts:774](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L774)
+Defined in: [src/engine/ui/components.ts:781](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L781)
 
 ADR 0428: a `UIButton`'s `type`, as HTML's: what a click does inside a form.

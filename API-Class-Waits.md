@@ -1,6 +1,6 @@
 # Class: Waits
 
-Defined in: [src/engine/core/Component.ts:317](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L317)
+Defined in: [src/engine/core/Component.ts:338](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L338)
 
 Promise-based waits. Promises are resolved by the engine scheduler at a fixed point in the
 frame, never by timers. If the owning behavior is disabled or destroyed first, the promise
@@ -14,7 +14,7 @@ is dropped and the awaiting function simply stops.
 new Waits(owner): Waits;
 ```
 
-Defined in: [src/engine/core/Component.ts:318](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L318)
+Defined in: [src/engine/core/Component.ts:339](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L339)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [src/engine/core/Component.ts:318](https://github.com/doughtnerd/Tra
 fixedStep(): Promise<void>;
 ```
 
-Defined in: [src/engine/core/Component.ts:338](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L338)
+Defined in: [src/engine/core/Component.ts:359](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L359)
 
 Resolve at the next fixed step, before `fixedUpdate`.
 
@@ -50,7 +50,7 @@ Resolve at the next fixed step, before `fixedUpdate`.
 nextFrame(): Promise<void>;
 ```
 
-Defined in: [src/engine/core/Component.ts:333](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L333)
+Defined in: [src/engine/core/Component.ts:354](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L354)
 
 Resolve at the start of the next frame's update phase.
 
@@ -66,7 +66,7 @@ Resolve at the start of the next frame's update phase.
 realtime(seconds): Promise<void>;
 ```
 
-Defined in: [src/engine/core/Component.ts:327](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L327)
+Defined in: [src/engine/core/Component.ts:348](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L348)
 
 Resolve after `seconds` of real time, ignoring pause and time scale.
 
@@ -88,7 +88,7 @@ Resolve after `seconds` of real time, ignoring pause and time scale.
 seconds(seconds): Promise<void>;
 ```
 
-Defined in: [src/engine/core/Component.ts:321](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L321)
+Defined in: [src/engine/core/Component.ts:342](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L342)
 
 Resolve after `seconds` of scaled game time.
 
@@ -110,7 +110,7 @@ Resolve after `seconds` of scaled game time.
 until(predicate): Promise<void>;
 ```
 
-Defined in: [src/engine/core/Component.ts:343](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L343)
+Defined in: [src/engine/core/Component.ts:364](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L364)
 
 Resolve on the first frame `predicate()` returns true.
 

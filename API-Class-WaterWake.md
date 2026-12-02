@@ -1,10 +1,14 @@
 # Class: WaterWake
 
-Defined in: [src/engine/render/water/WaterWake.ts:16](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L16)
+Defined in: [src/engine/render/water/WaterWake.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L22)
 
 Makes water surfaces draw a wake behind this node while it moves. Its speed is measured from how
 the node moves (no script needs to feed it); `strength` scales the wake (0 hides it at once, as
 disabling the component does). The node's +Z is its bow.
+
+ADR 0665: with a `footprint` image the hull presses that shape into the water instead of an ellipse (where the field
+runs on the GPU): a top-down grayscale image in the node's frame, its top row the bow, white pressed `draft` m deep,
+its edge softened by `feather`. The inspector's "Bake footprint" projects the node's meshes into one.
 
 ## Extends
 
@@ -34,9 +38,33 @@ new WaterWake(): WaterWake;
 bow: number = 2;
 ```
 
-Defined in: [src/engine/render/water/WaterWake.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L26)
+Defined in: [src/engine/render/water/WaterWake.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L32)
 
 Where the stem meets the water, ahead of the node along its +Z (m).
+
+***
+
+### draft
+
+```ts
+draft: number = 0.6;
+```
+
+Defined in: [src/engine/render/water/WaterWake.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L45)
+
+How deep (m) the footprint's white presses the water (scaled by the wake's strength, as the ellipse is).
+
+***
+
+### feather
+
+```ts
+feather: number = 0.3;
+```
+
+Defined in: [src/engine/render/water/WaterWake.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L47)
+
+How far (m) the footprint's edge is softened, so a sharp-sided hull doesn't throw hard ripples.
 
 ***
 
@@ -46,9 +74,46 @@ Where the stem meets the water, ahead of the node along its +Z (m).
 foam: number = 0.6;
 ```
 
-Defined in: [src/engine/render/water/WaterWake.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L30)
+Defined in: [src/engine/render/water/WaterWake.ts:36](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L36)
 
 0–1: how white the wake is.
+
+***
+
+### footprint
+
+```ts
+footprint: string = "";
+```
+
+Defined in: [src/engine/render/water/WaterWake.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L43)
+
+The hull's footprint (ADR 0665): a grayscale image, top-down, its top row the bow and its left column the node's
+-X side; white is pressed `draft` m deep, black not at all. Empty: an ellipse from `bow`, `stern` and `width`.
+
+***
+
+### footprintOffset
+
+```ts
+footprintOffset: Vector2;
+```
+
+Defined in: [src/engine/render/water/WaterWake.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L51)
+
+Where the footprint's centre lies from the node (m): across (x) and along its +Z (y).
+
+***
+
+### footprintSize
+
+```ts
+footprintSize: Vector2;
+```
+
+Defined in: [src/engine/render/water/WaterWake.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L49)
+
+The footprint's size on the water (m): across (x) and along the node's +Z (y).
 
 ***
 
@@ -58,7 +123,7 @@ Defined in: [src/engine/render/water/WaterWake.ts:30](https://github.com/doughtn
 fullSpeed: number = 6;
 ```
 
-Defined in: [src/engine/render/water/WaterWake.ts:20](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L20)
+Defined in: [src/engine/render/water/WaterWake.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L26)
 
 The speed (m/s) at which the wake is at full size; slower, it is smaller, and none at rest.
 
@@ -70,9 +135,9 @@ The speed (m/s) at which the wake is at full size; slower, it is smaller, and no
 life: number = 2.6;
 ```
 
-Defined in: [src/engine/render/water/WaterWake.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L24)
+Defined in: [src/engine/render/water/WaterWake.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L30)
 
-Seconds churned water lasts behind the boat.
+Seconds the trail (beyond the field) lasts behind the boat.
 
 ***
 
@@ -82,9 +147,9 @@ Seconds churned water lasts behind the boat.
 ripples: number = 0.6;
 ```
 
-Defined in: [src/engine/render/water/WaterWake.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L32)
+Defined in: [src/engine/render/water/WaterWake.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L38)
 
-0–1: how strongly the wake's waves bend the surface.
+0–1: how strongly the trail's Kelvin waves (beyond the field) bend the surface.
 
 ***
 
@@ -94,7 +159,7 @@ Defined in: [src/engine/render/water/WaterWake.ts:32](https://github.com/doughtn
 stern: number = -2;
 ```
 
-Defined in: [src/engine/render/water/WaterWake.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L28)
+Defined in: [src/engine/render/water/WaterWake.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L34)
 
 Where the stern is, along its +Z (m; behind the node is negative).
 
@@ -106,7 +171,7 @@ Where the stern is, along its +Z (m; behind the node is negative).
 strength: number = 1;
 ```
 
-Defined in: [src/engine/render/water/WaterWake.ts:18](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L18)
+Defined in: [src/engine/render/water/WaterWake.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L24)
 
 0–1: scales the whole wake. Set 0 (or disable the component) to hide it at once.
 
@@ -118,9 +183,9 @@ Defined in: [src/engine/render/water/WaterWake.ts:18](https://github.com/doughtn
 width: number = 3;
 ```
 
-Defined in: [src/engine/render/water/WaterWake.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L22)
+Defined in: [src/engine/render/water/WaterWake.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterWake.ts#L28)
 
-The foam trail's width at the stern (m); it widens behind. The hull's beam in "field" mode is a little over half of it.
+The foam trail's width at the stern (m); it widens behind. The hull's beam in the field is a little over half of it.
 
 ## Accessors
 
@@ -132,7 +197,7 @@ The foam trail's width at the stern (m); it widens behind. The hull's beam in "f
 get enabled(): boolean;
 ```
 
-Defined in: [src/engine/core/Component.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L62)
+Defined in: [src/engine/core/Component.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L63)
 
 ##### Returns
 
@@ -144,7 +209,7 @@ Defined in: [src/engine/core/Component.ts:62](https://github.com/doughtnerd/Tran
 set enabled(value): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L66)
+Defined in: [src/engine/core/Component.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L67)
 
 ##### Parameters
 
@@ -170,7 +235,7 @@ Defined in: [src/engine/core/Component.ts:66](https://github.com/doughtnerd/Tran
 get gameObject(): GameObject;
 ```
 
-Defined in: [src/engine/core/Component.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L42)
+Defined in: [src/engine/core/Component.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L43)
 
 Unity-style alias for `node`.
 
@@ -192,7 +257,7 @@ Unity-style alias for `node`.
 get isActiveAndEnabled(): boolean;
 ```
 
-Defined in: [src/engine/core/Component.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L73)
+Defined in: [src/engine/core/Component.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L74)
 
 True when enabled, the node is active in the hierarchy, and the node is in a loaded world.
 
@@ -214,7 +279,7 @@ True when enabled, the node is active in the hierarchy, and the node is in a loa
 get node(): GameObject;
 ```
 
-Defined in: [src/engine/core/Component.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L37)
+Defined in: [src/engine/core/Component.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L38)
 
 The node this component is on.
 
@@ -236,7 +301,7 @@ The node this component is on.
 get owner(): GameObject;
 ```
 
-Defined in: [src/engine/core/Component.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L50)
+Defined in: [src/engine/core/Component.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L51)
 
 The node this component acts for: the node itself when attached directly, or the parent
 node when this component lives on a component node (ADR 0009).
@@ -259,7 +324,7 @@ node when this component lives on a component node (ADR 0009).
 get time(): Readonly<TimeState>;
 ```
 
-Defined in: [src/engine/core/Component.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L98)
+Defined in: [src/engine/core/Component.ts:99](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L99)
 
 This component's World's clock (ADR 0032): the same values as `Time`, but safe to read
 outside the World's frame too (after an `await`, say).
@@ -282,7 +347,7 @@ outside the World's frame too (after an `await`, say).
 get transform(): Transform;
 ```
 
-Defined in: [src/engine/core/Component.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L56)
+Defined in: [src/engine/core/Component.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L57)
 
 The Transform of the node this component is on, if it has one.
 
@@ -304,7 +369,7 @@ The Transform of the node this component is on, if it has one.
 get world(): WorldHandle;
 ```
 
-Defined in: [src/engine/core/Component.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L87)
+Defined in: [src/engine/core/Component.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L88)
 
 A handle on this component's World (ADR 0132): the same one `Engine.findWorld` returns. Load
 a scene into it, pause, connect or destroy it: `this.world.loadScene("scenes/level2.scene.json")`.
@@ -326,7 +391,7 @@ Throws for a World no Engine owns.
 instantiate(prefabPath, options?): GameObject;
 ```
 
-Defined in: [src/engine/core/Component.ts:108](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L108)
+Defined in: [src/engine/core/Component.ts:109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L109)
 
 Instantiate a prefab in this component's World (ADR 0034), like `GameObject.instantiate`.
 Use it in code that may run after an `await`: by then the frame is over and the current World

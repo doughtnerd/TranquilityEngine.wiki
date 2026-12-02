@@ -76,7 +76,7 @@ Defined in: [src/plugins/audio/runtime/AudioOccluder.ts:15](https://github.com/d
 get enabled(): boolean;
 ```
 
-Defined in: [src/engine/core/Component.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L62)
+Defined in: [src/engine/core/Component.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L63)
 
 ##### Returns
 
@@ -88,7 +88,7 @@ Defined in: [src/engine/core/Component.ts:62](https://github.com/doughtnerd/Tran
 set enabled(value): void;
 ```
 
-Defined in: [src/engine/core/Component.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L66)
+Defined in: [src/engine/core/Component.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L67)
 
 ##### Parameters
 
@@ -114,7 +114,7 @@ Defined in: [src/engine/core/Component.ts:66](https://github.com/doughtnerd/Tran
 get gameObject(): GameObject;
 ```
 
-Defined in: [src/engine/core/Component.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L42)
+Defined in: [src/engine/core/Component.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L43)
 
 Unity-style alias for `node`.
 
@@ -136,7 +136,7 @@ Unity-style alias for `node`.
 get isActiveAndEnabled(): boolean;
 ```
 
-Defined in: [src/engine/core/Component.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L73)
+Defined in: [src/engine/core/Component.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L74)
 
 True when enabled, the node is active in the hierarchy, and the node is in a loaded world.
 
@@ -158,7 +158,7 @@ True when enabled, the node is active in the hierarchy, and the node is in a loa
 get node(): GameObject;
 ```
 
-Defined in: [src/engine/core/Component.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L37)
+Defined in: [src/engine/core/Component.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L38)
 
 The node this component is on.
 
@@ -180,7 +180,7 @@ The node this component is on.
 get owner(): GameObject;
 ```
 
-Defined in: [src/engine/core/Component.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L50)
+Defined in: [src/engine/core/Component.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L51)
 
 The node this component acts for: the node itself when attached directly, or the parent
 node when this component lives on a component node (ADR 0009).
@@ -203,7 +203,7 @@ node when this component lives on a component node (ADR 0009).
 get time(): Readonly<TimeState>;
 ```
 
-Defined in: [src/engine/core/Component.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L98)
+Defined in: [src/engine/core/Component.ts:99](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L99)
 
 This component's World's clock (ADR 0032): the same values as `Time`, but safe to read
 outside the World's frame too (after an `await`, say).
@@ -226,7 +226,7 @@ outside the World's frame too (after an `await`, say).
 get transform(): Transform;
 ```
 
-Defined in: [src/engine/core/Component.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L56)
+Defined in: [src/engine/core/Component.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L57)
 
 The Transform of the node this component is on, if it has one.
 
@@ -248,7 +248,7 @@ The Transform of the node this component is on, if it has one.
 get world(): WorldHandle;
 ```
 
-Defined in: [src/engine/core/Component.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L87)
+Defined in: [src/engine/core/Component.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L88)
 
 A handle on this component's World (ADR 0132): the same one `Engine.findWorld` returns. Load
 a scene into it, pause, connect or destroy it: `this.world.loadScene("scenes/level2.scene.json")`.
@@ -270,7 +270,7 @@ Throws for a World no Engine owns.
 instantiate(prefabPath, options?): GameObject;
 ```
 
-Defined in: [src/engine/core/Component.ts:108](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L108)
+Defined in: [src/engine/core/Component.ts:109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Component.ts#L109)
 
 Instantiate a prefab in this component's World (ADR 0034), like `GameObject.instantiate`.
 Use it in code that may run after an `await`: by then the frame is over and the current World

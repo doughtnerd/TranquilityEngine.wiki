@@ -1,6 +1,6 @@
 # Interface: OverrideEntry
 
-Defined in: [src/engine/scene/SceneLoader.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L45)
+Defined in: [src/engine/scene/SceneLoader.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L47)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:45](https://github.com/doughtnerd/T
 active?: boolean;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L49)
+Defined in: [src/engine/scene/SceneLoader.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L51)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:49](https://github.com/doughtnerd/T
 addComponent?: ComponentEntry;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L70)
+Defined in: [src/engine/scene/SceneLoader.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L72)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:70](https://github.com/doughtnerd/T
 addNodes?: NodeEntry[];
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L78)
+Defined in: [src/engine/scene/SceneLoader.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L80)
 
 Child nodes the instance adds (ADR 0086): a flat subtree in the file's own node shape. Nodes
 with no `parent` become children of the node `target` names (the instance root when empty);
@@ -45,7 +45,7 @@ overrides can target them, and they mustn't repeat an id of the prefab.
 component?: string;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L51)
+Defined in: [src/engine/scene/SceneLoader.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L53)
 
 Component id for a field override, e.g. `engine.Transform`.
 
@@ -57,7 +57,7 @@ Component id for a field override, e.g. `engine.Transform`.
 enabled?: boolean;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L57)
+Defined in: [src/engine/scene/SceneLoader.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L59)
 
 With `component` (and `index`) but no `field`: start that component enabled or disabled (ADR 0028).
 
@@ -69,7 +69,7 @@ With `component` (and `index`) but no `field`: start that component enabled or d
 field?: string;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L54)
+Defined in: [src/engine/scene/SceneLoader.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L56)
 
 ***
 
@@ -79,7 +79,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:54](https://github.com/doughtnerd/T
 index?: number;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L53)
+Defined in: [src/engine/scene/SceneLoader.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L55)
 
 Which component of that type, when a node has several.
 
@@ -91,7 +91,7 @@ Which component of that type, when a node has several.
 name?: string;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L48)
+Defined in: [src/engine/scene/SceneLoader.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L50)
 
 ***
 
@@ -101,7 +101,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:48](https://github.com/doughtnerd/T
 order?: string[];
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L69)
+Defined in: [src/engine/scene/SceneLoader.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L71)
 
 The order of the node's components, as component ids (repeated for several of a type). Ones
 not listed follow, in their order; listed ones that aren't there are skipped (ADR 0029).
@@ -114,7 +114,7 @@ not listed follow, in their order; listed ones that aren't there are skipped (AD
 removeComponent?: string;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L71)
+Defined in: [src/engine/scene/SceneLoader.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L73)
 
 ***
 
@@ -124,7 +124,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:71](https://github.com/doughtnerd/T
 removeNode?: boolean;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L80)
+Defined in: [src/engine/scene/SceneLoader.ts:82](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L82)
 
 True: remove the node (and its subtree) that `target` names; `target` mustn't be empty (ADR 0086).
 
@@ -136,7 +136,7 @@ True: remove the node (and its subtree) that `target` names; `target` mustn't be
 tags?: string[];
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L64)
+Defined in: [src/engine/scene/SceneLoader.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L66)
 
 The node's tags, replacing the prefab's (ADR 0042).
 
@@ -148,7 +148,7 @@ The node's tags, replacing the prefab's (ADR 0042).
 target?: string[];
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L47)
+Defined in: [src/engine/scene/SceneLoader.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L49)
 
 Path of node ids inside the prefab instance; empty or omitted targets the instance root.
 
@@ -160,7 +160,7 @@ Path of node ids inside the prefab instance; empty or omitted targets the instan
 value?: unknown;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L55)
+Defined in: [src/engine/scene/SceneLoader.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L57)
 
 ***
 
@@ -170,7 +170,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:55](https://github.com/doughtnerd/T
 worlds?: string[];
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L62)
+Defined in: [src/engine/scene/SceneLoader.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L64)
 
 With `component` (and `index`) but no `field`: the tags of the Worlds that component is
 created in, replacing the prefab entry's `worlds` (ADR 0033 §3, 0038). `["*"]` is every World.
