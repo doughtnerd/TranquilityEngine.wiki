@@ -25,6 +25,7 @@ GameBehaviors (ADR 0007, 0009). Instances are created by the engine
 - [`SceneInstance`](API-Class-SceneInstance)
 - [`Camera`](API-Class-Camera)
 - [`Fog`](API-Class-Fog)
+- [`FogVolume`](API-Class-FogVolume)
 - [`LODGroup`](API-Class-LODGroup)
 - [`Light`](API-Class-Light)
 - [`ReflectionProbe`](API-Class-ReflectionProbe)

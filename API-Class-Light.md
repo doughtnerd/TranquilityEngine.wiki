@@ -130,6 +130,19 @@ type: LightType = "directional";
 
 Defined in: [src/engine/render/components.ts:166](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L166)
 
+***
+
+### volumetricIntensity
+
+```ts
+volumetricIntensity: number = 1;
+```
+
+Defined in: [src/engine/render/components.ts:193](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L193)
+
+Directional, point and spot: how strongly the light lights volumetric fog (ADR 0675), times its intensity; 0 keeps
+it out of the fog. The sun's fog has its shadows; point and spot lights (the 8 nearest the camera) have none.
+
 ## Accessors
 
 ### enabled

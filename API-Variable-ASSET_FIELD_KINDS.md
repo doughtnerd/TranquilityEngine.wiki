@@ -4,6 +4,6 @@
 const ASSET_FIELD_KINDS: readonly KnownAssetFieldKind[];
 ```
 
-Defined in: [src/engine/core/registry.ts:109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L109)
+Defined in: [src/engine/core/registry.ts:110](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L110)
 
 Every known field kind (`KnownAssetFieldKind`), in declaration order.

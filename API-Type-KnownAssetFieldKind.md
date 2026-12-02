@@ -18,7 +18,8 @@ type KnownAssetFieldKind =
   | "font"
   | "navbake"
   | "scene"
-  | "prefab";
+  | "prefab"
+  | "effecttype";
 ```
 
 Defined in: [src/engine/core/registry.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L89)

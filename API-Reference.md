@@ -39,6 +39,7 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [FixedJoint](API-Class-FixedJoint)
 - [FixedJoint2D](API-Class-FixedJoint2D)
 - [Fog](API-Class-Fog)
+- [FogVolume](API-Class-FogVolume)
 - [GameBehavior](API-Class-GameBehavior)
 - [GameObject](API-Class-GameObject)
 - [Graphics](API-Class-Graphics)
