@@ -4,7 +4,7 @@
 function getFields(type): readonly FieldInfo[];
 ```
 
-Defined in: [src/engine/core/registry.ts:322](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L322)
+Defined in: [src/engine/core/registry.ts:349](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L349)
 
 ## Parameters
 

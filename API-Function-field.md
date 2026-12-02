@@ -1,12 +1,17 @@
 # Function: field()
 
 ```ts
-function field(type, options?): (_value, context) => void;
+function field(type, options?): {
+  (_value, context): void;
+  <This, V>(value, context): ClassAccessorDecoratorResult<This, V>;
+};
 ```
 
-Defined in: [src/engine/core/registry.ts:300](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L300)
+Defined in: [src/engine/core/registry.ts:313](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L313)
 
-Field decorator: declare a serializable field and its type (and, for netcode, how it replicates).
+Field decorator: declare a serializable field and its type (and, for netcode, how it replicates). On an auto-accessor
+(`@field(Number) accessor gap = 0`, ADR 0667) the field is the same to scenes, the inspector and scripts, and a write
+that changes it calls the component's `_fieldChanged(name, before, after)` when it has one.
 
 ## Parameters
 
@@ -20,4 +25,7 @@ Field decorator: declare a serializable field and its type (and, for netcode, ho
 
 ## Returns
 
-(`_value`, `context`) => `void`
+\{
+  (`_value`, `context`): `void`;
+  \<`This`, `V`\>(`value`, `context`): `ClassAccessorDecoratorResult`\<`This`, `V`\>;
+\}

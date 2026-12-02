@@ -20,7 +20,8 @@ type UITag =
   | "Form"
   | "Svg"
   | "Video"
-  | "Audio";
+  | "Audio"
+  | "CanvasElement";
 ```
 
 Defined in: [src/engine/ui/document/types.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/document/types.ts#L25)

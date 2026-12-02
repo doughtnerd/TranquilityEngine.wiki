@@ -4,7 +4,7 @@
 type UINavigationMode = "auto" | "explicit" | "none";
 ```
 
-Defined in: [src/engine/ui/components.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L64)
+Defined in: [src/engine/ui/components.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L67)
 
 How `navigate` leaves a focusable element (ADR 0340): `auto` takes its explicit neighbours, else the
 spatial search; `explicit` only its neighbours; `none` neither.

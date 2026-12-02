@@ -4,7 +4,7 @@
 type UIWhiteSpaceCollapse = "collapse" | "preserve" | "preserve-breaks" | "break-spaces";
 ```
 
-Defined in: [src/engine/ui/components.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L55)
+Defined in: [src/engine/ui/components.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/ui/components.ts#L58)
 
 ADR 0432: how a text's spaces and line breaks show (CSS `white-space-collapse`): `collapse` (HTML's default: runs of
 spaces, tabs and line breaks are one space), `preserve` (kept as written), `preserve-breaks` (line breaks kept, spaces

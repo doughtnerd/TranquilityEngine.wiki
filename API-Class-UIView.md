@@ -78,6 +78,27 @@ Defined in: [src/plugins/ui/runtime/UIView.ts:67](https://github.com/doughtnerd/
 
 ***
 
+### maxUpdateRate
+
+```ts
+maxUpdateRate: number = 0;
+```
+
+Defined in: [src/plugins/ui/runtime/UIView.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIView.ts#L96)
+
+How many times a second its UI updates at most; 0: every frame (ADR 0667, as Ultralight's `set_max_render_fps`).
+Between updates the component's queued changes wait and its elements aren't restyled, so they hold still and cost
+nothing to lay out; each update catches up on what changed since. Counted in the World's unscaled time, so a
+paused game's UI still updates. Input to one of its elements, a resize of its canvas and enabling the view update it
+at once. For secondary views (a scoreboard, a world-space panel) whose changes needn't show every frame.
+
+Not capped: CSS transitions and keyframe animations already running, `requestAnimationFrame` callbacks, and changes
+Svelte applies outside this view's frame flush (its own microtask between frames, or another view's flush: Svelte
+flushes every component at once). Text and elements those write show when they happen; the restyles they cause
+(classes, inline styles) still wait for the next update.
+
+***
+
 ### modal
 
 ```ts
@@ -156,7 +177,7 @@ Screen canvases draw (and take the pointer) in ascending order: higher is on top
 transformError: ((error) => unknown) | null = null;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIView.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIView.ts#L90)
+Defined in: [src/plugins/ui/runtime/UIView.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIView.ts#L103)
 
 Svelte's `transformError` (ADR 0423): turns an error a `<svelte:boundary>` catches into what its `failed` snippet
 and `onerror` get (a framework's error hook: a message safe to show, an error id). Read when an error is caught,
@@ -210,7 +231,7 @@ Defined in: [src/engine/core/Component.ts:67](https://github.com/doughtnerd/Tran
 get exports(): Record<string, unknown> | null;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIView.ts:122](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIView.ts#L122)
+Defined in: [src/plugins/ui/runtime/UIView.ts:135](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIView.ts#L135)
 
 The root component's exports while it's mounted (what Svelte's `mount` returns: its `export const` and
 `export function` values), or null before it mounts. A remount (re-enabling, hot reload) gives a new object.
@@ -318,7 +339,7 @@ node when this component lives on a component node (ADR 0009).
 get props(): Record<string, unknown>;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIView.ts:107](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIView.ts#L107)
+Defined in: [src/plugins/ui/runtime/UIView.ts:120](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIView.ts#L120)
 
 The component's props. Reactive once mounted: `view.props.score = 10` (or a change inside a prop's
 object or array) shows in the same frame. Assigning an object replaces every prop.
@@ -333,7 +354,7 @@ object or array) shows in the same frame. Assigning an object replaces every pro
 set props(value): void;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIView.ts:111](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIView.ts#L111)
+Defined in: [src/plugins/ui/runtime/UIView.ts:124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIView.ts#L124)
 
 ##### Parameters
 
@@ -355,7 +376,7 @@ Defined in: [src/plugins/ui/runtime/UIView.ts:111](https://github.com/doughtnerd
 get ready(): Promise<void>;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIView.ts:127](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIView.ts#L127)
+Defined in: [src/plugins/ui/runtime/UIView.ts:140](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIView.ts#L140)
 
 Resolves once the component is mounted (at once if it is).
 
@@ -373,7 +394,7 @@ Resolves once the component is mounted (at once if it is).
 get root(): UIViewElement | null;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIView.ts:133](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIView.ts#L133)
+Defined in: [src/plugins/ui/runtime/UIView.ts:146](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIView.ts#L146)
 
 The canvas the component renders into, or null before it's mounted.
 
@@ -491,7 +512,7 @@ World throws.
 query(selector): UIViewElement | null;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIView.ts:143](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIView.ts#L143)
+Defined in: [src/plugins/ui/runtime/UIView.ts:156](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIView.ts#L156)
 
 The first rendered element a selector matches (`#play`, `.row button`), or null.
 
@@ -513,7 +534,7 @@ The first rendered element a selector matches (`#play`, `.row button`), or null.
 queryAll(selector): UIViewElement[];
 ```
 
-Defined in: [src/plugins/ui/runtime/UIView.ts:148](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIView.ts#L148)
+Defined in: [src/plugins/ui/runtime/UIView.ts:161](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIView.ts#L161)
 
 Every rendered element a selector matches, in tree order.
 
