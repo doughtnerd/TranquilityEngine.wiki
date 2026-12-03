@@ -157,6 +157,19 @@ How fast height fog thins with height: it falls to about a third every 1 / fallo
 
 ***
 
+### material
+
+```ts
+material: string = "";
+```
+
+Defined in: [src/engine/render/components.ts:342](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L342)
+
+The fog graph (ADR 0676) that makes volumetric fog's medium: a material whose shader graph has the Fog target, or
+empty for the built-in one (height fog broken up by drifting noise). The fields below are values it reads.
+
+***
+
 ### mode
 
 ```ts
@@ -178,6 +191,30 @@ near: number = 10;
 Defined in: [src/engine/render/components.ts:298](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L298)
 
 Distance where linear fog starts, in metres.
+
+***
+
+### noise
+
+```ts
+noise: number = 0.5;
+```
+
+Defined in: [src/engine/render/components.ts:345](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L345)
+
+How much drifting noise breaks the volumetric fog up, 0 (smooth) to 1 (patchy); the built-in graph reads it.
+
+***
+
+### noiseScale
+
+```ts
+noiseScale: number = 12;
+```
+
+Defined in: [src/engine/render/components.ts:348](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L348)
+
+The size of the noise's patches, in metres.
 
 ***
 
@@ -228,6 +265,18 @@ volumetricDistance: number = 100;
 Defined in: [src/engine/render/components.ts:324](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L324)
 
 How far from the camera the froxel grid reaches, in metres; beyond it fog is analytic.
+
+***
+
+### wind
+
+```ts
+wind: Vector3;
+```
+
+Defined in: [src/engine/render/components.ts:351](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L351)
+
+How the noise drifts, in metres per second.
 
 ## Accessors
 
