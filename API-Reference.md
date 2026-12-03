@@ -582,6 +582,7 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [UIWordBreak](API-Type-UIWordBreak)
 - [Vec2Input](API-Type-Vec2Input)
 - [Vec3Input](API-Type-Vec3Input)
+- [VolumetricSampling](API-Type-VolumetricSampling)
 - [WaterImpactKind](API-Type-WaterImpactKind)
 - [WaterInteraction](API-Type-WaterInteraction)
 - [WaterQuality](API-Type-WaterQuality)
