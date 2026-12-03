@@ -24,7 +24,7 @@ if (input) body.velocity.x = input.x * speed;
 
 ### S
 
-`S` *extends* [`Schema`](API-Type-Schema)
+`S` *extends* [`ScalarSchema`](API-Type-ScalarSchema)
 
 ## Parameters
 

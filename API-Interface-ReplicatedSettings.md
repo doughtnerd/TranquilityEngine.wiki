@@ -1,6 +1,6 @@
 # Interface: ReplicatedSettings
 
-Defined in: [src/engine/net/replication.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/replication.ts#L23)
+Defined in: [src/engine/net/replication.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/replication.ts#L24)
 
 The settings of the `net.Replicated` component (its declared fields).
 
@@ -12,7 +12,7 @@ The settings of the `net.Replicated` component (its declared fields).
 group: string;
 ```
 
-Defined in: [src/engine/net/replication.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/replication.ts#L41)
+Defined in: [src/engine/net/replication.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/replication.ts#L42)
 
 Interest management (ADR 0121): relevant only to connections in this group (`Interest.join`); "": no group.
 
@@ -24,7 +24,7 @@ Interest management (ADR 0121): relevant only to connections in this group (`Int
 importance: number;
 ```
 
-Defined in: [src/engine/net/replication.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/replication.ts#L32)
+Defined in: [src/engine/net/replication.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/replication.ts#L33)
 
 Relative send priority when a snapshot is full (1 = normal).
 
@@ -36,7 +36,7 @@ Relative send priority when a snapshot is full (1 = normal).
 mode: ReplicationMode;
 ```
 
-Defined in: [src/engine/net/replication.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/replication.ts#L25)
+Defined in: [src/engine/net/replication.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/replication.ts#L26)
 
 Default `"interpolated"`.
 
@@ -48,7 +48,7 @@ Default `"interpolated"`.
 ownerId: number;
 ```
 
-Defined in: [src/engine/net/replication.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/replication.ts#L30)
+Defined in: [src/engine/net/replication.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/replication.ts#L31)
 
 The owning connection's id (`Connection.id`; 0: the server owns it). Owners can send inputs for
 it. (Not `owner`: that's every component's owning node.)
@@ -61,7 +61,7 @@ it. (Not `owner`: that's every component's owning node.)
 relevantDistance: number;
 ```
 
-Defined in: [src/engine/net/replication.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/replication.ts#L39)
+Defined in: [src/engine/net/replication.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/replication.ts#L40)
 
 Interest management (ADR 0121): relevant only within this distance of a connection's viewpoint; 0: everywhere.
 
@@ -73,7 +73,7 @@ Interest management (ADR 0121): relevant only within this distance of a connecti
 replicateTransform: boolean;
 ```
 
-Defined in: [src/engine/net/replication.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/replication.ts#L37)
+Defined in: [src/engine/net/replication.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/replication.ts#L38)
 
 Replicate the node's local position, rotation and scale. Default true. (Not `transform`: that's
 every component's Transform getter.)

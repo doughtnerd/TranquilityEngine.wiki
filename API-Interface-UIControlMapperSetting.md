@@ -1,6 +1,6 @@
 # Interface: UIControlMapperSetting
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L95)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L96)
 
 One accessibility row: a toggle (On/Off) or a stepper (− value +).
 
@@ -12,7 +12,7 @@ One accessibility row: a toggle (On/Off) or a stepper (− value +).
 readonly action: string | null;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L98)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:99](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L99)
 
 The action it's for (invert Y, sensitivity, hold-to-toggle), or null.
 
@@ -24,7 +24,7 @@ The action it's for (invert Y, sensitivity, hold-to-toggle), or null.
 readonly decrease: UIButton | null;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:107](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L107)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:108](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L108)
 
 A stepper's buttons, or null for a toggle.
 
@@ -36,7 +36,7 @@ A stepper's buttons, or null for a toggle.
 readonly enabled: boolean;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L103)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:104](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L104)
 
 False for the repeat steppers while repeat is off.
 
@@ -48,7 +48,7 @@ False for the repeat steppers while repeat is off.
 readonly increase: UIButton | null;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:108](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L108)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L109)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:108](https://github.com/d
 readonly label: string;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:99](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L99)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L100)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:99](https://github.com/do
 readonly setting: UIControlMapperSettingKind;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L96)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:97](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L97)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:96](https://github.com/do
 readonly toggle: UIButton | null;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:105](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L105)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:106](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L106)
 
 A toggle's button, or null for a stepper. These buttons are focusable, like the cells.
 
@@ -90,6 +90,6 @@ A toggle's button, or null for a stepper. These buttons are focusable, like the 
 readonly value: string;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L101)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:102](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L102)
 
 What it shows: the `on` or `off` text, or the stepper's value ("1.5×", "0.4 s", "15%").

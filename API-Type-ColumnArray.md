@@ -1,12 +1,12 @@
 # Type Alias: ColumnArray\<T\>
 
 ```ts
-type ColumnArray<T> = T["kind"] extends "f32" ? Float32Array : T["kind"] extends "i32" ? Int32Array : Uint8Array;
+type ColumnArray<T> = ArrayByKind[T["kind"]];
 ```
 
-Defined in: [src/engine/core/data.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L26)
+Defined in: [src/engine/core/layout/types.ts:228](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L228)
 
-The typed array a field is stored in.
+The typed array a scalar field is stored in.
 
 ## Type Parameters
 

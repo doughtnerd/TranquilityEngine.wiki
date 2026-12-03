@@ -1,15 +1,12 @@
 # Interface: InputDef\<S\>
 
-Defined in: [src/engine/net/messages.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/messages.ts#L88)
-
-A per-tick input stream (Unity's `IInputComponentData`). Clients write their input each fixed
-tick; the server reads each connection's input for the tick it's simulating.
+Defined in: [src/engine/net/messages.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/messages.ts#L91)
 
 ## Type Parameters
 
 ### S
 
-`S` *extends* [`Schema`](API-Type-Schema) = [`Schema`](API-Type-Schema)
+`S` *extends* [`ScalarSchema`](API-Type-ScalarSchema) = [`ScalarSchema`](API-Type-ScalarSchema)
 
 ## Properties
 
@@ -19,17 +16,17 @@ tick; the server reads each connection's input for the tick it's simulating.
 readonly id: string;
 ```
 
-Defined in: [src/engine/net/messages.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/messages.ts#L89)
+Defined in: [src/engine/net/messages.ts:92](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/messages.ts#L92)
 
 ***
 
 ### local
 
 ```ts
-readonly local: DataView<S>;
+readonly local: InputValues<S>;
 ```
 
-Defined in: [src/engine/net/messages.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/messages.ts#L95)
+Defined in: [src/engine/net/messages.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/messages.ts#L98)
 
 Client: this tick's input, writable (write it in fixedUpdate). Fields not written keep last
 tick's values. Throws in a server World.
@@ -42,17 +39,17 @@ tick's values. Throws in a server World.
 readonly schema: S;
 ```
 
-Defined in: [src/engine/net/messages.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/messages.ts#L90)
+Defined in: [src/engine/net/messages.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/messages.ts#L93)
 
 ## Methods
 
 ### localOf()
 
 ```ts
-localOf(player): DataView<S>;
+localOf(player): InputValues<S>;
 ```
 
-Defined in: [src/engine/net/messages.ts:97](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/messages.ts#L97)
+Defined in: [src/engine/net/messages.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/messages.ts#L100)
 
 Client: local player `player`'s input this tick, writable, as `local` is player 0's. Throws in a server World.
 
@@ -64,17 +61,19 @@ Client: local player `player`'s input this tick, writable, as `local` is player 
 
 #### Returns
 
-[`DataView`](API-Type-DataView)\<`S`\>
+[`InputValues`](API-Type-InputValues)\<`S`\>
 
 ***
 
 ### of()
 
 ```ts
-of(node, player?): Readonly<DataView<S>> | null;
+of(node, player?): 
+  | Readonly<InputValues<S>>
+  | null;
 ```
 
-Defined in: [src/engine/net/messages.ts:111](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/messages.ts#L111)
+Defined in: [src/engine/net/messages.ts:114](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/messages.ts#L114)
 
 Server: the input from `node`'s connection for the current server tick, or null before any
 arrived. If this tick's is missing, the newest earlier one. Client: its own input, for its
@@ -94,7 +93,8 @@ aren't networked.
 
 #### Returns
 
-`Readonly`\<[`DataView`](API-Type-DataView)\<`S`\>\> \| `null`
+  \| `Readonly`\<[`InputValues`](API-Type-InputValues)\<`S`\>\>
+  \| `null`
 
 ***
 
@@ -104,7 +104,7 @@ aren't networked.
 stats(node, player?): InputStats | null;
 ```
 
-Defined in: [src/engine/net/messages.ts:113](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/messages.ts#L113)
+Defined in: [src/engine/net/messages.ts:116](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/messages.ts#L116)
 
 Server: `node`'s connection's counters for this stream (for its local player `player`, default 0); null elsewhere or before its first input.
 
@@ -130,7 +130,7 @@ Server: `node`'s connection's counters for this stream (for its local player `pl
 write(values, player?): void;
 ```
 
-Defined in: [src/engine/net/messages.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/messages.ts#L103)
+Defined in: [src/engine/net/messages.ts:106](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/messages.ts#L106)
 
 Client: set some of this tick's input fields (the rest keep last tick's values). `player` is
 which of the client's local players it's for (default 0; local co-op over one connection):
@@ -140,7 +140,7 @@ each player's input travels and is applied on its own. Throws in a server World.
 
 ##### values
 
-`Partial`\<`Readonly`\<[`DataView`](API-Type-DataView)\<`S`\>\>\>
+`Partial`\<`Readonly`\<`Record`\<keyof `S`, `number` \| `boolean`\>\>\>
 
 ##### player?
 

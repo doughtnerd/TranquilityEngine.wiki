@@ -4,7 +4,7 @@
 function defineBuffer<T>(id): BufferDef<T>;
 ```
 
-Defined in: [src/engine/core/data.ts:217](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L217)
+Defined in: [src/engine/core/data.ts:185](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L185)
 
 Declare a per-frame buffer.
 

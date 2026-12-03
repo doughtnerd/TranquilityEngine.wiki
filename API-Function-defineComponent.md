@@ -8,7 +8,7 @@ function defineComponent<S>(
 ): DataComponentDef<S>;
 ```
 
-Defined in: [src/engine/core/data.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L52)
+Defined in: [src/engine/core/data.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L96)
 
 Declare a data component.
 

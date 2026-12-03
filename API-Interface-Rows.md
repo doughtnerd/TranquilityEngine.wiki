@@ -59,11 +59,14 @@ Defined in: [node\_modules/typescript/lib/lib.es2015.iterable.d.ts:49](https://g
 column<S>(def): Columns<S>;
 ```
 
-Defined in: [src/engine/core/rows.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/rows.ts#L24)
+Defined in: [src/engine/core/rows.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/rows.ts#L27)
 
-A data component's fields, as the typed arrays storing them, indexed by `indices`. Writes
-change the components. `def` must be one of the query's terms. Valid during this run: adding
-the component to more nodes, or creating nodes, can replace the arrays, so fetch it again after.
+A data component's leaves, as the typed arrays storing them, indexed by `indices` (ADR 0680):
+numbers and booleans by path (`columns["hull.hp"]`), list lengths at `"<list>.$length"` with
+`capacity` element slots per row, strings as `{ bytes, stride }`. Writes change the components
+but not their change versions: call `columns.markChanged(index)` when views and caches should
+see them. `def` must be one of the query's terms. Valid during this run: adding the component
+to more nodes, or creating nodes, can replace the arrays, so fetch it again after.
 
 #### Type Parameters
 
@@ -89,7 +92,7 @@ the component to more nodes, or creating nodes, can replace the arrays, so fetch
 node(index): GameObject;
 ```
 
-Defined in: [src/engine/core/rows.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/rows.ts#L26)
+Defined in: [src/engine/core/rows.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/rows.ts#L29)
 
 The node at an index.
 
@@ -111,7 +114,7 @@ The node at an index.
 transform(index): Transform;
 ```
 
-Defined in: [src/engine/core/rows.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/rows.ts#L28)
+Defined in: [src/engine/core/rows.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/rows.ts#L31)
 
 The node's Transform at an index (the query must include Transform, or the node have one).
 

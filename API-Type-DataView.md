@@ -1,10 +1,10 @@
 # Type Alias: DataView\<S\>
 
 ```ts
-type DataView<S> = { [K in keyof S]: number };
+type DataView<S> = { -readonly [K in keyof S]: DataFieldValue<S[K]> };
 ```
 
-Defined in: [src/engine/core/data.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L32)
+Defined in: [src/engine/core/layout/types.ts:178](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L178)
 
 The object you get from `node.getData(Def)` or a system row: live accessors over storage.
 

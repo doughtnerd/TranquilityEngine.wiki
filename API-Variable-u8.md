@@ -4,6 +4,6 @@
 const u8: ScalarType<"u8">;
 ```
 
-Defined in: [src/engine/core/data.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L21)
+Defined in: [src/engine/core/layout/types.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L81)
 
-8-bit unsigned field, also used for booleans (0/1).
+8-bit unsigned field (also usable for 0/1 flags; `bool` reads as a boolean).

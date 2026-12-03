@@ -1,25 +1,24 @@
 # Interface: ScalarType\<K\>
 
-Defined in: [src/engine/core/data.ts:11](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L11)
+Defined in: [src/engine/core/layout/types.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L40)
+
+A number or boolean field.
 
 ## Type Parameters
 
 ### K
 
-`K` *extends* `"f32"` \| `"i32"` \| `"u8"` = `"f32"` \| `"i32"` \| `"u8"`
+`K` *extends* `ScalarKind` = `ScalarKind`
 
 ## Properties
 
 ### array
 
 ```ts
-readonly array: 
-  | Float32ArrayConstructor
-  | Int32ArrayConstructor
-  | Uint8ArrayConstructor;
+readonly array: NumericArrayConstructor;
 ```
 
-Defined in: [src/engine/core/data.ts:13](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L13)
+Defined in: [src/engine/core/layout/types.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L42)
 
 ***
 
@@ -29,4 +28,4 @@ Defined in: [src/engine/core/data.ts:13](https://github.com/doughtnerd/Tranquili
 readonly kind: K;
 ```
 
-Defined in: [src/engine/core/data.ts:12](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L12)
+Defined in: [src/engine/core/layout/types.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L41)

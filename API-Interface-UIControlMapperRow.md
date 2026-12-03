@@ -1,6 +1,6 @@
 # Interface: UIControlMapperRow
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L83)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L84)
 
 One row: an action, or one part of a composite binding (Move Up, Move Down…).
 
@@ -12,7 +12,7 @@ One row: an action, or one part of a composite binding (Move Up, Move Down…).
 readonly action: string;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L84)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:85](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L85)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:84](https://github.com/do
 readonly gamepad: UIControlMapperCell | null;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L89)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L90)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:89](https://github.com/do
 readonly keyboard: UIControlMapperCell | null;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L88)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L89)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:88](https://github.com/do
 readonly label: string;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L87)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L88)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:87](https://github.com/do
 readonly part: string | null;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:86](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L86)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L87)
 
 The composite part the row is for (`up`, `negative`…), or null.
 
@@ -64,6 +64,6 @@ The composite part the row is for (`up`, `negative`…), or null.
 readonly reset: UIButton | null;
 ```
 
-Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L91)
+Defined in: [src/plugins/ui/runtime/UIControlMapper.ts:92](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/ui/runtime/UIControlMapper.ts#L92)
 
 The button that resets the action's bindings to its defaults (`PlayerInput.resetBindings(action)`, ADR 0656): on the action's first row only, else null. Focusable, like the cells.

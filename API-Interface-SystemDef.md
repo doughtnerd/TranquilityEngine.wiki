@@ -1,26 +1,45 @@
 # Interface: SystemDef
 
-Defined in: [src/engine/core/systems.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L38)
+Defined in: [src/engine/core/systemDecorators.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemDecorators.ts#L101)
+
+A system written as one definition (ADR 0017, 0678, 0679): the shorthand for a simple system. `onUpdate` gets the
+rows of `query` (if any) and the `SystemState`; `onCreate` and `onDestroy` are optional.
 
 ## Properties
 
 ### after?
 
 ```ts
-readonly after?: readonly string[];
+readonly after?: readonly SystemRef[];
 ```
 
-Defined in: [src/engine/core/systems.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L42)
+Defined in: [src/engine/core/systemDecorators.ts:107](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemDecorators.ts#L107)
+
+Siblings (in the same group) it runs after.
 
 ***
 
 ### before?
 
 ```ts
-readonly before?: readonly string[];
+readonly before?: readonly SystemRef[];
 ```
 
-Defined in: [src/engine/core/systems.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L43)
+Defined in: [src/engine/core/systemDecorators.ts:109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemDecorators.ts#L109)
+
+Siblings (in the same group) it runs before.
+
+***
+
+### group?
+
+```ts
+readonly group?: SystemRef;
+```
+
+Defined in: [src/engine/core/systemDecorators.ts:105](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemDecorators.ts#L105)
+
+The group it updates in. Default `SimulationSystemGroup`.
 
 ***
 
@@ -30,44 +49,9 @@ Defined in: [src/engine/core/systems.ts:43](https://github.com/doughtnerd/Tranqu
 readonly name: string;
 ```
 
-Defined in: [src/engine/core/systems.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L40)
+Defined in: [src/engine/core/systemDecorators.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemDecorators.ts#L103)
 
-Unique name, e.g. `game.ScrollSystem`. Other systems can order against it.
-
-***
-
-### phase
-
-```ts
-readonly phase: Phase;
-```
-
-Defined in: [src/engine/core/systems.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L41)
-
-***
-
-### predicted?
-
-```ts
-readonly predicted?: boolean;
-```
-
-Defined in: [src/engine/core/systems.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L67)
-
-A predicted system (ADR 0033 §6, T13; Unity's `PredictedSimulationSystemGroup`): it moves the
-state the owning client predicts. fixedUpdate only. Default false.
-
-On servers and in Worlds that aren't networked it runs like any other system. On a network
-client it runs on the prediction timeline (`net/prediction.ts`):
-- its rows are only the ghosts this client predicts (`Replicated.isPredictedLocally`), not
-  their children or any other node;
-- it runs once per predicted tick (`time.network.serverTick`), so a fixed step can run it
-  more than once (catching up skipped ticks) or not at all (its tick was already simulated);
-- when a snapshot corrects a prediction, it runs again for the ticks since that snapshot
-  (re-simulation), with `Move.of(node)` returning each tick's input.
-So keep it deterministic, and let it change only its rows' predicted values (the transform,
-data fields listed in `replicate(def, { predicted })`, behavior fields declared
-`{ predicted: true }`). On a client, predicted systems always run after `engine.PredictionTick`.
+Unique id, e.g. `game.ScrollSystem`. Other systems can order against it.
 
 ***
 
@@ -77,9 +61,9 @@ data fields listed in `replicate(def, { predicted })`, behavior fields declared
 readonly query?: readonly QueryTerm[];
 ```
 
-Defined in: [src/engine/core/systems.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L45)
+Defined in: [src/engine/core/systemDecorators.ts:111](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemDecorators.ts#L111)
 
-Rows include only nodes that are active in the hierarchy and have every term.
+The rows `onUpdate` gets: nodes active in the hierarchy with every term. More queries: `state.query(...)`.
 
 ***
 
@@ -89,22 +73,66 @@ Rows include only nodes that are active in the hierarchy and have every term.
 readonly worlds?: readonly WorldTag[];
 ```
 
-Defined in: [src/engine/core/systems.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L50)
+Defined in: [src/engine/core/systemDecorators.ts:116](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemDecorators.ts#L116)
 
-Tags of the Worlds this system is meant for (ADR 0032): it runs in Worlds with any of them
-(`"*"`: every World). Default `["default", "local"]`. Adding it to a World by name works regardless.
+Tags of the Worlds this system is meant for (ADR 0032): it runs in Worlds with any of them (`"*"`: every World).
+Default `["default", "local"]`. Adding it to a World by name works regardless.
 
 ## Methods
 
-### run()
+### onCreate()?
 
 ```ts
-run(rows, ctx): void;
+onCreate?(state): void;
 ```
 
-Defined in: [src/engine/core/systems.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systems.ts#L69)
+Defined in: [src/engine/core/systemDecorators.ts:118](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemDecorators.ts#L118)
 
-`rows` iterates row by row, and gives typed-array columns for hot loops (`rows.column`, ADR 0064).
+Once per World, before its first update there (ADR 0678).
+
+#### Parameters
+
+##### state
+
+[`SystemState`](API-Interface-SystemState)
+
+#### Returns
+
+`void`
+
+***
+
+### onDestroy()?
+
+```ts
+onDestroy?(state): void;
+```
+
+Defined in: [src/engine/core/systemDecorators.ts:122](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemDecorators.ts#L122)
+
+Once per World it was created in, when it stops running there (ADR 0678).
+
+#### Parameters
+
+##### state
+
+[`SystemState`](API-Interface-SystemState)
+
+#### Returns
+
+`void`
+
+***
+
+### onUpdate()
+
+```ts
+onUpdate(rows, state): void;
+```
+
+Defined in: [src/engine/core/systemDecorators.ts:120](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemDecorators.ts#L120)
+
+Every time its group runs. `rows` iterates row by row, and gives typed-array columns for hot loops (`rows.column`, ADR 0064).
 
 #### Parameters
 
@@ -112,9 +140,9 @@ Defined in: [src/engine/core/systems.ts:69](https://github.com/doughtnerd/Tranqu
 
 [`Rows`](API-Interface-Rows)
 
-##### ctx
+##### state
 
-[`SystemContext`](API-Interface-SystemContext)
+[`SystemState`](API-Interface-SystemState)
 
 #### Returns
 

@@ -380,7 +380,7 @@ Defined in: [src/engine/core/GameObject.ts:260](https://github.com/doughtnerd/Tr
 
 ##### init?
 
-`Partial`\<`Record`\<keyof `S`, `number` \| `boolean`\>\>
+[`DataInit`](API-Type-DataInit)\<`S`\>
 
 #### Returns
 

@@ -4,7 +4,7 @@
 function replicate(def, options?): void;
 ```
 
-Defined in: [src/engine/net/replication.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/replication.ts#L65)
+Defined in: [src/engine/net/replication.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/replication.ts#L73)
 
 Mark a data component as replicated. Both ends must call it the same way (it's part of the
 game's code, like the component itself).

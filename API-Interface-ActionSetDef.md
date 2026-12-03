@@ -30,7 +30,9 @@ Defined in: [src/engine/input/actions.ts:178](https://github.com/doughtnerd/Tran
 readonly fields: readonly string[];
 ```
 
-Defined in: [src/engine/core/data.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L39)
+Defined in: [src/engine/core/data.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L57)
+
+Top-level field names.
 
 #### Inherited from
 
@@ -44,7 +46,7 @@ Defined in: [src/engine/core/data.ts:39](https://github.com/doughtnerd/Tranquili
 readonly id: string;
 ```
 
-Defined in: [src/engine/core/data.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L35)
+Defined in: [src/engine/core/data.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L52)
 
 #### Inherited from
 
@@ -58,7 +60,7 @@ Defined in: [src/engine/core/data.ts:35](https://github.com/doughtnerd/Tranquili
 readonly key: string;
 ```
 
-Defined in: [src/engine/core/data.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L37)
+Defined in: [src/engine/core/data.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L54)
 
 Property name used for this component in system rows (`game.Scroller` → `scroller`).
 
@@ -78,14 +80,69 @@ Defined in: [src/engine/input/actions.ts:179](https://github.com/doughtnerd/Tran
 
 ***
 
+### rowBytes
+
+```ts
+readonly rowBytes: number;
+```
+
+Defined in: [src/engine/core/data.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L59)
+
+Bytes per row (ADR 0680), from the schema.
+
+#### Inherited from
+
+[`DataComponentDef`](API-Interface-DataComponentDef).[`rowBytes`](API-Interface-DataComponentDef#rowbytes)
+
+***
+
 ### schema
 
 ```ts
 readonly schema: { [K in string as Spec[K]["kind"] extends "vec2" | "vec3" ? never : K]: ScalarType<"f32"> } & { [K in string as Spec[K]["kind"] extends "vec2" | "vec3" ? `${K}$x` | `${K}$y` : never]: ScalarType<"f32"> } & { [K in string as Spec[K]["kind"] extends "vec3" ? `${K}$z` : never]: ScalarType<"f32"> } & { [K in string as `${K}$phase`]: ScalarType<"i32"> } & { [K in string as `${K}$time`]: ScalarType<"f32"> } & Schema;
 ```
 
-Defined in: [src/engine/core/data.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L38)
+Defined in: [src/engine/core/data.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L55)
 
 #### Inherited from
 
 [`DataComponentDef`](API-Interface-DataComponentDef).[`schema`](API-Interface-DataComponentDef#schema)
+
+## Methods
+
+### equals()
+
+```ts
+equals(
+   view, 
+   field, 
+   literal
+): boolean;
+```
+
+Defined in: [src/engine/core/data.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L64)
+
+Whether string field `field` of `view` (a row's view, or a nested object's or list element's) is `literal`,
+compared as UTF-8 bytes without decoding (the literal's encoding is cached).
+
+#### Parameters
+
+##### view
+
+`object`
+
+##### field
+
+`string`
+
+##### literal
+
+`string`
+
+#### Returns
+
+`boolean`
+
+#### Inherited from
+
+[`DataComponentDef`](API-Interface-DataComponentDef).[`equals`](API-Interface-DataComponentDef#equals)
