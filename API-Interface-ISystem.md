@@ -1,6 +1,6 @@
 # Interface: ISystem
 
-Defined in: [src/engine/core/systemTypes.ts:106](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L106)
+Defined in: [src/engine/core/systemTypes.ts:125](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L125)
 
 A system (ADR 0678, 0679): `onUpdate` every time its group runs; `onCreate` once per World before its first update
 there; `onDestroy` once when it leaves that World.
@@ -13,7 +13,7 @@ there; `onDestroy` once when it leaves that World.
 onCreate?(state): void;
 ```
 
-Defined in: [src/engine/core/systemTypes.ts:107](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L107)
+Defined in: [src/engine/core/systemTypes.ts:126](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L126)
 
 #### Parameters
 
@@ -33,7 +33,7 @@ Defined in: [src/engine/core/systemTypes.ts:107](https://github.com/doughtnerd/T
 onDestroy?(state): void;
 ```
 
-Defined in: [src/engine/core/systemTypes.ts:109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L109)
+Defined in: [src/engine/core/systemTypes.ts:128](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L128)
 
 #### Parameters
 
@@ -53,7 +53,7 @@ Defined in: [src/engine/core/systemTypes.ts:109](https://github.com/doughtnerd/T
 onUpdate(state): void;
 ```
 
-Defined in: [src/engine/core/systemTypes.ts:108](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L108)
+Defined in: [src/engine/core/systemTypes.ts:127](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L127)
 
 #### Parameters
 

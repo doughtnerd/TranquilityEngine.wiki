@@ -32,7 +32,7 @@ new FixedStepSimulationSystemGroup(): FixedStepSimulationSystemGroup;
 onCreate?(state): void;
 ```
 
-Defined in: [src/engine/core/systemTypes.ts:120](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L120)
+Defined in: [src/engine/core/systemTypes.ts:139](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L139)
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [src/engine/core/systemTypes.ts:120](https://github.com/doughtnerd/T
 onDestroy?(state): void;
 ```
 
-Defined in: [src/engine/core/systemTypes.ts:124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L124)
+Defined in: [src/engine/core/systemTypes.ts:143](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L143)
 
 #### Parameters
 

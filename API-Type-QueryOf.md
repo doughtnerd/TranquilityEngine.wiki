@@ -4,7 +4,7 @@
 type QueryOf<T1, T2, T3, T4, T5, T6, T7, T8> = Query<Present<[T1, T2, T3, T4, T5, T6, T7, T8]>>;
 ```
 
-Defined in: [src/engine/core/systemTypes.ts:79](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L79)
+Defined in: [src/engine/core/systemTypes.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L98)
 
 The type of a query over these terms, in order, as `state.query(...)` returns it: for a class system's field,
 `private ships!: QueryOf<typeof Transform, typeof Ship>` (ADR 0682).

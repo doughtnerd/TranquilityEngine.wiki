@@ -3,9 +3,11 @@
 ```ts
 type QueryTerm = 
   | typeof Transform
-  | DataComponentDef;
+  | DataComponentDef
+  | AnyTerm
+  | NoneTerm;
 ```
 
-Defined in: [src/engine/core/systemTypes.ts:11](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L11)
+Defined in: [src/engine/core/systemTypes.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L23)
 
-A query term: the Transform facade or a data component.
+A query term: the Transform facade, a data component (required), or `any(…)` / `none(…)` of data components.
