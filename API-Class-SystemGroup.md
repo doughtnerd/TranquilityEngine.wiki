@@ -1,6 +1,6 @@
 # Class: SystemGroup
 
-Defined in: [src/engine/core/systemTypes.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L71)
+Defined in: [src/engine/core/systemTypes.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L119)
 
 A group of systems and groups (ADR 0679), Unity's `ComponentSystemGroup`. `onUpdate` runs the children once; a group
 may override it to run them conditionally, several times, or with a row filter.
@@ -35,7 +35,7 @@ new SystemGroup(): SystemGroup;
 onCreate?(state): void;
 ```
 
-Defined in: [src/engine/core/systemTypes.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L72)
+Defined in: [src/engine/core/systemTypes.ts:120](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L120)
 
 #### Parameters
 
@@ -55,7 +55,7 @@ Defined in: [src/engine/core/systemTypes.ts:72](https://github.com/doughtnerd/Tr
 onDestroy?(state): void;
 ```
 
-Defined in: [src/engine/core/systemTypes.ts:76](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L76)
+Defined in: [src/engine/core/systemTypes.ts:124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L124)
 
 #### Parameters
 
@@ -75,7 +75,7 @@ Defined in: [src/engine/core/systemTypes.ts:76](https://github.com/doughtnerd/Tr
 onUpdate(_state, runChildren): void;
 ```
 
-Defined in: [src/engine/core/systemTypes.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L73)
+Defined in: [src/engine/core/systemTypes.ts:121](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L121)
 
 #### Parameters
 

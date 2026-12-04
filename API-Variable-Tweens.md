@@ -4,7 +4,7 @@
 const Tweens: DataComponentDef<{
   count: ScalarType<"i32">;
   head: ScalarType<"i32">;
-}>;
+}, "tweens">;
 ```
 
 Defined in: [src/plugins/animation/runtime/components/Tweens.ts:12](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Tweens.ts#L12)

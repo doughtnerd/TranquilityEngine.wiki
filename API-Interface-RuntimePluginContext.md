@@ -155,7 +155,7 @@ Systems for the system catalog (ADR 0032); removed again when the plugin is deac
 
 ##### defs
 
-readonly [`SystemDef`](API-Interface-SystemDef)[]
+readonly [`SystemDef`](API-Interface-SystemDef)\<readonly [`QueryTerm`](API-Type-QueryTerm)[]\>[]
 
 #### Returns
 

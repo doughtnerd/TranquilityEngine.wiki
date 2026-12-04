@@ -1,38 +1,71 @@
-# Interface: Query
+# Interface: Query\<T\>
 
-Defined in: [src/engine/core/systemTypes.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L29)
+Defined in: [src/engine/core/systemTypes.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L48)
 
-A query over `Transform` and data components (ADR 0679), made with `state.query(...)` and reused across frames.
-Iterating it matches the nodes now (active in the hierarchy, with every term, accepted by the run's row filter).
-The row object and iterator are reused: don't keep the row, and don't iterate one query inside a loop over itself.
+A query over `Transform` and data components (ADR 0679, 0682), made with `state.query(...)` (or a `defineSystem`'s
+`query`) and reused across frames. Its nodes (active in the hierarchy, with every term, accepted by the run's row
+filter) are matched once per run of the system, the first time it's read: iterate it row by row (rows typed from its
+terms), or read `column()`s at `indices` for hot loops (ADR 0064). The row object and iterator are reused: don't keep
+the row, and don't iterate one query inside a loop over itself.
 
 ## Extends
 
-- `Iterable`\<[`Row`](API-Interface-Row)\>
+- `Iterable`\<[`Row`](API-Type-Row)\<`T`\>\>
+
+## Type Parameters
+
+### T
+
+`T` *extends* readonly [`QueryTerm`](API-Type-QueryTerm)[] = readonly [`QueryTerm`](API-Type-QueryTerm)[]
 
 ## Properties
+
+### count
+
+```ts
+readonly count: number;
+```
+
+Defined in: [src/engine/core/systemTypes.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L56)
+
+How many nodes matched.
+
+***
+
+### indices
+
+```ts
+readonly indices: Int32Array;
+```
+
+Defined in: [src/engine/core/systemTypes.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L54)
+
+The matched nodes, as indices into the columns (each is the node's slot in the World). Valid during this run only:
+a slot is reused after its node is destroyed.
+
+***
 
 ### terms
 
 ```ts
-readonly terms: readonly QueryTerm[];
+readonly terms: T;
 ```
 
-Defined in: [src/engine/core/systemTypes.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L30)
+Defined in: [src/engine/core/systemTypes.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L49)
 
 ## Methods
 
 ### \[iterator\]()
 
 ```ts
-[iterator](): Iterator<Row, any, any>;
+[iterator](): Iterator<Row<T>, any, any>;
 ```
 
 Defined in: [node\_modules/typescript/lib/lib.es2015.iterable.d.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/node_modules/typescript/lib/lib.es2015.iterable.d.ts#L49)
 
 #### Returns
 
-`Iterator`\<[`Row`](API-Interface-Row), `any`, `any`\>
+`Iterator`\<[`Row`](API-Type-Row)\<`T`\>, `any`, `any`\>
 
 #### Inherited from
 
@@ -40,16 +73,77 @@ Defined in: [node\_modules/typescript/lib/lib.es2015.iterable.d.ts:49](https://g
 
 ***
 
-### rows()
+### column()
 
 ```ts
-rows(): Rows;
+column<D>(def): Columns<D["schema"]>;
 ```
 
-Defined in: [src/engine/core/systemTypes.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L32)
+Defined in: [src/engine/core/systemTypes.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L65)
 
-The rows matching now, with typed-array columns (`column(def)`, ADR 0064). Reused: valid until the next call.
+A data component's leaves, as the typed arrays storing them, indexed by `indices` (ADR 0680): numbers and booleans
+by path (`columns["hull.hp"]`), list lengths at `"<list>.$length"` with `capacity` element slots per row, strings
+as `{ bytes, stride }`. Writes change the components but not their change versions: call
+`columns.markChanged(index)` when views and caches should see them. `def` must be one of the query's terms. Valid
+during this run: adding the component to more nodes, or creating nodes, can replace the arrays, so fetch it again
+after.
+
+#### Type Parameters
+
+##### D
+
+`D` *extends* [`DataComponentDef`](API-Interface-DataComponentDef)\<[`Schema`](API-Type-Schema), `string`\>
+
+#### Parameters
+
+##### def
+
+`D`
 
 #### Returns
 
-[`Rows`](API-Interface-Rows)
+[`Columns`](API-Type-Columns)\<`D`\[`"schema"`\]\>
+
+***
+
+### node()
+
+```ts
+node(index): GameObject;
+```
+
+Defined in: [src/engine/core/systemTypes.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L67)
+
+The node at an index.
+
+#### Parameters
+
+##### index
+
+`number`
+
+#### Returns
+
+[`GameObject`](API-Class-GameObject)
+
+***
+
+### transform()
+
+```ts
+transform(index): Transform;
+```
+
+Defined in: [src/engine/core/systemTypes.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemTypes.ts#L69)
+
+The node's Transform at an index (the query must include Transform, or the node have one).
+
+#### Parameters
+
+##### index
+
+`number`
+
+#### Returns
+
+[`Transform`](API-Class-Transform)

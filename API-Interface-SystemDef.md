@@ -1,9 +1,15 @@
-# Interface: SystemDef
+# Interface: SystemDef\<T\>
 
 Defined in: [src/engine/core/systemDecorators.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemDecorators.ts#L101)
 
-A system written as one definition (ADR 0017, 0678, 0679): the shorthand for a simple system. `onUpdate` gets the
-rows of `query` (if any) and the `SystemState`; `onCreate` and `onDestroy` are optional.
+A system written as one definition (ADR 0017, 0678, 0679, 0682): the shorthand for a simple system. `onUpdate` gets
+`query` (if any; rows typed from its terms) and the `SystemState`; `onCreate` and `onDestroy` are optional.
+
+## Type Parameters
+
+### T
+
+`T` *extends* readonly [`QueryTerm`](API-Type-QueryTerm)[] = readonly [`QueryTerm`](API-Type-QueryTerm)[]
 
 ## Properties
 
@@ -58,12 +64,12 @@ Unique id, e.g. `game.ScrollSystem`. Other systems can order against it.
 ### query?
 
 ```ts
-readonly query?: readonly QueryTerm[];
+readonly query?: T;
 ```
 
 Defined in: [src/engine/core/systemDecorators.ts:111](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemDecorators.ts#L111)
 
-The rows `onUpdate` gets: nodes active in the hierarchy with every term. More queries: `state.query(...)`.
+The query `onUpdate` gets: nodes active in the hierarchy with every term. More queries: `state.query(...)`.
 
 ***
 
@@ -108,7 +114,7 @@ Once per World, before its first update there (ADR 0678).
 onDestroy?(state): void;
 ```
 
-Defined in: [src/engine/core/systemDecorators.ts:122](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemDecorators.ts#L122)
+Defined in: [src/engine/core/systemDecorators.ts:125](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemDecorators.ts#L125)
 
 Once per World it was created in, when it stops running there (ADR 0678).
 
@@ -127,18 +133,19 @@ Once per World it was created in, when it stops running there (ADR 0678).
 ### onUpdate()
 
 ```ts
-onUpdate(rows, state): void;
+onUpdate(query, state): void;
 ```
 
-Defined in: [src/engine/core/systemDecorators.ts:120](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemDecorators.ts#L120)
+Defined in: [src/engine/core/systemDecorators.ts:123](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/systemDecorators.ts#L123)
 
-Every time its group runs. `rows` iterates row by row, and gives typed-array columns for hot loops (`rows.column`, ADR 0064).
+Every time its group runs. `query` iterates row by row (`for (const { ship } of query)`), and gives typed-array
+columns for hot loops (`query.column`, ADR 0064); without a `query`, it's empty.
 
 #### Parameters
 
-##### rows
+##### query
 
-[`Rows`](API-Interface-Rows)
+[`Query`](API-Interface-Query)\<`T`\>
 
 ##### state
 

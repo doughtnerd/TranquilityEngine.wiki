@@ -14,7 +14,7 @@ const PenState: DataComponentDef<{
   up: ScalarType<"i32">;
   x: ScalarType<"f32">;
   y: ScalarType<"f32">;
-}>;
+}, "penState">;
 ```
 
 Defined in: [src/engine/input/deviceEntities.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/deviceEntities.ts#L72)

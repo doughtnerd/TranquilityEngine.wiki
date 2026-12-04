@@ -4,7 +4,7 @@
 const GamepadState: DataComponentDef<Record<string, 
   | ScalarType<"i32">
   | ScalarType<"u8">
-| ScalarType<"f32">>>;
+| ScalarType<"f32">>, "gamepadState">;
 ```
 
 Defined in: [src/engine/input/deviceEntities.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/deviceEntities.ts#L50)

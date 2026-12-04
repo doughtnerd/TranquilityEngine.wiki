@@ -6,7 +6,7 @@ const Connection: DataComponentDef<{
   lastAckedTick: ScalarType<"i32">;
   rtt: ScalarType<"f32">;
   state: ScalarType<"u8">;
-}>;
+}, "connection">;
 ```
 
 Defined in: [src/engine/net/connection.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/net/connection.ts#L29)

@@ -3,7 +3,7 @@
 ```ts
 const RebindRequest: DataComponentDef<{
   token: ScalarType<"i32">;
-}>;
+}, "rebindRequest">;
 ```
 
 Defined in: [src/engine/input/rebind.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/rebind.ts#L41)

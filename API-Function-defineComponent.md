@@ -1,14 +1,14 @@
 # Function: defineComponent()
 
 ```ts
-function defineComponent<S>(
+function defineComponent<Id, S, K>(
    id, 
    schema, 
    options?
-): DataComponentDef<S>;
+): DataComponentDef<S, K>;
 ```
 
-Defined in: [src/engine/core/data.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L96)
+Defined in: [src/engine/core/data.ts:105](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L105)
 
 Declare a data component.
 
@@ -18,15 +18,23 @@ export const Velocity = defineComponent("game.Velocity", { x: f32, y: f32, z: f3
 
 ## Type Parameters
 
+### Id
+
+`Id` *extends* `string`
+
 ### S
 
 `S` *extends* [`Schema`](API-Type-Schema)
+
+### K
+
+`K` *extends* `string` = [`KeyOfId`](API-Type-KeyOfId)\<`Id`\>
 
 ## Parameters
 
 ### id
 
-`string`
+`Id`
 
 ### schema
 
@@ -36,8 +44,8 @@ export const Velocity = defineComponent("game.Velocity", { x: f32, y: f32, z: f3
 
 #### key?
 
-`string`
+`K`
 
 ## Returns
 
-[`DataComponentDef`](API-Interface-DataComponentDef)\<`S`\>
+[`DataComponentDef`](API-Interface-DataComponentDef)\<`S`, `K`\>

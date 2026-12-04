@@ -3,7 +3,7 @@
 ```ts
 const TouchState: DataComponentDef<Record<string, 
   | ScalarType<"i32">
-| ScalarType<"f32">>>;
+| ScalarType<"f32">>, "touchState">;
 ```
 
 Defined in: [src/engine/input/deviceEntities.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/deviceEntities.ts#L64)

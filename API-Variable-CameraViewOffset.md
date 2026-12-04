@@ -8,7 +8,7 @@ const CameraViewOffset: DataComponentDef<{
   rx: ScalarType<"f32">;
   ry: ScalarType<"f32">;
   rz: ScalarType<"f32">;
-}>;
+}, "cameraViewOffset">;
 ```
 
 Defined in: [src/engine/render/cameraViewOffset.ts:15](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/cameraViewOffset.ts#L15)

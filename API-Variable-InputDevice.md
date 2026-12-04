@@ -8,7 +8,7 @@ const InputDevice: DataComponentDef<{
   kind: ScalarType<"u8">;
   player: ScalarType<"i32">;
   slot: ScalarType<"i32">;
-}>;
+}, "inputDevice">;
 ```
 
 Defined in: [src/engine/input/deviceEntities.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/deviceEntities.ts#L29)

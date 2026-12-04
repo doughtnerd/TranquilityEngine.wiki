@@ -3,7 +3,7 @@
 ```ts
 const ConnectionPlayer: DataComponentDef<{
   index: ScalarType<"i32">;
-}>;
+}, "connectionPlayer">;
 ```
 
 Defined in: [src/engine/input/inputNet.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/inputNet.ts#L38)
