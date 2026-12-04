@@ -1,6 +1,6 @@
 # Interface: BufferDef\<T\>
 
-Defined in: [src/engine/core/data.ts:181](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L181)
+Defined in: [src/engine/core/data.ts:185](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L185)
 
 ## Type Parameters
 
@@ -16,7 +16,7 @@ Defined in: [src/engine/core/data.ts:181](https://github.com/doughtnerd/Tranquil
 readonly id: string;
 ```
 
-Defined in: [src/engine/core/data.ts:182](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L182)
+Defined in: [src/engine/core/data.ts:186](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L186)
 
 ## Methods
 
@@ -26,7 +26,7 @@ Defined in: [src/engine/core/data.ts:182](https://github.com/doughtnerd/Tranquil
 push(record): void;
 ```
 
-Defined in: [src/engine/core/data.ts:184](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L184)
+Defined in: [src/engine/core/data.ts:188](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L188)
 
 Append a record for this frame.
 
@@ -48,7 +48,7 @@ Append a record for this frame.
 read(): readonly T[];
 ```
 
-Defined in: [src/engine/core/data.ts:186](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L186)
+Defined in: [src/engine/core/data.ts:190](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L190)
 
 Records pushed so far this frame. Cleared at the end of the frame.
 

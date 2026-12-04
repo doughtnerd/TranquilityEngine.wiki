@@ -4,4 +4,4 @@
 type WorldKind = "runtime" | "editor" | "server";
 ```
 
-Defined in: [src/engine/core/World.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L30)
+Defined in: [src/engine/core/World.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/World.ts#L31)

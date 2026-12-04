@@ -1,6 +1,6 @@
 # Class: SceneBuilder
 
-Defined in: [src/engine/scene/sceneBuilder.ts:152](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L152)
+Defined in: [src/engine/scene/sceneBuilder.ts:150](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L150)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/scene/sceneBuilder.ts:152](https://github.com/doughtnerd
 new SceneBuilder(name): SceneBuilder;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:157](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L157)
+Defined in: [src/engine/scene/sceneBuilder.ts:155](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L155)
 
 #### Parameters
 
@@ -32,7 +32,7 @@ A label for your own use; scene files don't store a name (it comes from the file
 readonly name: string;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:157](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L157)
+Defined in: [src/engine/scene/sceneBuilder.ts:155](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L155)
 
 A label for your own use; scene files don't store a name (it comes from the file path).
 
@@ -44,7 +44,7 @@ A label for your own use; scene files don't store a name (it comes from the file
 node(name, build?): this;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:164](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L164)
+Defined in: [src/engine/scene/sceneBuilder.ts:162](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L162)
 
 Add a top-level node.
 
@@ -70,7 +70,7 @@ Add a top-level node.
 settings(settings): this;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:159](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L159)
+Defined in: [src/engine/scene/sceneBuilder.ts:157](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L157)
 
 #### Parameters
 
@@ -96,7 +96,7 @@ Defined in: [src/engine/scene/sceneBuilder.ts:159](https://github.com/doughtnerd
 toJSON(): SceneFile;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:171](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L171)
+Defined in: [src/engine/scene/sceneBuilder.ts:169](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L169)
 
 The scene file, ready for `JSON.stringify` or the loader. A fresh copy on every call.
 

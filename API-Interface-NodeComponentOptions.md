@@ -1,6 +1,6 @@
 # Interface: NodeComponentOptions
 
-Defined in: [src/engine/scene/sceneBuilder.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L45)
+Defined in: [src/engine/scene/sceneBuilder.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L43)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/scene/sceneBuilder.ts:45](https://github.com/doughtnerd/
 enabled?: boolean;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L46)
+Defined in: [src/engine/scene/sceneBuilder.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L44)
 
 ***
 
@@ -20,4 +20,4 @@ Defined in: [src/engine/scene/sceneBuilder.ts:46](https://github.com/doughtnerd/
 worlds?: string[];
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L47)
+Defined in: [src/engine/scene/sceneBuilder.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L45)

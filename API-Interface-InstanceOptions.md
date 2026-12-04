@@ -1,6 +1,6 @@
 # Interface: InstanceOptions
 
-Defined in: [src/engine/scene/sceneBuilder.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L41)
+Defined in: [src/engine/scene/sceneBuilder.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L39)
 
 ## Properties
 
@@ -10,4 +10,4 @@ Defined in: [src/engine/scene/sceneBuilder.ts:41](https://github.com/doughtnerd/
 overrides?: OverrideEntry[];
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L42)
+Defined in: [src/engine/scene/sceneBuilder.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L40)

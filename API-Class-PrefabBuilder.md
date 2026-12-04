@@ -1,6 +1,6 @@
 # Class: PrefabBuilder
 
-Defined in: [src/engine/scene/sceneBuilder.ts:176](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L176)
+Defined in: [src/engine/scene/sceneBuilder.ts:174](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L174)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/scene/sceneBuilder.ts:176](https://github.com/doughtnerd
 new PrefabBuilder(name, configure?): PrefabBuilder;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:178](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L178)
+Defined in: [src/engine/scene/sceneBuilder.ts:176](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L176)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [src/engine/scene/sceneBuilder.ts:178](https://github.com/doughtnerd
 toJSON(): SceneFile;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:183](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L183)
+Defined in: [src/engine/scene/sceneBuilder.ts:181](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L181)
 
 The prefab file: a scene file with one root node.
 

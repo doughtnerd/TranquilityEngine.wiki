@@ -1,6 +1,6 @@
 # Class: NodeBuilder
 
-Defined in: [src/engine/scene/sceneBuilder.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L69)
+Defined in: [src/engine/scene/sceneBuilder.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L67)
 
 ## Constructors
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/scene/sceneBuilder.ts:69](https://github.com/doughtnerd/
 new NodeBuilder(name): NodeBuilder;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L80)
+Defined in: [src/engine/scene/sceneBuilder.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L78)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [src/engine/scene/sceneBuilder.ts:80](https://github.com/doughtnerd/
 readonly name: string;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L80)
+Defined in: [src/engine/scene/sceneBuilder.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L78)
 
 ## Methods
 
@@ -40,7 +40,7 @@ Defined in: [src/engine/scene/sceneBuilder.ts:80](https://github.com/doughtnerd/
 active(active): this;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L87)
+Defined in: [src/engine/scene/sceneBuilder.ts:85](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L85)
 
 #### Parameters
 
@@ -60,7 +60,7 @@ Defined in: [src/engine/scene/sceneBuilder.ts:87](https://github.com/doughtnerd/
 child(name, build?): this;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:114](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L114)
+Defined in: [src/engine/scene/sceneBuilder.ts:112](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L112)
 
 #### Parameters
 
@@ -88,7 +88,7 @@ component(
 ): this;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:105](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L105)
+Defined in: [src/engine/scene/sceneBuilder.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L103)
 
 #### Parameters
 
@@ -116,7 +116,7 @@ Defined in: [src/engine/scene/sceneBuilder.ts:105](https://github.com/doughtnerd
 componentNode(): this;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L96)
+Defined in: [src/engine/scene/sceneBuilder.ts:94](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L94)
 
 Mark a component-only child node (`componentNode`).
 
@@ -132,7 +132,7 @@ Mark a component-only child node (`componentNode`).
 id(id): this;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L83)
+Defined in: [src/engine/scene/sceneBuilder.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L81)
 
 Set a stable id instead of the generated slug.
 
@@ -154,7 +154,7 @@ Set a stable id instead of the generated slug.
 instanceOf(path, options?): this;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:121](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L121)
+Defined in: [src/engine/scene/sceneBuilder.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L119)
 
 Make this node an instance of a prefab (or scene) file, with optional overrides.
 
@@ -180,7 +180,7 @@ Make this node an instance of a prefab (or scene) file, with optional overrides.
 noTransform(): this;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L101)
+Defined in: [src/engine/scene/sceneBuilder.ts:99](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L99)
 
 A pure logic or grouping node with no Transform.
 
@@ -196,7 +196,7 @@ A pure logic or grouping node with no Transform.
 tags(...tags): this;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L91)
+Defined in: [src/engine/scene/sceneBuilder.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L89)
 
 #### Parameters
 

@@ -1,6 +1,6 @@
 # Interface: StringColumn
 
-Defined in: [src/engine/core/layout/types.ts:217](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L217)
+Defined in: [src/engine/core/layout/types.ts:258](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L258)
 
 A string leaf's column: its bytes, `stride` bytes per row (`width` per string; more in a list).
 
@@ -12,7 +12,7 @@ A string leaf's column: its bytes, `stride` bytes per row (`width` per string; m
 readonly bytes: Uint8Array;
 ```
 
-Defined in: [src/engine/core/layout/types.ts:218](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L218)
+Defined in: [src/engine/core/layout/types.ts:259](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L259)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/engine/core/layout/types.ts:218](https://github.com/doughtnerd/
 readonly stride: number;
 ```
 
-Defined in: [src/engine/core/layout/types.ts:220](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L220)
+Defined in: [src/engine/core/layout/types.ts:261](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L261)
 
 Bytes per row.
 
@@ -34,7 +34,7 @@ Bytes per row.
 readonly width: number;
 ```
 
-Defined in: [src/engine/core/layout/types.ts:222](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L222)
+Defined in: [src/engine/core/layout/types.ts:263](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L263)
 
 Bytes per string (length prefix included); `stride` is a multiple of it inside lists.
 
@@ -50,7 +50,7 @@ equals(
 ): boolean;
 ```
 
-Defined in: [src/engine/core/layout/types.ts:224](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L224)
+Defined in: [src/engine/core/layout/types.ts:265](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L265)
 
 Whether row `index`'s string (element `element` in a list) is `literal`, compared as bytes without decoding.
 

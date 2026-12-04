@@ -4,7 +4,7 @@
 type ColumnArray<T> = ArrayByKind[T["kind"]];
 ```
 
-Defined in: [src/engine/core/layout/types.ts:228](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L228)
+Defined in: [src/engine/core/layout/types.ts:269](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L269)
 
 The typed array a scalar field is stored in.
 

@@ -10,7 +10,7 @@ function setField(
 ): OverrideEntry;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L37)
+Defined in: [src/engine/scene/sceneBuilder.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L35)
 
 A field override for a prefab instance; `target` is the node-id path inside the instance.
 

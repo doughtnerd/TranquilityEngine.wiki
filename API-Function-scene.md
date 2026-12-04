@@ -4,7 +4,7 @@
 function scene(name): SceneBuilder;
 ```
 
-Defined in: [src/engine/scene/sceneBuilder.ts:189](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L189)
+Defined in: [src/engine/scene/sceneBuilder.ts:187](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/sceneBuilder.ts#L187)
 
 Start a scene file.
 

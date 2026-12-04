@@ -1,6 +1,6 @@
 # Interface: ListView\<E\>
 
-Defined in: [src/engine/core/layout/types.ts:199](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L199)
+Defined in: [src/engine/core/layout/types.ts:240](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L240)
 
 A list field's view: array-like, reused (never made again per row). Iterating it reuses one iterator object.
 
@@ -30,7 +30,7 @@ An element (`undefined` past `length`). Assigning one in use writes it.
 readonly capacity: number;
 ```
 
-Defined in: [src/engine/core/layout/types.ts:203](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L203)
+Defined in: [src/engine/core/layout/types.ts:244](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L244)
 
 Elements it holds at most.
 
@@ -42,7 +42,7 @@ Elements it holds at most.
 readonly length: number;
 ```
 
-Defined in: [src/engine/core/layout/types.ts:201](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L201)
+Defined in: [src/engine/core/layout/types.ts:242](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L242)
 
 Elements in use.
 
@@ -72,7 +72,7 @@ Defined in: [node\_modules/typescript/lib/lib.es2015.iterable.d.ts:49](https://g
 clear(): void;
 ```
 
-Defined in: [src/engine/core/layout/types.ts:211](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L211)
+Defined in: [src/engine/core/layout/types.ts:252](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L252)
 
 Empty the list.
 
@@ -88,7 +88,7 @@ Empty the list.
 push(value): boolean;
 ```
 
-Defined in: [src/engine/core/layout/types.ts:207](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L207)
+Defined in: [src/engine/core/layout/types.ts:248](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L248)
 
 Append `value`; past capacity it's dropped (warned once) and this returns false.
 
@@ -110,7 +110,7 @@ Append `value`; past capacity it's dropped (warned once) and this returns false.
 set(index, value): void;
 ```
 
-Defined in: [src/engine/core/layout/types.ts:209](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L209)
+Defined in: [src/engine/core/layout/types.ts:250](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/layout/types.ts#L250)
 
 Write element `index` (which must be in use).
 

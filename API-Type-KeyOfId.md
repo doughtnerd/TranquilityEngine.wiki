@@ -4,7 +4,7 @@
 type KeyOfId<Id> = Id extends `${string}.${infer Rest}` ? KeyOfId<Rest> : Uncapitalize<Id>;
 ```
 
-Defined in: [src/engine/core/data.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L55)
+Defined in: [src/engine/core/data.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/data.ts#L59)
 
 The row key `defineComponent` derives from an id, as a type (ADR 0682): the last dot-separated segment with its first
 letter lower-cased (`"pirates.HudPlayer"` → `"hudPlayer"`).
