@@ -1,6 +1,6 @@
 # Class: Input
 
-Defined in: [src/engine/input/Input.ts:94](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L94)
+Defined in: [src/engine/input/Input.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L98)
 
 Keyboard and pointer input, snapshotted once per frame (ADR 0011 step 2) so `getKeyDown`
 gives the same answer everywhere in a frame. Key names are lower-case `KeyboardEvent.key`
@@ -29,7 +29,7 @@ new Input(): Input;
 get static anyKeyDown(): boolean;
 ```
 
-Defined in: [src/engine/input/Input.ts:111](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L111)
+Defined in: [src/engine/input/Input.ts:115](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L115)
 
 True if any key or pointer button went down this frame (and didn't go to the UI).
 
@@ -47,7 +47,7 @@ True if any key or pointer button went down this frame (and didn't go to the UI)
 get static inject(): DeviceEventSink;
 ```
 
-Defined in: [src/engine/input/Input.ts:176](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L176)
+Defined in: [src/engine/input/Input.ts:180](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L180)
 
 Report device events yourself, as an adapter does (ADR 0337): virtual devices (on-screen
 controls), automation, replaying raw input, tests. Events reach the game at the next frame's
@@ -75,7 +75,7 @@ Input.inject.gamepadButton(7, 0, 1); // buttonSouth down
 get static keyboardOverUI(): boolean;
 ```
 
-Defined in: [src/engine/input/Input.ts:128](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L128)
+Defined in: [src/engine/input/Input.ts:132](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L132)
 
 True while a `UIInputField` is focused: keys go to it, and `getKey*` report false (ADR 0069).
 
@@ -93,7 +93,7 @@ True while a `UIInputField` is focused: keys go to it, and `getKey*` report fals
 get static mouseDelta(): Vector2;
 ```
 
-Defined in: [src/engine/input/Input.ts:154](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L154)
+Defined in: [src/engine/input/Input.ts:158](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L158)
 
 Pointer movement since the last frame in CSS pixels (+x right, +y down). A drag that
 starts on the canvas keeps reporting movement outside it. Returns a copy.
@@ -112,7 +112,7 @@ starts on the canvas keeps reporting movement outside it. Returns a copy.
 get static mousePosition(): Vector2;
 ```
 
-Defined in: [src/engine/input/Input.ts:146](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L146)
+Defined in: [src/engine/input/Input.ts:150](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L150)
 
 Pointer position in canvas pixels (origin top-left). Returns a copy.
 
@@ -130,7 +130,7 @@ Pointer position in canvas pixels (origin top-left). Returns a copy.
 get static mouseScrollDelta(): Vector2;
 ```
 
-Defined in: [src/engine/input/Input.ts:159](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L159)
+Defined in: [src/engine/input/Input.ts:163](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L163)
 
 Wheel / trackpad scroll since the last frame in pixels (+y = scrolled down). Returns a copy.
 
@@ -148,7 +148,7 @@ Wheel / trackpad scroll since the last frame in pixels (+y = scrolled down). Ret
 get static pointerOverUI(): boolean;
 ```
 
-Defined in: [src/engine/input/Input.ts:123](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L123)
+Defined in: [src/engine/input/Input.ts:127](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L127)
 
 True when the pointer is over UI that stops it: any element whose `raycastTarget` is on (text,
 images, buttons, input fields, and panels that draw a background or border; ADR 0069, 0385), not
@@ -169,7 +169,7 @@ hover can ignore it, and HUD elements that shouldn't block presses turn `raycast
 static getKey(key): boolean;
 ```
 
-Defined in: [src/engine/input/Input.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L96)
+Defined in: [src/engine/input/Input.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L100)
 
 True while the key is held (including the frame it went down).
 
@@ -191,7 +191,7 @@ True while the key is held (including the frame it went down).
 static getKeyDown(key): boolean;
 ```
 
-Defined in: [src/engine/input/Input.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L101)
+Defined in: [src/engine/input/Input.ts:105](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L105)
 
 True only in the frame the key went down.
 
@@ -213,7 +213,7 @@ True only in the frame the key went down.
 static getKeyUp(key): boolean;
 ```
 
-Defined in: [src/engine/input/Input.ts:106](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L106)
+Defined in: [src/engine/input/Input.ts:110](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L110)
 
 True only in the frame the key was released.
 
@@ -235,7 +235,7 @@ True only in the frame the key was released.
 static getMouseButton(button?): boolean;
 ```
 
-Defined in: [src/engine/input/Input.ts:133](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L133)
+Defined in: [src/engine/input/Input.ts:137](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L137)
 
 Mouse button held; the primary touch and the pen's tip are button 0 (the DOM adapter reports them as the pointer).
 
@@ -257,7 +257,7 @@ Mouse button held; the primary touch and the pen's tip are button 0 (the DOM ada
 static getMouseButtonDown(button?): boolean;
 ```
 
-Defined in: [src/engine/input/Input.ts:137](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L137)
+Defined in: [src/engine/input/Input.ts:141](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L141)
 
 #### Parameters
 
@@ -277,7 +277,7 @@ Defined in: [src/engine/input/Input.ts:137](https://github.com/doughtnerd/Tranqu
 static getMouseButtonUp(button?): boolean;
 ```
 
-Defined in: [src/engine/input/Input.ts:141](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L141)
+Defined in: [src/engine/input/Input.ts:145](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L145)
 
 #### Parameters
 
@@ -297,7 +297,7 @@ Defined in: [src/engine/input/Input.ts:141](https://github.com/doughtnerd/Tranqu
 static requestHidGamepads(): Promise<number>;
 ```
 
-Defined in: [src/engine/input/Input.ts:194](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L194)
+Defined in: [src/engine/input/Input.ts:198](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/input/Input.ts#L198)
 
 Enhanced gamepads in Chromium browsers (WebHID): open the browser's chooser for DualSense,
 DualShock 4 and Switch Pro controllers and report the ones the player picks with gyro,
