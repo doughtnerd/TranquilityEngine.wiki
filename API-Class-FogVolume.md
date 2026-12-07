@@ -1,6 +1,6 @@
 # Class: FogVolume
 
-Defined in: [src/engine/render/components.ts:494](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L494)
+Defined in: [src/engine/render/components.ts:508](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L508)
 
 Local fog (ADR 0672): an ellipsoid of fog, evaluated analytically wherever height fog is (every lit and
 unlit material, sprites, water, particles), so it costs the same however thick it is. A sphere of
@@ -36,7 +36,7 @@ new FogVolume(): FogVolume;
 color: Color = Color.white;
 ```
 
-Defined in: [src/engine/render/components.ts:497](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L497)
+Defined in: [src/engine/render/components.ts:511](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L511)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [src/engine/render/components.ts:497](https://github.com/doughtnerd/
 density: number = 0.3;
 ```
 
-Defined in: [src/engine/render/components.ts:496](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L496)
+Defined in: [src/engine/render/components.ts:510](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L510)
 
 How thick the fog is at the centre: about 1 / the distance it hides things over, per metre.
 
@@ -58,7 +58,7 @@ How thick the fog is at the centre: about 1 / the distance it hides things over,
 falloff: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:499](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L499)
+Defined in: [src/engine/render/components.ts:513](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L513)
 
 0: uniform fog with a hard edge; 1: thinning from the centre to nothing at the surface (quadratically).
 
@@ -70,7 +70,7 @@ Defined in: [src/engine/render/components.ts:499](https://github.com/doughtnerd/
 material: string = "";
 ```
 
-Defined in: [src/engine/render/components.ts:507](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L507)
+Defined in: [src/engine/render/components.ts:521](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L521)
 
 The fog graph (ADR 0676) that makes the volume's medium in volumetric fog: a material whose shader graph has the
 Fog target, or empty for the built-in one (this shape broken up by drifting noise). The analytic fog ignores it.
@@ -83,7 +83,7 @@ Fog target, or empty for the built-in one (this shape broken up by drifting nois
 noise: number = 0.5;
 ```
 
-Defined in: [src/engine/render/components.ts:510](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L510)
+Defined in: [src/engine/render/components.ts:524](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L524)
 
 How much drifting noise breaks the volume up in volumetric fog, 0 (smooth) to 1 (patchy).
 
@@ -95,7 +95,7 @@ How much drifting noise breaks the volume up in volumetric fog, 0 (smooth) to 1 
 noiseScale: number = 4;
 ```
 
-Defined in: [src/engine/render/components.ts:513](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L513)
+Defined in: [src/engine/render/components.ts:527](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L527)
 
 The size of the noise's patches, in metres.
 
@@ -107,7 +107,7 @@ The size of the noise's patches, in metres.
 radius: number = 10;
 ```
 
-Defined in: [src/engine/render/components.ts:501](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L501)
+Defined in: [src/engine/render/components.ts:515](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L515)
 
 The radius of the sphere in metres, before the node's scale.
 
@@ -119,7 +119,7 @@ The radius of the sphere in metres, before the node's scale.
 wind: Vector3;
 ```
 
-Defined in: [src/engine/render/components.ts:516](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L516)
+Defined in: [src/engine/render/components.ts:530](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L530)
 
 How the noise drifts, in metres per second.
 

@@ -1,6 +1,6 @@
 # Interface: PlatformOverrides
 
-Defined in: [src/engine/scene/importSettings.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L95)
+Defined in: [src/engine/scene/importSettings.ts:97](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L97)
 
 The image settings a platform can override.
 
@@ -12,7 +12,7 @@ The image settings a platform can override.
 compression?: TextureCompression;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L100)
+Defined in: [src/engine/scene/importSettings.ts:102](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L102)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/engine/scene/importSettings.ts:100](https://github.com/doughtne
 filter?: TextureFilter;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L96)
+Defined in: [src/engine/scene/importSettings.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L98)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/engine/scene/importSettings.ts:96](https://github.com/doughtner
 maxSize?: number;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:99](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L99)
+Defined in: [src/engine/scene/importSettings.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L101)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/engine/scene/importSettings.ts:99](https://github.com/doughtner
 mipmaps?: boolean;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L98)
+Defined in: [src/engine/scene/importSettings.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L100)
 
 ***
 
@@ -52,4 +52,4 @@ Defined in: [src/engine/scene/importSettings.ts:98](https://github.com/doughtner
 wrap?: TextureWrap;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:97](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L97)
+Defined in: [src/engine/scene/importSettings.ts:99](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L99)

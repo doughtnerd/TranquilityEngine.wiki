@@ -76,6 +76,10 @@ Defined in: [src/engine/scene/sceneBuilder.ts:157](https://github.com/doughtnerd
 
 ##### settings
 
+###### lightmapping?
+
+`Record`\<`string`, `unknown`\>
+
 ###### physics?
 
 `"none"` \| `"2d"` \| `"3d"`

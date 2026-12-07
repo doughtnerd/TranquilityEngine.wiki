@@ -494,6 +494,7 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [Light2DNormals](API-Type-Light2DNormals)
 - [Light2DOverlap](API-Type-Light2DOverlap)
 - [Light2DType](API-Type-Light2DType)
+- [LightBakeMode](API-Type-LightBakeMode)
 - [LightProbeRefresh](API-Type-LightProbeRefresh)
 - [LightShadowQuality](API-Type-LightShadowQuality)
 - [LightType](API-Type-LightType)

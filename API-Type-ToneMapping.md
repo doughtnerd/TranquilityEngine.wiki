@@ -4,4 +4,4 @@
 type ToneMapping = "none" | "aces" | "agx" | "neutral";
 ```
 
-Defined in: [src/engine/render/components.ts:263](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L263)
+Defined in: [src/engine/render/components.ts:277](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L277)

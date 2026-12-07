@@ -1,6 +1,6 @@
 # Class: Fog
 
-Defined in: [src/engine/render/components.ts:411](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L411)
+Defined in: [src/engine/render/components.ts:425](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L425)
 
 Distance fog for the World (ADR 0071): the first enabled one applies to every material that
 takes fog. Every field can change each frame (a storm fading in) without recompiling materials.
@@ -33,7 +33,7 @@ new Fog(): Fog;
 affectsSkybox: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:422](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L422)
+Defined in: [src/engine/render/components.ts:436](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L436)
 
 Fade the sky to the fog colour too, by `skyboxFog`.
 
@@ -45,7 +45,7 @@ Fade the sky to the fog colour too, by `skyboxFog`.
 albedo: Color = Color.white;
 ```
 
-Defined in: [src/engine/render/components.ts:445](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L445)
+Defined in: [src/engine/render/components.ts:459](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L459)
 
 The colour fog scatters light with (its albedo); FogVolumes' colours tint it.
 
@@ -57,7 +57,7 @@ The colour fog scatters light with (its albedo); FogVolumes' colours tint it.
 ambient: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:451](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L451)
+Defined in: [src/engine/render/components.ts:465](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L465)
 
 How much of the environment's ambient light the fog scatters, 0 to 1.
 
@@ -69,7 +69,7 @@ How much of the environment's ambient light the fog scatters, 0 to 1.
 anisotropy: number = 0.2;
 ```
 
-Defined in: [src/engine/render/components.ts:448](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L448)
+Defined in: [src/engine/render/components.ts:462](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L462)
 
 Henyey-Greenstein g, −0.9 to 0.9: above 0 scatters forward (bright looking toward the light), below 0 backward.
 
@@ -81,7 +81,7 @@ Henyey-Greenstein g, −0.9 to 0.9: above 0 scatters forward (bright looking tow
 color: Color;
 ```
 
-Defined in: [src/engine/render/components.ts:414](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L414)
+Defined in: [src/engine/render/components.ts:428](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L428)
 
 ***
 
@@ -91,7 +91,7 @@ Defined in: [src/engine/render/components.ts:414](https://github.com/doughtnerd/
 density: number = 0.02;
 ```
 
-Defined in: [src/engine/render/components.ts:420](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L420)
+Defined in: [src/engine/render/components.ts:434](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L434)
 
 Thickness of exponential fog (about 1 / the distance it fades out over).
 
@@ -103,7 +103,7 @@ Thickness of exponential fog (about 1 / the distance it fades out over).
 far: number = 100;
 ```
 
-Defined in: [src/engine/render/components.ts:418](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L418)
+Defined in: [src/engine/render/components.ts:432](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L432)
 
 Distance where linear fog is total, in metres.
 
@@ -115,7 +115,7 @@ Distance where linear fog is total, in metres.
 heightFog: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:426](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L426)
+Defined in: [src/engine/render/components.ts:440](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L440)
 
 Height fog (ADR 0110): thick near `heightFogBase` and thinning above it, on top of distance fog.
 
@@ -127,7 +127,7 @@ Height fog (ADR 0110): thick near `heightFogBase` and thinning above it, on top 
 heightFogBase: number = 0;
 ```
 
-Defined in: [src/engine/render/components.ts:430](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L430)
+Defined in: [src/engine/render/components.ts:444](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L444)
 
 The height, in metres, where height fog has `heightFogDensity`; it's thicker below and thinner above.
 
@@ -139,7 +139,7 @@ The height, in metres, where height fog has `heightFogDensity`; it's thicker bel
 heightFogDensity: number = 0.05;
 ```
 
-Defined in: [src/engine/render/components.ts:428](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L428)
+Defined in: [src/engine/render/components.ts:442](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L442)
 
 Height fog's thickness at `heightFogBase` (about 1 / the distance it fades out over there).
 
@@ -151,7 +151,7 @@ Height fog's thickness at `heightFogBase` (about 1 / the distance it fades out o
 heightFogFalloff: number = 0.2;
 ```
 
-Defined in: [src/engine/render/components.ts:432](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L432)
+Defined in: [src/engine/render/components.ts:446](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L446)
 
 How fast height fog thins with height: it falls to about a third every 1 / falloff metres up.
 
@@ -163,7 +163,7 @@ How fast height fog thins with height: it falls to about a third every 1 / fallo
 material: string = "";
 ```
 
-Defined in: [src/engine/render/components.ts:472](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L472)
+Defined in: [src/engine/render/components.ts:486](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L486)
 
 The fog graph (ADR 0676) that makes volumetric fog's medium: a material whose shader graph has the Fog target, or
 empty for the built-in one (height fog broken up by drifting noise). The fields below are values it reads.
@@ -176,7 +176,7 @@ empty for the built-in one (height fog broken up by drifting noise). The fields 
 mode: FogMode = "linear";
 ```
 
-Defined in: [src/engine/render/components.ts:413](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L413)
+Defined in: [src/engine/render/components.ts:427](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L427)
 
 Distance fog's curve, or `none` for height fog alone (ADR 0110).
 
@@ -188,7 +188,7 @@ Distance fog's curve, or `none` for height fog alone (ADR 0110).
 near: number = 10;
 ```
 
-Defined in: [src/engine/render/components.ts:416](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L416)
+Defined in: [src/engine/render/components.ts:430](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L430)
 
 Distance where linear fog starts, in metres.
 
@@ -200,7 +200,7 @@ Distance where linear fog starts, in metres.
 noise: number = 0.5;
 ```
 
-Defined in: [src/engine/render/components.ts:475](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L475)
+Defined in: [src/engine/render/components.ts:489](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L489)
 
 How much drifting noise breaks the volumetric fog up, 0 (smooth) to 1 (patchy); the built-in graph reads it.
 
@@ -212,7 +212,7 @@ How much drifting noise breaks the volumetric fog up, 0 (smooth) to 1 (patchy); 
 noiseScale: number = 12;
 ```
 
-Defined in: [src/engine/render/components.ts:478](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L478)
+Defined in: [src/engine/render/components.ts:492](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L492)
 
 The size of the noise's patches, in metres.
 
@@ -224,7 +224,7 @@ The size of the noise's patches, in metres.
 skyboxFog: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:424](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L424)
+Defined in: [src/engine/render/components.ts:438](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L438)
 
 How far the sky fades to the fog colour when `affectsSkybox` is on, 0 to 1.
 
@@ -236,7 +236,7 @@ How far the sky fades to the fog colour when `affectsSkybox` is on, 0 to 1.
 temporal: boolean = true;
 ```
 
-Defined in: [src/engine/render/components.ts:454](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L454)
+Defined in: [src/engine/render/components.ts:468](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L468)
 
 Blend each frame with the last (steadier, but trails behind fast changes); off trades that for noise.
 
@@ -248,7 +248,7 @@ Blend each frame with the last (steadier, but trails behind fast changes); off t
 volumetric: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:439](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L439)
+Defined in: [src/engine/render/components.ts:453](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L453)
 
 Volumetric fog (ADR 0675): height fog, fog volumes and fog particles lit in a froxel grid near the camera (sun with
 shadows, point and spot lights, ambient), on tiers whose `volumetricFog` isn't off; analytic beyond the grid and on
@@ -262,7 +262,7 @@ other tiers. Distance fog (`mode`) stays analytic.
 volumetricDistance: number = 100;
 ```
 
-Defined in: [src/engine/render/components.ts:442](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L442)
+Defined in: [src/engine/render/components.ts:456](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L456)
 
 How far from the camera the froxel grid reaches, in metres; beyond it fog is analytic.
 
@@ -274,7 +274,7 @@ How far from the camera the froxel grid reaches, in metres; beyond it fog is ana
 volumetricSampling: VolumetricSampling = "stable";
 ```
 
-Defined in: [src/engine/render/components.ts:466](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L466)
+Defined in: [src/engine/render/components.ts:480](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L480)
 
 How each froxel reads the fog within its depth slice (ADR 0677): `stable`, four fixed points (steady; may band faintly
 on very thin, dense fog); `jittered`, one point a frame moved through the slice for the blend to average (ADR 0675's
@@ -289,7 +289,7 @@ quarter. Without `temporal` the jittered ones read fixed points.
 wind: Vector3;
 ```
 
-Defined in: [src/engine/render/components.ts:481](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L481)
+Defined in: [src/engine/render/components.ts:495](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L495)
 
 How the noise drifts, in metres per second.
 

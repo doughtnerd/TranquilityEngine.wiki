@@ -4,6 +4,6 @@
 type ModelNormals = "import" | "calculate";
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:106](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L106)
+Defined in: [src/engine/scene/importSettings.ts:108](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L108)
 
 A model's normals: the file's (calculated when it has none), or always calculated smooth.

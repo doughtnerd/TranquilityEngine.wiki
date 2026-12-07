@@ -1,6 +1,6 @@
 # Interface: SpriteSlice
 
-Defined in: [src/engine/scene/importSettings.ts:130](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L130)
+Defined in: [src/engine/scene/importSettings.ts:137](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L137)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/scene/importSettings.ts:130](https://github.com/doughtne
 border?: [number, number, number, number];
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:138](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L138)
+Defined in: [src/engine/scene/importSettings.ts:145](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L145)
 
 9-slice borders in pixels, `[left, bottom, right, top]` (drawn 9-sliced by SpriteRenderer, ADR 0115).
 
@@ -22,7 +22,7 @@ Defined in: [src/engine/scene/importSettings.ts:138](https://github.com/doughtne
 fill?: SpriteFill;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:140](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L140)
+Defined in: [src/engine/scene/importSettings.ts:147](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L147)
 
 How the edges and centre fill their area: `stretch` (default) or `tile` (repeat at pixel size; ADR 0115). Written only when `tile`.
 
@@ -34,7 +34,7 @@ How the edges and centre fill their area: `stretch` (default) or `tile` (repeat 
 name: string;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:132](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L132)
+Defined in: [src/engine/scene/importSettings.ts:139](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L139)
 
 Unique within the image; no `#`, `/` or quotes.
 
@@ -46,7 +46,7 @@ Unique within the image; no `#`, `/` or quotes.
 outline?: [number, number][][];
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:144](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L144)
+Defined in: [src/engine/scene/importSettings.ts:151](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L151)
 
 Closed polygons in slice pixels from the slice's bottom-left, y up (ADR 0414): its outline, for 2D shadow casters (ADR 0413). Absent: the rect.
 
@@ -58,7 +58,7 @@ Closed polygons in slice pixels from the slice's bottom-left, y up (ADR 0414): i
 pivot: [number, number];
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:136](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L136)
+Defined in: [src/engine/scene/importSettings.ts:143](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L143)
 
 The point the sprite is placed and turned about, 0..1 across the rect from its bottom-left.
 
@@ -70,7 +70,7 @@ The point the sprite is placed and turned about, 0..1 across the rect from its b
 rect: [number, number, number, number];
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:134](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L134)
+Defined in: [src/engine/scene/importSettings.ts:141](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L141)
 
 `[x, y, width, height]` in pixels, from the image's top-left corner.
 
@@ -82,6 +82,6 @@ Defined in: [src/engine/scene/importSettings.ts:134](https://github.com/doughtne
 skin?: SliceSkin;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:142](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L142)
+Defined in: [src/engine/scene/importSettings.ts:149](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L149)
 
 A 2D skin (ADR 0371): bones, a mesh and weights, drawn deformed under a `Skeleton2D` (`animation/sprites/sidecar.ts`).
