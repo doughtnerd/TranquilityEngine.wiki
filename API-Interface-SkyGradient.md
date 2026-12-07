@@ -1,6 +1,6 @@
 # Interface: SkyGradient
 
-Defined in: [src/engine/sky/skyFormat.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L51)
+Defined in: [src/engine/sky/skyFormat.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L54)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/sky/skyFormat.ts:51](https://github.com/doughtnerd/Tranq
 ground: string;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L54)
+Defined in: [src/engine/sky/skyFormat.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L57)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/engine/sky/skyFormat.ts:54](https://github.com/doughtnerd/Tranq
 horizon: string;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L53)
+Defined in: [src/engine/sky/skyFormat.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L56)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/engine/sky/skyFormat.ts:53](https://github.com/doughtnerd/Tranq
 sharpness: number;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L56)
+Defined in: [src/engine/sky/skyFormat.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L59)
 
 How tight the horizon band is: 1 = a smooth fade, higher = a sharper horizon.
 
@@ -42,4 +42,4 @@ How tight the horizon band is: 1 = a smooth fade, higher = a sharper horizon.
 zenith: string;
 ```
 
-Defined in: [src/engine/sky/skyFormat.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L52)
+Defined in: [src/engine/sky/skyFormat.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/sky/skyFormat.ts#L55)

@@ -1,6 +1,6 @@
 # Interface: VoxelLink2D
 
-Defined in: [src/plugins/physics/runtime/backend.ts:336](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L336)
+Defined in: [src/plugins/physics/runtime/backend.ts:341](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L341)
 
 A neighbouring voxel collider, and where its cell (0, 0) is from this one's, in cells (whole numbers).
 
@@ -12,7 +12,7 @@ A neighbouring voxel collider, and where its cell (0, 0) is from this one's, in 
 readonly collider: BackendCollider<Dim2>;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:337](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L337)
+Defined in: [src/plugins/physics/runtime/backend.ts:342](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L342)
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [src/plugins/physics/runtime/backend.ts:337](https://github.com/doug
 readonly shift: PhysicsVec2;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:338](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L338)
+Defined in: [src/plugins/physics/runtime/backend.ts:343](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L343)

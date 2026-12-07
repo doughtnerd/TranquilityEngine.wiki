@@ -1,6 +1,6 @@
 # Interface: CharacterSettings
 
-Defined in: [src/plugins/physics/runtime/backend.ts:230](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L230)
+Defined in: [src/plugins/physics/runtime/backend.ts:235](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L235)
 
 ## Properties
 
@@ -15,7 +15,7 @@ readonly autostep:
   | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:235](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L235)
+Defined in: [src/plugins/physics/runtime/backend.ts:240](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L240)
 
 ***
 
@@ -25,7 +25,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:235](https://github.com/doug
 readonly mass: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:238](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L238)
+Defined in: [src/plugins/physics/runtime/backend.ts:243](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L243)
 
 ***
 
@@ -35,7 +35,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:238](https://github.com/doug
 readonly offset: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:232](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L232)
+Defined in: [src/plugins/physics/runtime/backend.ts:237](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L237)
 
 The gap kept from what it touches.
 
@@ -47,7 +47,7 @@ The gap kept from what it touches.
 readonly pushBodies: boolean;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:237](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L237)
+Defined in: [src/plugins/physics/runtime/backend.ts:242](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L242)
 
 ***
 
@@ -57,7 +57,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:237](https://github.com/doug
 readonly slopeLimit: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:234](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L234)
+Defined in: [src/plugins/physics/runtime/backend.ts:239](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L239)
 
 Radians.
 
@@ -69,4 +69,4 @@ Radians.
 readonly snapToGround: number | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:236](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L236)
+Defined in: [src/plugins/physics/runtime/backend.ts:241](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L241)

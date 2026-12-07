@@ -1,6 +1,6 @@
 # Interface: BodySettings
 
-Defined in: [src/plugins/physics/runtime/backend.ts:136](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L136)
+Defined in: [src/plugins/physics/runtime/backend.ts:141](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L141)
 
 A body's simulation settings. Locks are per axis: translations x, y(, z); rotations: one (2D) or x, y, z (3D).
 
@@ -12,7 +12,7 @@ A body's simulation settings. Locks are per axis: translations x, y(, z); rotati
 readonly angularDamping: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:143](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L143)
+Defined in: [src/plugins/physics/runtime/backend.ts:148](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L148)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:143](https://github.com/doug
 readonly ccd: boolean;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:147](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L147)
+Defined in: [src/plugins/physics/runtime/backend.ts:152](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L152)
 
 Continuous collision detection (capability `continuousCollision`).
 
@@ -34,7 +34,7 @@ Continuous collision detection (capability `continuousCollision`).
 readonly gravityScale: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:141](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L141)
+Defined in: [src/plugins/physics/runtime/backend.ts:146](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L146)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:141](https://github.com/doug
 readonly inertia: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:140](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L140)
+Defined in: [src/plugins/physics/runtime/backend.ts:145](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L145)
 
 Mass-like inertia around each rotation axis.
 
@@ -56,7 +56,7 @@ Mass-like inertia around each rotation axis.
 readonly linearDamping: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:142](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L142)
+Defined in: [src/plugins/physics/runtime/backend.ts:147](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L147)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:142](https://github.com/doug
 readonly lockRotation: readonly boolean[];
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:145](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L145)
+Defined in: [src/plugins/physics/runtime/backend.ts:150](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L150)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:145](https://github.com/doug
 readonly lockTranslation: readonly boolean[];
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:144](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L144)
+Defined in: [src/plugins/physics/runtime/backend.ts:149](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L149)
 
 ***
 
@@ -86,7 +86,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:144](https://github.com/doug
 readonly mass: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:138](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L138)
+Defined in: [src/plugins/physics/runtime/backend.ts:143](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L143)
 
 ***
 
@@ -96,4 +96,4 @@ Defined in: [src/plugins/physics/runtime/backend.ts:138](https://github.com/doug
 readonly type: BodyType;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:137](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L137)
+Defined in: [src/plugins/physics/runtime/backend.ts:142](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L142)

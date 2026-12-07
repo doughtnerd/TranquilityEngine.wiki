@@ -4,4 +4,4 @@
 type JointKind3D = "fixed" | "revolute" | "prismatic" | "spherical" | "rope" | "spring";
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:79](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L79)
+Defined in: [src/plugins/physics/runtime/backend.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L84)

@@ -4,4 +4,4 @@
 type CapsuleDirection = "x" | "y" | "z";
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L64)
+Defined in: [src/plugins/physics/runtime/Collider.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L65)

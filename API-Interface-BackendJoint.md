@@ -1,6 +1,6 @@
 # Interface: BackendJoint
 
-Defined in: [src/plugins/physics/runtime/backend.ts:226](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L226)
+Defined in: [src/plugins/physics/runtime/backend.ts:231](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L231)
 
 ## Methods
 
@@ -10,7 +10,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:226](https://github.com/doug
 configure(settings): void;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:227](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L227)
+Defined in: [src/plugins/physics/runtime/backend.ts:232](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L232)
 
 #### Parameters
 

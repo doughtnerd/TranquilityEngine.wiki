@@ -39,7 +39,7 @@ new CharacterController(): CharacterController;
 center: Vector3;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L19)
+Defined in: [src/plugins/physics/runtime/Collider.ts:20](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L20)
 
 Offset from the node's origin, in local units.
 
@@ -65,7 +65,7 @@ Defined in: [src/plugins/physics/runtime/CharacterController.ts:44](https://gith
 isTrigger: boolean = false;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L21)
+Defined in: [src/plugins/physics/runtime/Collider.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L22)
 
 Triggers report overlaps (onTriggerEnter/Exit) but don't collide.
 
@@ -81,7 +81,7 @@ Triggers report overlaps (onTriggerEnter/Exit) but don't collide.
 layer: string = "Default";
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L23)
+Defined in: [src/plugins/physics/runtime/Collider.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L24)
 
 Collision layer name from project settings.
 
@@ -109,7 +109,7 @@ How heavy it is when pushing bodies.
 material: PhysicsMaterial;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L24)
+Defined in: [src/plugins/physics/runtime/Collider.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L25)
 
 #### Inherited from
 

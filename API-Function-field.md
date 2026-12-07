@@ -7,7 +7,7 @@ function field(type, options?): {
 };
 ```
 
-Defined in: [src/engine/core/registry.ts:314](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L314)
+Defined in: [src/engine/core/registry.ts:315](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L315)
 
 Field decorator: declare a serializable field and its type (and, for netcode, how it replicates). On an auto-accessor
 (`@field(Number) accessor gap = 0`, ADR 0667) the field is the same to scenes, the inspector and scripts, and a write

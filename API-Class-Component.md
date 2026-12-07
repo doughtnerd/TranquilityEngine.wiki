@@ -51,6 +51,7 @@ GameBehaviors (ADR 0007, 0009). Instances are created by the engine
 - [`UIControlMapper`](API-Class-UIControlMapper)
 - [`UIView`](API-Class-UIView)
 - [`Environment`](API-Class-Environment)
+- [`LightProbeVolume`](API-Class-LightProbeVolume)
 - [`CompositeShadowCaster2D`](API-Class-CompositeShadowCaster2D)
 - [`Light2D`](API-Class-Light2D)
 - [`ShadowCaster2D`](API-Class-ShadowCaster2D)
@@ -71,6 +72,7 @@ GameBehaviors (ADR 0007, 0009). Instances are created by the engine
 - [`SkinnedMeshRenderer`](API-Class-SkinnedMeshRenderer)
 - [`TimelineDirector`](API-Class-TimelineDirector)
 - [`Ragdoll`](API-Class-Ragdoll)
+- [`Terrain`](API-Class-Terrain)
 
 ## Constructors
 

@@ -1,6 +1,6 @@
 # Class: MeshCollider
 
-Defined in: [src/plugins/physics/runtime/Collider.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L88)
+Defined in: [src/plugins/physics/runtime/Collider.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L89)
 
 A collider with a mesh's shape (ADR 0044, 0045): a model mesh (`asset:models/rock.obj`, or one
 mesh of it with `#name`) or a built-in mesh. Empty uses the node's MeshRenderer's mesh.
@@ -35,7 +35,7 @@ new MeshCollider(): MeshCollider;
 center: Vector3;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L19)
+Defined in: [src/plugins/physics/runtime/Collider.ts:20](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L20)
 
 Offset from the node's origin, in local units.
 
@@ -51,7 +51,7 @@ Offset from the node's origin, in local units.
 convex: boolean = false;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L90)
+Defined in: [src/plugins/physics/runtime/Collider.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L91)
 
 ***
 
@@ -61,7 +61,7 @@ Defined in: [src/plugins/physics/runtime/Collider.ts:90](https://github.com/doug
 isTrigger: boolean = false;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L21)
+Defined in: [src/plugins/physics/runtime/Collider.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L22)
 
 Triggers report overlaps (onTriggerEnter/Exit) but don't collide.
 
@@ -77,7 +77,7 @@ Triggers report overlaps (onTriggerEnter/Exit) but don't collide.
 layer: string = "Default";
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L23)
+Defined in: [src/plugins/physics/runtime/Collider.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L24)
 
 Collision layer name from project settings.
 
@@ -93,7 +93,7 @@ Collision layer name from project settings.
 material: PhysicsMaterial;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L24)
+Defined in: [src/plugins/physics/runtime/Collider.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L25)
 
 #### Inherited from
 
@@ -107,7 +107,7 @@ Defined in: [src/plugins/physics/runtime/Collider.ts:24](https://github.com/doug
 mesh: string = "";
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L89)
+Defined in: [src/plugins/physics/runtime/Collider.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L90)
 
 ## Accessors
 
@@ -119,7 +119,7 @@ Defined in: [src/plugins/physics/runtime/Collider.ts:89](https://github.com/doug
 get attachedRigidbody(): RigidBody | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L29)
+Defined in: [src/plugins/physics/runtime/Collider.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L30)
 
 The body this collider is attached to: the nearest active RigidBody on this node or an ancestor.
 

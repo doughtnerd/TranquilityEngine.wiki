@@ -1,6 +1,6 @@
 # Interface: BackendCharacter\<D\>
 
-Defined in: [src/plugins/physics/runtime/backend.ts:250](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L250)
+Defined in: [src/plugins/physics/runtime/backend.ts:255](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L255)
 
 A backend's character controller (capability `characterController`): computes how a collider can move, sliding along what it hits.
 
@@ -18,7 +18,7 @@ A backend's character controller (capability `characterController`): computes ho
 configure(settings): void;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:251](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L251)
+Defined in: [src/plugins/physics/runtime/backend.ts:256](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L256)
 
 #### Parameters
 
@@ -42,7 +42,7 @@ move(
 ): object;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:253](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L253)
+Defined in: [src/plugins/physics/runtime/backend.ts:258](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L258)
 
 How far `collider` can move along `motion` (not moving it), ignoring sensors. Pushes dynamic bodies when configured to.
 

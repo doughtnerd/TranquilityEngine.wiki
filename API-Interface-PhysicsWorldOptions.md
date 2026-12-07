@@ -1,6 +1,6 @@
 # Interface: PhysicsWorldOptions\<D\>
 
-Defined in: [src/plugins/physics/runtime/backend.ts:316](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L316)
+Defined in: [src/plugins/physics/runtime/backend.ts:321](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L321)
 
 ## Type Parameters
 
@@ -16,7 +16,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:316](https://github.com/doug
 readonly gravity: D["vec"];
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:317](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L317)
+Defined in: [src/plugins/physics/runtime/backend.ts:322](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L322)
 
 ## Methods
 
@@ -26,7 +26,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:317](https://github.com/doug
 warn(key, message): void;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:319](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L319)
+Defined in: [src/plugins/physics/runtime/backend.ts:324](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L324)
 
 Report a problem once per key (`[myco] …`).
 

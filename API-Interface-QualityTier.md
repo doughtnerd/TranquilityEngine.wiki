@@ -1,6 +1,6 @@
 # Interface: QualityTier
 
-Defined in: [src/engine/core/graphics.ts:123](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L123)
+Defined in: [src/engine/core/graphics.ts:138](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L138)
 
 One quality tier.
 
@@ -12,7 +12,7 @@ One quality tier.
 ambientOcclusion: AOQuality;
 ```
 
-Defined in: [src/engine/core/graphics.ts:153](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L153)
+Defined in: [src/engine/core/graphics.ts:168](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L168)
 
 The ambient occlusion quality allowed (needs `postProcessing`; "off" disallows it).
 
@@ -24,7 +24,7 @@ The ambient occlusion quality allowed (needs `postProcessing`; "off" disallows i
 anisotropy: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:143](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L143)
+Defined in: [src/engine/core/graphics.ts:158](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L158)
 
 Texture filtering at grazing angles: 1 (off) to 16, capped at what the GPU supports.
 
@@ -36,7 +36,19 @@ Texture filtering at grazing angles: 1 (off) to 16, capped at what the GPU suppo
 antialias: AntialiasMode;
 ```
 
-Defined in: [src/engine/core/graphics.ts:128](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L128)
+Defined in: [src/engine/core/graphics.ts:143](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L143)
+
+***
+
+### areaLights
+
+```ts
+areaLights: number;
+```
+
+Defined in: [src/engine/core/graphics.ts:215](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L215)
+
+The most area lights a camera draws, nearest first (ADR 0688; a whole number, 0–16).
 
 ***
 
@@ -46,7 +58,7 @@ Defined in: [src/engine/core/graphics.ts:128](https://github.com/doughtnerd/Tran
 bloom: boolean;
 ```
 
-Defined in: [src/engine/core/graphics.ts:151](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L151)
+Defined in: [src/engine/core/graphics.ts:166](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L166)
 
 Whether bloom may run (needs `postProcessing`; a camera's PostProcessing component must ask for it).
 
@@ -58,10 +70,22 @@ Whether bloom may run (needs `postProcessing`; a camera's PostProcessing compone
 cascadedLights: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:139](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L139)
+Defined in: [src/engine/core/graphics.ts:154](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L154)
 
 How many directional lights with shadows get cascaded shadow maps when `shadowCascades` is
 above 1 (a whole number, 1 to 4); further ones get a plain shadow map.
+
+***
+
+### contactShadows
+
+```ts
+contactShadows: boolean;
+```
+
+Defined in: [src/engine/core/graphics.ts:213](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L213)
+
+Whether lights with `contactShadows` get screen-space contact shadows (ADR 0688).
 
 ***
 
@@ -71,7 +95,7 @@ above 1 (a whole number, 1 to 4); further ones get a plain shadow map.
 depthOfField: boolean;
 ```
 
-Defined in: [src/engine/core/graphics.ts:155](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L155)
+Defined in: [src/engine/core/graphics.ts:170](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L170)
 
 Whether depth of field may run (needs `postProcessing`; a camera's PostProcessing component must ask for it).
 
@@ -83,7 +107,7 @@ Whether depth of field may run (needs `postProcessing`; a camera's PostProcessin
 halfResParticles: boolean;
 ```
 
-Defined in: [src/engine/core/graphics.ts:188](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L188)
+Defined in: [src/engine/core/graphics.ts:203](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L203)
 
 Whether particle outputs set to half resolution draw at half resolution (ADR 0673); off, they draw at full
 resolution like the rest.
@@ -96,7 +120,7 @@ resolution like the rest.
 lights2D: Lights2DQuality;
 ```
 
-Defined in: [src/engine/core/graphics.ts:161](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L161)
+Defined in: [src/engine/core/graphics.ts:176](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L176)
 
 2D lighting quality (ADR 0399): light texture scale, shadowed lights, soft shadows, normal maps, layer batches (`LIGHTS_2D_QUALITY`).
 
@@ -108,7 +132,7 @@ Defined in: [src/engine/core/graphics.ts:161](https://github.com/doughtnerd/Tran
 lodBias: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:168](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L168)
+Defined in: [src/engine/core/graphics.ts:183](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L183)
 
 Multiplies every `LODGroup`'s screen-relative height before its level is chosen (ADR 0542 §5; 0.1–5): above 1 keeps
 detail longer, below 1 drops it sooner.
@@ -121,7 +145,7 @@ detail longer, below 1 drops it sooner.
 lodCrossfade: boolean;
 ```
 
-Defined in: [src/engine/core/graphics.ts:177](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L177)
+Defined in: [src/engine/core/graphics.ts:192](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L192)
 
 Whether `LODGroup`s with `fade: "crossfade"` crossfade between levels (ADR 0542 §4); off, they switch at once.
 
@@ -133,9 +157,21 @@ Whether `LODGroup`s with `fade: "crossfade"` crossfade between levels (ADR 0542 
 lodFirstLevel: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:170](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L170)
+Defined in: [src/engine/core/graphics.ts:185](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L185)
 
 The most detailed LOD level this tier draws (ADR 0542 §5; a whole number, 0–7): 1 never draws LOD0.
+
+***
+
+### motionBlur
+
+```ts
+motionBlur: boolean;
+```
+
+Defined in: [src/engine/core/graphics.ts:205](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L205)
+
+Whether cameras' PostProcessing motion blur may run (ADR 0685; needs `postProcessing`).
 
 ***
 
@@ -145,7 +181,7 @@ The most detailed LOD level this tier draws (ADR 0542 §5; a whole number, 0–7
 name: string;
 ```
 
-Defined in: [src/engine/core/graphics.ts:125](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L125)
+Defined in: [src/engine/core/graphics.ts:140](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L140)
 
 Shown in menus and used to pick the tier (`Graphics.quality = "High"`). Unique.
 
@@ -157,7 +193,7 @@ Shown in menus and used to pick the tier (`Graphics.quality = "High"`). Unique.
 occluderBudget: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:181](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L181)
+Defined in: [src/engine/core/graphics.ts:196](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L196)
 
 Occluder triangles rasterised per view (ADR 0543 §5; a whole number, 0–200000).
 
@@ -169,7 +205,7 @@ Occluder triangles rasterised per view (ADR 0543 §5; a whole number, 0–200000
 occlusionBuffer: OcclusionBufferQuality;
 ```
 
-Defined in: [src/engine/core/graphics.ts:179](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L179)
+Defined in: [src/engine/core/graphics.ts:194](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L194)
 
 The occlusion culling depth buffer (ADR 0543 §5): off, low (256×128) or high (320×180).
 
@@ -181,7 +217,7 @@ The occlusion culling depth buffer (ADR 0543 §5): off, low (256×128) or high (
 occlusionViews: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:183](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L183)
+Defined in: [src/engine/core/graphics.ts:198](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L198)
 
 How many views per frame run occlusion culling (ADR 0543 §4; a whole number, 0–8): 1 is the main camera.
 
@@ -193,7 +229,7 @@ How many views per frame run occlusion culling (ADR 0543 §4; a whole number, 0�
 particles: ParticleQuality;
 ```
 
-Defined in: [src/engine/core/graphics.ts:159](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L159)
+Defined in: [src/engine/core/graphics.ts:174](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L174)
 
 Particle budget (ADR 0057): scales every ParticleSystem's emission rates and bursts by `PARTICLE_SCALE` (not its particle limit).
 
@@ -205,7 +241,7 @@ Particle budget (ADR 0057): scales every ParticleSystem's emission rates and bur
 postProcessing: boolean;
 ```
 
-Defined in: [src/engine/core/graphics.ts:149](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L149)
+Defined in: [src/engine/core/graphics.ts:164](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L164)
 
 Whether post-processing runs at all (ADR 0051). An effect runs only when a camera's
 PostProcessing component asks for it and the tier allows it; `false` turns every effect off.
@@ -218,7 +254,7 @@ PostProcessing component asks for it and the tier allows it; `false` turns every
 reflectionProbes: ProbeQualityName;
 ```
 
-Defined in: [src/engine/core/graphics.ts:157](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L157)
+Defined in: [src/engine/core/graphics.ts:172](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L172)
 
 Reflection probe capture resolution (ADR 0054): "off" ignores probes; low/medium/high capture 128/256/512 px per face.
 
@@ -230,7 +266,7 @@ Reflection probe capture resolution (ADR 0054): "off" ignores probes; low/medium
 renderScale: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:127](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L127)
+Defined in: [src/engine/core/graphics.ts:142](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L142)
 
 Rendering resolution as a share of the screen's (0.25–2); the screen's pixel ratio is capped at 2 first.
 
@@ -242,7 +278,7 @@ Rendering resolution as a share of the screen's (0.25–2); the screen's pixel r
 shaderLevel: ShaderLevel;
 ```
 
-Defined in: [src/engine/core/graphics.ts:144](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L144)
+Defined in: [src/engine/core/graphics.ts:159](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L159)
 
 ***
 
@@ -252,7 +288,7 @@ Defined in: [src/engine/core/graphics.ts:144](https://github.com/doughtnerd/Tran
 shadowCascades: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:134](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L134)
+Defined in: [src/engine/core/graphics.ts:149](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L149)
 
 Cascaded shadow maps (ADR 0053), 1 to 4 (a whole number). Above 1, the first directional
 light with shadows is drawn with cascaded shadow maps following the main camera; 1 is off.
@@ -265,7 +301,7 @@ light with shadows is drawn with cascaded shadow maps following the main camera;
 shadowDistance: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:141](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L141)
+Defined in: [src/engine/core/graphics.ts:156](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L156)
 
 How far the shadow cascades reach from the camera, in metres (10–1000).
 
@@ -277,7 +313,67 @@ How far the shadow cascades reach from the camera, in metres (10–1000).
 shadows: ShadowQuality;
 ```
 
-Defined in: [src/engine/core/graphics.ts:129](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L129)
+Defined in: [src/engine/core/graphics.ts:144](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L144)
+
+***
+
+### softShadows
+
+```ts
+softShadows: boolean;
+```
+
+Defined in: [src/engine/core/graphics.ts:211](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L211)
+
+Whether lights with `shadowQuality: "pcss"` get contact-hardening soft shadows (ADR 0688); off, they use PCF.
+
+***
+
+### ssgi
+
+```ts
+ssgi: ScreenEffectQuality;
+```
+
+Defined in: [src/engine/core/graphics.ts:209](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L209)
+
+Screen-space global illumination (ADR 0687; needs `postProcessing`): off, or low (quarter-res, 1 ray), medium (half-res, 1 ray), high (half-res, 2 rays).
+
+***
+
+### ssr
+
+```ts
+ssr: ScreenEffectQuality;
+```
+
+Defined in: [src/engine/core/graphics.ts:207](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L207)
+
+Screen-space reflections (ADR 0687; needs `postProcessing`): off, or low (half-res, 32 steps), medium (half-res, 64), high (full-res, 128).
+
+***
+
+### terrainDetail
+
+```ts
+terrainDetail: TerrainDetail;
+```
+
+Defined in: [src/engine/core/graphics.ts:219](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L219)
+
+Terrain detail (ADR 0689): a terrain patch splits past 8 (low), 4 (medium) or 2 (high) pixels of error.
+
+***
+
+### volumetricClouds
+
+```ts
+volumetricClouds: VolumetricCloudQuality;
+```
+
+Defined in: [src/engine/core/graphics.ts:217](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L217)
+
+Volumetric clouds (ADR 0689): off draws volumetric cloud layers flat; low/medium/high march 48/64/96 steps.
 
 ***
 
@@ -287,7 +383,7 @@ Defined in: [src/engine/core/graphics.ts:129](https://github.com/doughtnerd/Tran
 volumetricFog: VolumetricFogQuality;
 ```
 
-Defined in: [src/engine/core/graphics.ts:175](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L175)
+Defined in: [src/engine/core/graphics.ts:190](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L190)
 
 Volumetric fog (ADR 0675): off, or the froxel grid a Fog with `volumetric` lights its fog in (`VOLUMETRIC_FOG_GRID`:
 low 96×54×32, medium 128×72×48, high 160×90×64).
@@ -300,6 +396,6 @@ low 96×54×32, medium 128×72×48, high 160×90×64).
 water: WaterQuality;
 ```
 
-Defined in: [src/engine/core/graphics.ts:163](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L163)
+Defined in: [src/engine/core/graphics.ts:178](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L178)
 
 Water interaction quality (ADR 0663 §4): the wake field's size, disturbers, contact foam and wall impact points (`WATER_QUALITY`).

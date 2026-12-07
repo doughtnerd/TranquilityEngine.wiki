@@ -4,4 +4,4 @@
 type ShadowCaster2DShape = "auto" | "collider" | "sprite" | "custom";
 ```
 
-Defined in: [src/engine/render/components.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L119)
+Defined in: [src/engine/render/components.ts:122](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L122)

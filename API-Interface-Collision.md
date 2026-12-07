@@ -1,6 +1,6 @@
 # Interface: Collision
 
-Defined in: [src/plugins/physics/runtime/Collider.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L98)
+Defined in: [src/plugins/physics/runtime/Collider.ts:115](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L115)
 
 Passed to onCollisionEnter/Exit in a 3D physics World.
 
@@ -12,7 +12,7 @@ Passed to onCollisionEnter/Exit in a 3D physics World.
 readonly collider: Collider;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L100)
+Defined in: [src/plugins/physics/runtime/Collider.ts:117](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L117)
 
 The other collider.
 
@@ -24,7 +24,7 @@ The other collider.
 readonly gameObject: GameObject;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider.ts:104](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L104)
+Defined in: [src/plugins/physics/runtime/Collider.ts:121](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L121)
 
 The other collider's owner node.
 
@@ -36,7 +36,7 @@ The other collider's owner node.
 readonly otherCollider: Collider;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider.ts:102](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L102)
+Defined in: [src/plugins/physics/runtime/Collider.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L119)
 
 This side's collider.
 
@@ -48,4 +48,4 @@ This side's collider.
 readonly rigidbody: RigidBody | null;
 ```
 
-Defined in: [src/plugins/physics/runtime/Collider.ts:105](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L105)
+Defined in: [src/plugins/physics/runtime/Collider.ts:122](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Collider.ts#L122)

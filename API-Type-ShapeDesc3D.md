@@ -21,6 +21,14 @@ type ShapeDesc3D =
   kind: "mesh";
   label?: string;
   vertices: Float32Array;
+}
+  | {
+  columns: number;
+  heights: Float32Array;
+  kind: "heightfield";
+  rows: number;
+  sizeX: number;
+  sizeZ: number;
 };
 ```
 
@@ -79,3 +87,21 @@ Along y; `halfHeight` is the straight part's.
 ```
 
 Triangles (`indices` into `vertices`, xyz triples). `convex` wraps them in their hull, falling back to the triangles (with a warning) when flat.
+
+***
+
+### Type Literal
+
+```ts
+{
+  columns: number;
+  heights: Float32Array;
+  kind: "heightfield";
+  rows: number;
+  sizeX: number;
+  sizeZ: number;
+}
+```
+
+A grid of heights (ADR 0689 §2) centred on the collider's origin, `sizeX` by `sizeZ`: sample (c, r) at
+x = (c / (columns − 1) − ½) · sizeX, z = (r / (rows − 1) − ½) · sizeZ, height `heights[r · columns + c]`.

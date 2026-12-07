@@ -1,6 +1,6 @@
 # Interface: BackendCollider\<D\>
 
-Defined in: [src/plugins/physics/runtime/backend.ts:194](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L194)
+Defined in: [src/plugins/physics/runtime/backend.ts:199](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L199)
 
 ## Type Parameters
 
@@ -16,7 +16,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:194](https://github.com/doug
 readonly id: number;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:196](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L196)
+Defined in: [src/plugins/physics/runtime/backend.ts:201](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L201)
 
 Unique in its backend world: events and queries name colliders by it.
 
@@ -28,7 +28,7 @@ Unique in its backend world: events and queries name colliders by it.
 setEnabled(on): void;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:197](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L197)
+Defined in: [src/plugins/physics/runtime/backend.ts:202](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L202)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [src/plugins/physics/runtime/backend.ts:197](https://github.com/doug
 setLocalPose(pose): void;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:199](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L199)
+Defined in: [src/plugins/physics/runtime/backend.ts:204](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L204)
 
 Relative to its parent body.
 
@@ -70,7 +70,7 @@ Relative to its parent body.
 setPose(pose): void;
 ```
 
-Defined in: [src/plugins/physics/runtime/backend.ts:201](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L201)
+Defined in: [src/plugins/physics/runtime/backend.ts:206](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/backend.ts#L206)
 
 In world space (a collider without a body).
 
