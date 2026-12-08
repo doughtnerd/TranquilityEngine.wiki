@@ -52,6 +52,7 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [InputSystemGroup](API-Class-InputSystemGroup)
 - [Joint](API-Class-Joint)
 - [Joint2D](API-Class-Joint2D)
+- [LayerMask](API-Class-LayerMask)
 - [Light](API-Class-Light)
 - [Light2D](API-Class-Light2D)
 - [LightProbeVolume](API-Class-LightProbeVolume)

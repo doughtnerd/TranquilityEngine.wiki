@@ -95,6 +95,19 @@ holds (ADR 0131). The editor offers only those. Only guides the editor.
 
 ***
 
+### layerMask?
+
+```ts
+layerMask?: boolean;
+```
+
+Defined in: [src/engine/core/registry.ts:174](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L174)
+
+For a `Number` field: it holds a layer mask (ADR 0696), bit `n` for layer `n`, -1 for Everything, as
+`Camera.cullingMask` does. The Inspector shows a dropdown of the project's layers with a checkbox each. Editor-only.
+
+***
+
 ### predicted?
 
 ```ts

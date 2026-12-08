@@ -1,6 +1,6 @@
 # Class: ReflectionProbe
 
-Defined in: [src/engine/render/components.ts:541](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L541)
+Defined in: [src/engine/render/components.ts:549](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L549)
 
 Captures the scene around its node into a local environment map (ADR 0054). Lit and physical
 meshes whose bounds centre lies inside the probe's box reflect it instead of the global
@@ -34,7 +34,7 @@ new ReflectionProbe(): ReflectionProbe;
 bakedMap: string = "";
 ```
 
-Defined in: [src/engine/render/components.ts:562](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L562)
+Defined in: [src/engine/render/components.ts:571](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L571)
 
 A capture baked in the editor (a prefiltered `.env` cube map), used when `refresh` is `baked`.
 
@@ -46,7 +46,7 @@ A capture baked in the editor (a prefiltered `.env` cube map), used when `refres
 blendDistance: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:560](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L560)
+Defined in: [src/engine/render/components.ts:569](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L569)
 
 Where meshes start blending towards this probe from a neighbour, in metres inside its box's
 faces (ADR 0110). 0: no blending, the probe takes over at its box's edge.
@@ -59,7 +59,7 @@ faces (ADR 0110). 0: no blending, the probe takes over at its box's edge.
 boxProjection: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:555](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L555)
+Defined in: [src/engine/render/components.ts:564](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L564)
 
 Box projection (ADR 0110): reflections are corrected as if the surroundings were the probe's box,
 so they line up with a room's walls near them. For rooms and interiors; off suits open spaces.
@@ -72,7 +72,7 @@ so they line up with a room's walls near them. For rooms and interiors; off suit
 intensity: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:545](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L545)
+Defined in: [src/engine/render/components.ts:553](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L553)
 
 Strength of the reflections.
 
@@ -84,10 +84,11 @@ Strength of the reflections.
 refresh: ProbeRefresh = "onLoad";
 ```
 
-Defined in: [src/engine/render/components.ts:550](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L550)
+Defined in: [src/engine/render/components.ts:559](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L559)
 
 `onLoad` captures once after the scene loads; `everyFrame` recaptures continuously; `baked` uses
-`bakedMap`, captured ahead of time in the editor (ADR 0110), and captures on load without one.
+`bakedMap`, captured ahead of time in the editor (ADR 0110), and captures on load without one. Bake probes in
+static scenery (ADR 0697): a baked probe never captures, on load or when the quality tier changes.
 
 ***
 
@@ -97,7 +98,7 @@ Defined in: [src/engine/render/components.ts:550](https://github.com/doughtnerd/
 size: Vector3;
 ```
 
-Defined in: [src/engine/render/components.ts:543](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L543)
+Defined in: [src/engine/render/components.ts:551](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L551)
 
 The box of influence in metres, centred on the node.
 
@@ -305,7 +306,7 @@ Throws for a World no Engine owns.
 capture(): void;
 ```
 
-Defined in: [src/engine/render/components.ts:568](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L568)
+Defined in: [src/engine/render/components.ts:577](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L577)
 
 Recapture the surroundings on the next frame, e.g. after the scene around the probe changed.
 

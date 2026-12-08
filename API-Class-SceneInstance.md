@@ -1,6 +1,6 @@
 # Class: SceneInstance
 
-Defined in: [src/engine/scene/SceneLoader.ts:176](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L176)
+Defined in: [src/engine/scene/SceneLoader.ts:181](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L181)
 
 Marks a scene node: a node created from a scene file, holding that file's top-level nodes.
 Loaded scenes sit under the World root; sub-scenes sit inside other scenes (ADR 0016).
@@ -33,7 +33,7 @@ new SceneInstance(): SceneInstance;
 source: string = "";
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:177](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L177)
+Defined in: [src/engine/scene/SceneLoader.ts:182](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L182)
 
 ## Accessors
 

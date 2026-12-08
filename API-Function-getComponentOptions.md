@@ -4,7 +4,7 @@
 function getComponentOptions(type): ComponentOptions;
 ```
 
-Defined in: [src/engine/core/registry.ts:207](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L207)
+Defined in: [src/engine/core/registry.ts:212](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L212)
 
 The options a component class was registered with.
 

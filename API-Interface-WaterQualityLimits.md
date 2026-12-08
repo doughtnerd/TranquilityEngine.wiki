@@ -1,6 +1,6 @@
 # Interface: WaterQualityLimits
 
-Defined in: [src/engine/core/graphics.ts:111](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L111)
+Defined in: [src/engine/core/graphics.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L119)
 
 What each water quality allows (ADR 0663's table).
 
@@ -12,7 +12,7 @@ What each water quality allows (ADR 0663's table).
 contactFoam: boolean;
 ```
 
-Defined in: [src/engine/core/graphics.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L119)
+Defined in: [src/engine/core/graphics.ts:127](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L127)
 
 Foam where the scene depth meets the water (things not in the shore map).
 
@@ -24,7 +24,7 @@ Foam where the scene depth meets the water (things not in the shore map).
 disturbers: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:117](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L117)
+Defined in: [src/engine/core/graphics.ts:125](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L125)
 
 Disturbance footprints stamped into the field a frame (the nearest to the camera's focus).
 
@@ -36,7 +36,7 @@ Disturbance footprints stamped into the field a frame (the nearest to the camera
 farWakes: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:123](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L123)
+Defined in: [src/engine/core/graphics.ts:131](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L131)
 
 Most wakes drawn as trails beyond the field (ADR 0459's far LOD; 0: none), the nearest to the camera's focus.
 
@@ -48,7 +48,7 @@ Most wakes drawn as trails beyond the field (ADR 0459's far LOD; 0: none), the n
 fieldResolution: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:113](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L113)
+Defined in: [src/engine/core/graphics.ts:121](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L121)
 
 The wake field's cells per side.
 
@@ -60,7 +60,7 @@ The wake field's cells per side.
 fieldSize: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:115](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L115)
+Defined in: [src/engine/core/graphics.ts:123](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L123)
 
 The wake field's side, in metres.
 
@@ -72,6 +72,6 @@ The wake field's side, in metres.
 wallImpactPoints: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:121](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L121)
+Defined in: [src/engine/core/graphics.ts:129](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L129)
 
 Wall impact points checked for spray a frame (round-robin).

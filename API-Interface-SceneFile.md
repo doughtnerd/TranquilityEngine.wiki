@@ -1,6 +1,6 @@
 # Interface: SceneFile
 
-Defined in: [src/engine/scene/SceneLoader.ts:99](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L99)
+Defined in: [src/engine/scene/SceneLoader.ts:104](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L104)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:99](https://github.com/doughtnerd/T
 format: string;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L100)
+Defined in: [src/engine/scene/SceneLoader.ts:105](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L105)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:100](https://github.com/doughtnerd/
 nodes: NodeEntry[];
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:106](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L106)
+Defined in: [src/engine/scene/SceneLoader.ts:111](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L111)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/engine/scene/SceneLoader.ts:106](https://github.com/doughtnerd/
 settings?: object;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:105](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L105)
+Defined in: [src/engine/scene/SceneLoader.ts:110](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L110)
 
 `preload` (ADR 0080): prefab and material files to warm up with the scene, for paths scripts compute at runtime.
 `lightmapping` (ADR 0690 §5): the lightmap bake's settings, read leniently by `render/lightmaps/settings.ts`.

@@ -4,4 +4,4 @@
 type Light2DType = "global" | "point" | "freeform" | "sprite";
 ```
 
-Defined in: [src/engine/render/components.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L45)
+Defined in: [src/engine/render/components.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L46)
