@@ -4,4 +4,4 @@
 type FogMode = "linear" | "exponential" | "none";
 ```
 
-Defined in: [src/engine/render/components.ts:506](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L506)
+Defined in: [src/engine/render/components.ts:516](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L516)

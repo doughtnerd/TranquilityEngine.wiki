@@ -481,6 +481,7 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [ExposureMode](API-Type-ExposureMode)
 - [FieldChoices](API-Type-FieldChoices)
 - [FieldType](API-Type-FieldType)
+- [FogColorMode](API-Type-FogColorMode)
 - [FogMode](API-Type-FogMode)
 - [ForceMode](API-Type-ForceMode)
 - [GridSpec](API-Type-GridSpec)
