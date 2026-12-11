@@ -1,6 +1,6 @@
 # Class: Animator
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L40)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L43)
 
 Base class for everything attached to a node: built-in engine components and user
 GameBehaviors (ADR 0007, 0009). Instances are created by the engine
@@ -34,7 +34,7 @@ new Animator(): Animator;
 cullingMode: AnimatorCullingMode = "always";
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L72)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L75)
 
 What it does while no camera sees it: keep animating, freeze the pose while playheads advance, or keep only root motion.
 
@@ -46,7 +46,7 @@ What it does while no camera sees it: keep animating, freeze the pose while play
 defaultClip: string = "";
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L51)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L54)
 
 A clip the implicit graph plays on start when there is no `graph` (Unity's legacy Animation, Godot's autoplay). Empty:
 nothing plays until code calls `play`.
@@ -59,7 +59,7 @@ nothing plays until code calls `play`.
 graph: string = "";
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L45)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L48)
 
 The animation graph (`*.animgraph.json`). Empty: an implicit single-layer graph that `play` and `crossfade` drive.
 
@@ -71,7 +71,7 @@ The animation graph (`*.animgraph.json`). Empty: an implicit single-layer graph 
 ikTargetNodes: (GameObject | null)[] = [];
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:106](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L106)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L109)
 
 The node each of `ikTargets` follows (its world transform, every frame).
 
@@ -83,7 +83,7 @@ The node each of `ikTargets` follows (its world transform, every frame).
 ikTargets: string[] = [];
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L103)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:106](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L106)
 
 IK goals of the graph's rig stack bound to nodes, by goal name; `ikTargetNodes[i]` is goal `ikTargets[i]`'s target.
 
@@ -95,7 +95,7 @@ IK goals of the graph's rig stack bound to nodes, by goal name; `ikTargetNodes[i
 linkedGraphNodes: string[] = [];
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L54)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L57)
 
 Linked-graph nodes to run another graph in, by node name; `linkedGraphs[i]` replaces node `linkedGraphNodes[i]`'s default.
 
@@ -107,7 +107,7 @@ Linked-graph nodes to run another graph in, by node name; `linkedGraphs[i]` repl
 linkedGraphs: string[] = [];
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L57)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:60](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L60)
 
 The graph each of `linkedGraphNodes` runs (`*.animgraph.json`); an empty entry keeps the node's default.
 
@@ -119,7 +119,7 @@ The graph each of `linkedGraphNodes` runs (`*.animgraph.json`); an empty entry k
 lodEvery2: number = 20;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L88)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L91)
 
 Past this distance (metres), or below this screen-height share, the pose updates every 2nd frame, interpolated between.
 
@@ -131,7 +131,7 @@ Past this distance (metres), or below this screen-height share, the pose updates
 lodEvery4: number = 40;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L91)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:94](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L94)
 
 Past this distance, or below this screen-height share, the pose updates every 4th frame.
 
@@ -143,7 +143,7 @@ Past this distance, or below this screen-height share, the pose updates every 4t
 lodMetric: AnimatorLodMetric = "off";
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:85](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L85)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L88)
 
 What update-rate LOD measures: nothing (every frame), distance to the camera, the share of the screen's height, or
 the enclosing `LODGroup`'s level for the main camera (ADR 0542 §6: level 0 updates every frame, level 1 every 2nd,
@@ -157,7 +157,7 @@ level 2 and below every 4th; a group culled by LOD counts as not visible for `cu
 lodSearchMultiplier: number = 2;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:97](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L97)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L100)
 
 At each slower LOD rate, motion-matching searches run this many times less often.
 
@@ -169,7 +169,7 @@ At each slower LOD rate, motion-matching searches run this many times less often
 parameters: Record<string, number | boolean | number[]> = {};
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L63)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L66)
 
 Starting values of graph parameters, by name, overriding the graph asset's defaults: numbers, booleans, and number
 arrays for `vec2`, `vec3` and `quat` (`node` parameters start empty). Edited in the Animator's Inspector section.
@@ -182,7 +182,7 @@ arrays for `vec2`, `vec3` and `quat` (`node` parameters start empty). Edited in 
 rigCullDistance: number = 0;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:94](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L94)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:97](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L97)
 
 Past this distance (metres) the rig stack and spring bones switch off; 0 keeps them on.
 
@@ -194,7 +194,7 @@ Past this distance (metres) the rig stack and spring bones switch off; 0 keeps t
 rootMotion: AnimatorRootMotion = "none";
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L75)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L78)
 
 Where root motion goes. `characterController` and `rigidBody` need the physics plugin; every mode fills the `RootMotion` buffer.
 
@@ -206,7 +206,7 @@ Where root motion goes. `characterController` and `rigidBody` need the physics p
 updateMode: AnimatorUpdateMode = "normal";
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L69)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L72)
 
 How its time advances: the World's scaled time, unscaled time, or fixed steps before physics (physics-driven and predicted characters).
 
@@ -324,7 +324,7 @@ The node this component is on.
 get onFinished(): Promise<AnimationPlayResult>;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:213](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L213)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:216](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L216)
 
 The latest play's promise: it resolves when that play ends, by finishing, interruption or `stop`.
 
@@ -432,7 +432,7 @@ Throws for a World no Engine owns.
 bone(name): AnimatorBone;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:208](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L208)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:211](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L211)
 
 A bone of the skeleton, to read this frame's pose and override it from `lateUpdate()`: `anim.bone("Head").localRotation = q`.
 
@@ -454,7 +454,7 @@ A bone of the skeleton, to read this frame's pose and override it from `lateUpda
 compute(name, fn): void;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:193](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L193)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:196](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L196)
 
 Fill a parameter from `fn` once per frame, before evaluation (computed parameters, ADR 0372): transitions read it like
 any other parameter, the debugger shows it and takes record it. Null stops it.
@@ -486,7 +486,7 @@ crossfade(
 ): Promise<AnimationPlayResult>;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:165](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L165)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:168](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L168)
 
 Fade from what is playing to `clip` over `duration` seconds (`play` with a fade, plus an avatar mask).
 
@@ -502,7 +502,7 @@ Fade from what is playing to `clip` over `duration` seconds (`play` with a fade,
 
 ##### options?
 
-[`AnimatorCrossfadeOptions`](API-Interface-AnimatorCrossfadeOptions) = `{}`
+[`AnimatorCrossfadeOptions`](API-Interface-AnimatorCrossfadeOptions) = `NO_OPTIONS`
 
 #### Returns
 
@@ -516,7 +516,7 @@ Fade from what is playing to `clip` over `duration` seconds (`play` with a fade,
 ik(name): AnimatorIKTarget;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:198](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L198)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:201](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L201)
 
 An IK goal of the graph's rig stack, by name, to aim from code: `anim.ik("LeftHand").target(grip, { weight: 1 })`.
 
@@ -571,7 +571,7 @@ World throws.
 jump(state, options?): void;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:150](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L150)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:153](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L153)
 
 Cut straight to `state`, with no path and no blend (inertialized).
 
@@ -583,7 +583,7 @@ Cut straight to `state`, with no path and no blend (inertialized).
 
 ##### options?
 
-[`AnimatorJumpOptions`](API-Interface-AnimatorJumpOptions) = `{}`
+[`AnimatorJumpOptions`](API-Interface-AnimatorJumpOptions) = `NO_OPTIONS`
 
 #### Returns
 
@@ -597,7 +597,7 @@ Cut straight to `state`, with no path and no blend (inertialized).
 layerWeight(layer, weight): void;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:180](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L180)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:183](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L183)
 
 Set a layer's weight, 0–1.
 
@@ -623,7 +623,7 @@ Set a layer's weight, 0–1.
 link(node, linked): void;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:175](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L175)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:178](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L178)
 
 Run `linked` (`*.animgraph.json`) in the linked-graph node `node` (weapon layers); null puts back the node's default.
 
@@ -649,7 +649,7 @@ Run `linked` (`*.animgraph.json`) in the linked-graph node `node` (weapon layers
 play(clip, options?): Promise<AnimationPlayResult>;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:160](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L160)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:163](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L163)
 
 Play a clip: in a graph slot as a one-shot over the graph (`{ slot: "UpperBody" }`), or, on an Animator without a
 graph, on a layer of the implicit graph. `clip` is a clip asset (`asset:anims/slash.anim.json`, `asset:hero.glb#Anim/Run`)
@@ -664,7 +664,7 @@ took over) or `stopped`.
 
 ##### options?
 
-[`AnimatorPlayOptions`](API-Interface-AnimatorPlayOptions) = `{}`
+[`AnimatorPlayOptions`](API-Interface-AnimatorPlayOptions) = `NO_OPTIONS`
 
 #### Returns
 
@@ -678,7 +678,7 @@ took over) or `stopped`.
 request(name, options?): void;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:136](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L136)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:139](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L139)
 
 Ask for a transition that reads `name` (no triggers, ADR 0372): the request stays open for `within` seconds (default
 0.25), is consumed by the first transition that reads it, and otherwise expires, so it never fires late.
@@ -691,7 +691,7 @@ Ask for a transition that reads `name` (no triggers, ADR 0372): the request stay
 
 ##### options?
 
-[`AnimatorRequestOptions`](API-Interface-AnimatorRequestOptions) = `{}`
+[`AnimatorRequestOptions`](API-Interface-AnimatorRequestOptions) = `NO_OPTIONS`
 
 #### Returns
 
@@ -705,7 +705,7 @@ Ask for a transition that reads `name` (no triggers, ADR 0372): the request stay
 set(name, value): void;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:128](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L128)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:131](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L131)
 
 Set a graph parameter. The value must match the parameter's kind (float, int, bool, vec2, vec3, quat or node).
 
@@ -731,7 +731,7 @@ Set a graph parameter. The value must match the parameter's kind (float, int, bo
 state(layer?): AnimatorStateInfo;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:185](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L185)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:188](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L188)
 
 The active state of a layer (default 0), as of the last evaluation.
 
@@ -753,7 +753,7 @@ The active state of a layer (default 0), as of the last evaluation.
 stop(options?): void;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:170](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L170)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:173](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L173)
 
 Stop plays: on one layer, in one slot, or (with neither) all of them; their promises resolve with `stopped`.
 
@@ -761,7 +761,7 @@ Stop plays: on one layer, in one slot, or (with neither) all of them; their prom
 
 ##### options?
 
-[`AnimatorStopOptions`](API-Interface-AnimatorStopOptions) = `{}`
+[`AnimatorStopOptions`](API-Interface-AnimatorStopOptions) = `NO_OPTIONS`
 
 #### Returns
 
@@ -775,7 +775,7 @@ Stop plays: on one layer, in one slot, or (with neither) all of them; their prom
 travel(state, options?): Promise<AnimatorTravelResult>;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:145](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L145)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:148](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L148)
 
 Go to `state` by the shortest path through the layer's state machine (Godot's `travel`), using each hop's timing and
 blend. The promise resolves when the machine gets there (`arrived`), when no path leads there (`unreachable`, with a
@@ -789,7 +789,7 @@ warning), or when another travel or jump comes first (`interrupted`).
 
 ##### options?
 
-[`AnimatorTravelOptions`](API-Interface-AnimatorTravelOptions) = `{}`
+[`AnimatorTravelOptions`](API-Interface-AnimatorTravelOptions) = `NO_OPTIONS`
 
 #### Returns
 
@@ -803,7 +803,7 @@ warning), or when another travel or jump comes first (`interrupted`).
 warp(window, target): void;
 ```
 
-Defined in: [src/plugins/animation/runtime/components/Animator.ts:203](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L203)
+Defined in: [src/plugins/animation/runtime/components/Animator.ts:206](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/animation/runtime/components/Animator.ts#L206)
 
 Where the motion-warp window `window` (a cue marker range of the playing clip) should land; null clears it.
 
