@@ -113,6 +113,20 @@ The radius of the sphere in metres, before the node's scale.
 
 ***
 
+### volumetricOnly
+
+```ts
+volumetricOnly: boolean = false;
+```
+
+Defined in: [src/engine/render/components.ts:555](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L555)
+
+Only in volumetric fog (ADR 0712), as HDRP's Local Volumetric Fog: left out where fog is analytic (tiers without
+volumetric fog, a Fog without `volumetric`). For fog that only reads right lit and shadowed, such as light shafts
+or a room's haze: analytic fog isn't shadowed, so indoors it filled the room with the sky's light.
+
+***
+
 ### wind
 
 ```ts
