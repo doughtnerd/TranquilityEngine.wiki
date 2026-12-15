@@ -158,6 +158,7 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [WaterDisturber](API-Class-WaterDisturber)
 - [WaterSurface](API-Class-WaterSurface)
 - [WaterWake](API-Class-WaterWake)
+- [WindZone](API-Class-WindZone)
 - [WorldUnloadedError](API-Class-WorldUnloadedError)
 
 ## Interfaces

@@ -40,7 +40,7 @@ new WaterSurface(): WaterSurface;
 contactFoam: number = 0.4;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:102](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L102)
+Defined in: [src/engine/render/water/WaterSurface.ts:108](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L108)
 
 Foam where things not in the shore map (hulls, moving bodies) meet the water, within this many metres of the
 scene's depth (ADR 0663 §2; 0: none). Medium and high water quality only.
@@ -114,7 +114,7 @@ Defined in: [src/engine/render/water/WaterSurface.ts:65](https://github.com/doug
 impactEffect: string = "";
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:106](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L106)
+Defined in: [src/engine/render/water/WaterSurface.ts:112](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L112)
 
 The particle effect played where waves strike a wall or a hull (ADR 0663 §3); empty: the engine's own spray.
 
@@ -212,7 +212,7 @@ Colour at grazing angles and on crests.
 shoreFoam: number = 1.5;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:97](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L97)
+Defined in: [src/engine/render/water/WaterSurface.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L103)
 
 Foam along the shore line, out to this many metres from it (ADR 0663 §2; 0: none). Needs `depthMap`.
 
@@ -248,9 +248,23 @@ Side of the square grid, in the node's local units.
 splashEffect: string = "";
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:104](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L104)
+Defined in: [src/engine/render/water/WaterSurface.ts:110](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L110)
 
 The particle effect played where something falls into the water (ADR 0663 §3); empty: the engine's own splash.
+
+***
+
+### waveMaskDepth
+
+```ts
+waveMaskDepth: number = WAVE_MASK_DEPTH;
+```
+
+Defined in: [src/engine/render/water/WaterSurface.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L101)
+
+Depth (m) over which the waves fade out to nothing at the shore line (ADR 0755), like Unreal's water "wave
+attenuation" depth. With `depthMap`, the waves near shore are capped at breaking as a whole and fade over the last
+this many metres, so troughs never dip below the sand and crests don't run through it. 0: no fade (the cap only).
 
 ***
 
@@ -513,7 +527,7 @@ World throws.
 sample(x, z): WaterSample;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:144](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L144)
+Defined in: [src/engine/render/water/WaterSurface.ts:151](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L151)
 
 The surface's height and normal at world (x, z), at the water clock's current time: the same
 waves, `waveScale` and time the renderer draws, with the waves' sideways motion undone. The

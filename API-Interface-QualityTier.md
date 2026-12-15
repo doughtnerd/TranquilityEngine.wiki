@@ -101,6 +101,31 @@ Whether depth of field may run (needs `postProcessing`; a camera's PostProcessin
 
 ***
 
+### detailDensity
+
+```ts
+detailDensity: number;
+```
+
+Defined in: [src/engine/core/graphics.ts:258](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L258)
+
+Terrain details (ADR 0761 §6; 0–1): the share of a detail's grass and plants drawn, thinned with distance. Low 0.25,
+Medium 0.5, High and Ultra 1.
+
+***
+
+### detailDistance
+
+```ts
+detailDistance: number;
+```
+
+Defined in: [src/engine/core/graphics.ts:260](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L260)
+
+Scales every terrain detail's draw distance (ADR 0761 §6; 0.1–4). Low 0.5, Medium 0.75, High 1, Ultra 1.25.
+
+***
+
 ### hairQuality
 
 ```ts

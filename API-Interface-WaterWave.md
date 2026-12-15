@@ -1,6 +1,6 @@
 # Interface: WaterWave
 
-Defined in: [src/engine/render/water/gerstner.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/gerstner.ts#L25)
+Defined in: [src/engine/render/water/gerstner.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/gerstner.ts#L27)
 
 One wave of a water surface.
 
@@ -12,7 +12,7 @@ One wave of a water surface.
 direction: number;
 ```
 
-Defined in: [src/engine/render/water/gerstner.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/gerstner.ts#L27)
+Defined in: [src/engine/render/water/gerstner.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/gerstner.ts#L29)
 
 Direction of travel in degrees around the up axis: 0 is +X, 90 is +Z.
 
@@ -24,7 +24,7 @@ Direction of travel in degrees around the up axis: 0 is +X, 90 is +Z.
 speed: number;
 ```
 
-Defined in: [src/engine/render/water/gerstner.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/gerstner.ts#L33)
+Defined in: [src/engine/render/water/gerstner.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/gerstner.ts#L35)
 
 Units per second; 0 uses the deep-water speed √(g·L/2π), and a negative speed runs the wave backward.
 
@@ -36,7 +36,7 @@ Units per second; 0 uses the deep-water speed √(g·L/2π), and a negative spee
 steepness: number;
 ```
 
-Defined in: [src/engine/render/water/gerstner.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/gerstner.ts#L31)
+Defined in: [src/engine/render/water/gerstner.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/gerstner.ts#L33)
 
 0 (flat) to 1 (sharp crests that just fold). The amplitude is `steepness × wavelength / 2π`.
 
@@ -48,6 +48,6 @@ Defined in: [src/engine/render/water/gerstner.ts:31](https://github.com/doughtne
 wavelength: number;
 ```
 
-Defined in: [src/engine/render/water/gerstner.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/gerstner.ts#L29)
+Defined in: [src/engine/render/water/gerstner.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/gerstner.ts#L31)
 
 Crest-to-crest distance in world units.

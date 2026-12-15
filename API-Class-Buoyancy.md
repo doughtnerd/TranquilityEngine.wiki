@@ -51,11 +51,12 @@ Physics: angular drag per second while submerged.
 disturbWater: boolean = true;
 ```
 
-Defined in: [src/plugins/physics/runtime/Buoyancy.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Buoyancy.ts#L54)
+Defined in: [src/plugins/physics/runtime/Buoyancy.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Buoyancy.ts#L55)
 
 Whether its sample points disturb the water where it's drawn (ADR 0663): each one under water presses a disc
 (half the spacing between points across, as deep as the point is) into the wake field, and a fast drop splashes.
-A `WaterDisturber` on the node tunes it. Visual only: it never changes the forces.
+A `WaterDisturber` on the node tunes it: its radius replaces the disc's, its depth caps the point's (ADR 0758), so
+a point bobbing through the surface presses the water smoothly in and out. Visual only: it never changes the forces.
 
 ***
 
@@ -264,7 +265,7 @@ node when this component lives on a component node (ADR 0009).
 get submerged(): number;
 ```
 
-Defined in: [src/plugins/physics/runtime/Buoyancy.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Buoyancy.ts#L63)
+Defined in: [src/plugins/physics/runtime/Buoyancy.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Buoyancy.ts#L64)
 
 The fraction of sample points under water at the last fixed step, 0–1. Read-only.
 
@@ -382,7 +383,7 @@ World throws.
 samplePoints(): Vector3[];
 ```
 
-Defined in: [src/plugins/physics/runtime/Buoyancy.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Buoyancy.ts#L68)
+Defined in: [src/plugins/physics/runtime/Buoyancy.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/physics/runtime/Buoyancy.ts#L69)
 
 The local sample points in use: `points`, or the corners of `size`.
 

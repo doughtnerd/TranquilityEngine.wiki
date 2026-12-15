@@ -29,6 +29,7 @@ GameBehaviors (ADR 0007, 0009). Instances are created by the engine
 - [`LODGroup`](API-Class-LODGroup)
 - [`Light`](API-Class-Light)
 - [`ReflectionProbe`](API-Class-ReflectionProbe)
+- [`WindZone`](API-Class-WindZone)
 - [`InputContext`](API-Class-InputContext)
 - [`Sky`](API-Class-Sky)
 - [`SpriteRenderer`](API-Class-SpriteRenderer)
