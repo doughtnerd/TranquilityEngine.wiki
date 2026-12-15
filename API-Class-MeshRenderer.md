@@ -477,7 +477,7 @@ Throws for a World no Engine owns.
 clearMaterialProperties(slot?): void;
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:226](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L226)
+Defined in: [src/engine/render/meshRenderer.ts:233](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L233)
 
 Go back to the material's own values for every property (of the slot `slot`, or, without it, the whole renderer's).
 
@@ -499,7 +499,7 @@ Go back to the material's own values for every property (of the slot `slot`, or,
 clearMaterialProperty(name, slot?): void;
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:214](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L214)
+Defined in: [src/engine/render/meshRenderer.ts:221](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L221)
 
 Go back to the material's own value for one property.
 
@@ -551,7 +551,7 @@ getMaterialProperty(name, slot?):
   | undefined;
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:209](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L209)
+Defined in: [src/engine/render/meshRenderer.ts:216](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L216)
 
 The value set with `setMaterialProperty`, or undefined when the material's own value is used.
 
@@ -639,7 +639,7 @@ setMaterialProperty(
 ): void;
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:195](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L195)
+Defined in: [src/engine/render/meshRenderer.ts:202](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L202)
 
 Override one of the material's properties for this renderer only (ADR 0049), like Unity's
 MaterialPropertyBlock: the material asset and other renderers are unchanged. Names are a
