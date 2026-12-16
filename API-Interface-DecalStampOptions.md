@@ -1,6 +1,6 @@
 # Interface: DecalStampOptions
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L55)
+Defined in: [src/plugins/decals/runtime/Decals.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L57)
 
 A 2D decal to stamp (`Decals.stamp`).
 
@@ -12,7 +12,7 @@ A 2D decal to stamp (`Decals.stamp`).
 readonly clip?: GameObject | null;
 ```
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L69)
+Defined in: [src/plugins/decals/runtime/Decals.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L71)
 
 A node whose sprite clips the stamp (drawn only where it is opaque). Default: none. Destroying the node removes the decal.
 
@@ -24,7 +24,7 @@ A node whose sprite clips the stamp (drawn only where it is opaque). Default: no
 readonly color?: Color;
 ```
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L64)
+Defined in: [src/plugins/decals/runtime/Decals.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L66)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/plugins/decals/runtime/Decals.ts:64](https://github.com/doughtn
 readonly fadeOut?: number;
 ```
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L71)
+Defined in: [src/plugins/decals/runtime/Decals.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L73)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/plugins/decals/runtime/Decals.ts:71](https://github.com/doughtn
 readonly lifetime?: number;
 ```
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L70)
+Defined in: [src/plugins/decals/runtime/Decals.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L72)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/plugins/decals/runtime/Decals.ts:70](https://github.com/doughtn
 readonly opacity?: number;
 ```
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L65)
+Defined in: [src/plugins/decals/runtime/Decals.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L67)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [src/plugins/decals/runtime/Decals.ts:65](https://github.com/doughtn
 readonly orderInLayer?: number;
 ```
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L67)
+Defined in: [src/plugins/decals/runtime/Decals.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L69)
 
 ***
 
@@ -79,7 +79,7 @@ readonly position:
   | readonly [number, number];
 ```
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L57)
+Defined in: [src/plugins/decals/runtime/Decals.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L59)
 
 Where its pivot is, in world space (z 0 for a Vector2).
 
@@ -91,7 +91,7 @@ Where its pivot is, in world space (z 0 for a Vector2).
 readonly rotation?: number;
 ```
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L59)
+Defined in: [src/plugins/decals/runtime/Decals.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L61)
 
 Radians about Z. Default 0.
 
@@ -103,7 +103,7 @@ Radians about Z. Default 0.
 readonly size?: Vec2Input;
 ```
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L61)
+Defined in: [src/plugins/decals/runtime/Decals.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L63)
 
 Its size; default the sprite's pixel size over pixels per unit.
 
@@ -115,7 +115,7 @@ Its size; default the sprite's pixel size over pixels per unit.
 readonly sortingLayer?: string;
 ```
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L66)
+Defined in: [src/plugins/decals/runtime/Decals.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L68)
 
 ***
 
@@ -125,6 +125,6 @@ Defined in: [src/plugins/decals/runtime/Decals.ts:66](https://github.com/doughtn
 readonly sprite: string;
 ```
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L63)
+Defined in: [src/plugins/decals/runtime/Decals.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L65)
 
 The image (or a slice of it).

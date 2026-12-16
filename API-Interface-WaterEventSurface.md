@@ -16,7 +16,7 @@ The water surface an event happened on: a `WaterSurface` (merged in by the water
 contactFoam: number = 0.4;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:116](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L116)
+Defined in: [src/engine/render/water/WaterSurface.ts:120](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L120)
 
 Foam where things not in the shore map (hulls, moving bodies) meet the water, within this many metres of the
 scene's depth (ADR 0663 §2; 0: none). Medium and high water quality only.
@@ -114,7 +114,7 @@ Defined in: [src/engine/render/water/WaterSurface.ts:66](https://github.com/doug
 impactEffect: string = "";
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:120](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L120)
+Defined in: [src/engine/render/water/WaterSurface.ts:124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L124)
 
 The particle effect played where waves strike a wall or a hull (ADR 0663 §3); empty: the engine's own spray.
 
@@ -244,9 +244,11 @@ Colour at grazing angles and on crests.
 shoreFoam: number = 1.5;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:111](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L111)
+Defined in: [src/engine/render/water/WaterSurface.ts:115](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L115)
 
-Foam along the shore line, out to this many metres from it (ADR 0663 §2; 0: none). Needs `depthMap`.
+Foam along the shore line, out to this many metres from it (ADR 0663 §2; 0: none). Needs `depthMap`. With a
+run-up (`swash` above 0) it is the breaking waves' foam instead, coming in with each wave out to this many metres
+and riding up the beach with the sheet (ADR 0772).
 
 #### Inherited from
 
@@ -292,7 +294,7 @@ Side of the square grid, in the node's local units.
 splashEffect: string = "";
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:118](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L118)
+Defined in: [src/engine/render/water/WaterSurface.ts:122](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L122)
 
 The particle effect played where something falls into the water (ADR 0663 §3); empty: the engine's own splash.
 
@@ -606,7 +608,7 @@ World throws.
 sample(x, z): WaterSample;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:159](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L159)
+Defined in: [src/engine/render/water/WaterSurface.ts:163](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L163)
 
 The surface's height and normal at world (x, z), at the water clock's current time: the same
 waves, `waveScale` and time the renderer draws, with the waves' sideways motion undone. The

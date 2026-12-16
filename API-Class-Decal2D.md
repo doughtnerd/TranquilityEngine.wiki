@@ -1,6 +1,6 @@
 # Class: Decal2D
 
-Defined in: [src/plugins/decals/runtime/components.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L57)
+Defined in: [src/plugins/decals/runtime/components.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L62)
 
 A sprite stamped onto a sorting layer, sorted with sprites, tiles and 2D lines (ADR 0186); it can stop at its parent sprite's edge.
 
@@ -32,7 +32,7 @@ new Decal2D(): Decal2D;
 clip: Decal2DClip = "parentSprite";
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L73)
+Defined in: [src/plugins/decals/runtime/components.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L78)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/plugins/decals/runtime/components.ts:73](https://github.com/dou
 color: Color = Color.white;
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L61)
+Defined in: [src/plugins/decals/runtime/components.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L66)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/plugins/decals/runtime/components.ts:61](https://github.com/dou
 material: string = "";
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L71)
+Defined in: [src/plugins/decals/runtime/components.ts:76](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L76)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [src/plugins/decals/runtime/components.ts:71](https://github.com/dou
 opacity: number = 1;
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L63)
+Defined in: [src/plugins/decals/runtime/components.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L68)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [src/plugins/decals/runtime/components.ts:63](https://github.com/dou
 orderInLayer: number = 0;
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L69)
+Defined in: [src/plugins/decals/runtime/components.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L74)
 
 ***
 
@@ -82,7 +82,7 @@ Defined in: [src/plugins/decals/runtime/components.ts:69](https://github.com/dou
 size: Vector2 | null = null;
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L65)
+Defined in: [src/plugins/decals/runtime/components.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L70)
 
 ***
 
@@ -92,7 +92,7 @@ Defined in: [src/plugins/decals/runtime/components.ts:65](https://github.com/dou
 sortingLayer: string = "Default";
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L67)
+Defined in: [src/plugins/decals/runtime/components.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L72)
 
 ***
 
@@ -102,7 +102,7 @@ Defined in: [src/plugins/decals/runtime/components.ts:67](https://github.com/dou
 sprite: string = "";
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L59)
+Defined in: [src/plugins/decals/runtime/components.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L64)
 
 ## Accessors
 

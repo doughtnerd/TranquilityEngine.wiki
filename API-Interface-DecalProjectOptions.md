@@ -38,13 +38,25 @@ Defined in: [src/plugins/decals/runtime/Decals.ts:37](https://github.com/doughtn
 
 ***
 
+### edgeFade?
+
+```ts
+readonly edgeFade?: Vec3Input;
+```
+
+Defined in: [src/plugins/decals/runtime/Decals.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L47)
+
+Soft, ragged edges (ADR 0775), as fractions of the box: x at each side, y from the bottom, z from the top. Default none.
+
+***
+
 ### fadeOut?
 
 ```ts
 readonly fadeOut?: number;
 ```
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L49)
+Defined in: [src/plugins/decals/runtime/Decals.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L51)
 
 Seconds its fade-out takes. Default 0.5.
 
@@ -56,7 +68,7 @@ Seconds its fade-out takes. Default 0.5.
 readonly lifetime?: number;
 ```
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L47)
+Defined in: [src/plugins/decals/runtime/Decals.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L49)
 
 Seconds of World time it lives before fading out. Default: until removed.
 
@@ -102,7 +114,7 @@ Among overlapping decals, higher draws on top. Default 0.
 readonly parent?: GameObject | null;
 ```
 
-Defined in: [src/plugins/decals/runtime/Decals.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L51)
+Defined in: [src/plugins/decals/runtime/Decals.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/Decals.ts#L53)
 
 A node it follows (a bullet hole in a swinging door): `position` and `rotation` are then in its space. Destroying the node removes the decal.
 

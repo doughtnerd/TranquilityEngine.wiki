@@ -68,6 +68,16 @@ Defined in: [src/plugins/decals/runtime/components.ts:44](https://github.com/dou
 
 ***
 
+### edgeFade
+
+```ts
+edgeFade: Vector3;
+```
+
+Defined in: [src/plugins/decals/runtime/components.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L53)
+
+***
+
 ### fadeRange
 
 ```ts

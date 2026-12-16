@@ -97,6 +97,18 @@ Audio (ADR 0360 §6): where a baked sample came from (generator, patch hash, see
 
 ***
 
+### impostor
+
+```ts
+impostor: ImpostorSettings | null;
+```
+
+Defined in: [src/engine/scene/importSettings.ts:278](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L278)
+
+Models (ADR 0770 §1): the octahedral impostor baked as the last LOD level; null (absent) for none.
+
+***
+
 ### lightmapUVs
 
 ```ts
@@ -334,7 +346,7 @@ Defined in: [src/engine/scene/importSettings.ts:239](https://github.com/doughtne
 unknownKeys?: Readonly<Record<string, unknown>>;
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:281](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L281)
+Defined in: [src/engine/scene/importSettings.ts:283](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L283)
 
 Top-level keys this engine doesn't know (a newer engine's, a tool's), kept as written so rewriting the sidecar
 doesn't lose them (ADR 0574); written back after the known keys. Absent when there are none.
