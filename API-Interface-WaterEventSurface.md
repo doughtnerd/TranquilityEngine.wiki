@@ -16,7 +16,7 @@ The water surface an event happened on: a `WaterSurface` (merged in by the water
 contactFoam: number = 0.4;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:108](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L108)
+Defined in: [src/engine/render/water/WaterSurface.ts:116](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L116)
 
 Foam where things not in the shore map (hulls, moving bodies) meet the water, within this many metres of the
 scene's depth (ADR 0663 §2; 0: none). Medium and high water quality only.
@@ -33,7 +33,7 @@ scene's depth (ADR 0663 §2; 0: none). Medium and high water quality only.
 deepColor: Color;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L62)
+Defined in: [src/engine/render/water/WaterSurface.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L63)
 
 Colour looking straight down into the water and in troughs.
 
@@ -49,7 +49,7 @@ Colour looking straight down into the water and in troughs.
 depthMap: string = "";
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L93)
+Defined in: [src/engine/render/water/WaterSurface.ts:94](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L94)
 
 The baked shore map (ADR 0663 §2, asset kind "waterDepth"): the depth to the ground and the distance to the shore
 over the surface, and the wall points waves throw spray off. It makes waves shoal and break into surf, lays foam
@@ -67,7 +67,7 @@ along shores and makes wake ripples bounce off walls. Made by the inspector's "B
 farWakes: boolean = true;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L87)
+Defined in: [src/engine/render/water/WaterSurface.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L88)
 
 Draw wakes beyond the field as trails along their sterns' paths (ADR 0459's far LOD; how many: the water quality's
 `farWakes`). Off, wakes end at the field's edge. The World's first enabled surface decides it, as with `interaction`.
@@ -84,7 +84,7 @@ Draw wakes beyond the field as trails along their sterns' paths (ADR 0459's far 
 foamAmount: number = 0.5;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L67)
+Defined in: [src/engine/render/water/WaterSurface.ts:68](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L68)
 
 0 (none) to 1: how readily foam forms where crests fold.
 
@@ -100,7 +100,7 @@ Defined in: [src/engine/render/water/WaterSurface.ts:67](https://github.com/doug
 foamColor: Color;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L65)
+Defined in: [src/engine/render/water/WaterSurface.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L66)
 
 #### Inherited from
 
@@ -114,7 +114,7 @@ Defined in: [src/engine/render/water/WaterSurface.ts:65](https://github.com/doug
 impactEffect: string = "";
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:112](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L112)
+Defined in: [src/engine/render/water/WaterSurface.ts:120](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L120)
 
 The particle effect played where waves strike a wall or a hull (ADR 0663 §3); empty: the engine's own spray.
 
@@ -130,7 +130,7 @@ The particle effect played where waves strike a wall or a hull (ADR 0663 §3); e
 interaction: WaterInteraction = "auto";
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:82](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L82)
+Defined in: [src/engine/render/water/WaterSurface.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L83)
 
 How much the water reacts to what is in it (ADR 0663 §4): the wake field around the camera that `WaterWake` hulls
 and moving bodies press into, splash and impact spray, and contact foam. "auto" follows the graphics tier's water
@@ -150,7 +150,7 @@ for every surface. Shoaling and shore foam from `depthMap` don't follow it: buoy
 normalDetail: number = 0.5;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L69)
+Defined in: [src/engine/render/water/WaterSurface.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L70)
 
 Strength of the scrolling ripple normals on top of the waves (0 = none).
 
@@ -166,7 +166,7 @@ Strength of the scrolling ripple normals on top of the waves (0 = none).
 opacity: number = 1;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L72)
+Defined in: [src/engine/render/water/WaterSurface.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L73)
 
 Below 1 the surface is drawn transparent.
 
@@ -182,7 +182,7 @@ Below 1 the surface is drawn transparent.
 reflectivity: number = 0.5;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L74)
+Defined in: [src/engine/render/water/WaterSurface.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L75)
 
 Strength of the Fresnel reflection of the environment (0–1).
 
@@ -198,7 +198,7 @@ Strength of the Fresnel reflection of the environment (0–1).
 resolution: number = 128;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L56)
+Defined in: [src/engine/render/water/WaterSurface.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L57)
 
 Vertices per side (2–1024). Quality tiers with the "low" shader level use half.
 
@@ -214,7 +214,7 @@ Vertices per side (2–1024). Quality tiers with the "low" shader level use half
 roughness: number = 0.08;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:70](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L70)
+Defined in: [src/engine/render/water/WaterSurface.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L71)
 
 #### Inherited from
 
@@ -228,7 +228,7 @@ Defined in: [src/engine/render/water/WaterSurface.ts:70](https://github.com/doug
 shallowColor: Color;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L64)
+Defined in: [src/engine/render/water/WaterSurface.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L65)
 
 Colour at grazing angles and on crests.
 
@@ -244,7 +244,7 @@ Colour at grazing angles and on crests.
 shoreFoam: number = 1.5;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L103)
+Defined in: [src/engine/render/water/WaterSurface.ts:111](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L111)
 
 Foam along the shore line, out to this many metres from it (ADR 0663 §2; 0: none). Needs `depthMap`.
 
@@ -260,7 +260,7 @@ Foam along the shore line, out to this many metres from it (ADR 0663 §2; 0: non
 shoreResolution: number = 256;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L95)
+Defined in: [src/engine/render/water/WaterSurface.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L96)
 
 Texels per side of the shore map when it is baked (ADR 0663 §2).
 
@@ -276,7 +276,7 @@ Texels per side of the shore map when it is baked (ADR 0663 §2).
 size: number = 100;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L54)
+Defined in: [src/engine/render/water/WaterSurface.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L55)
 
 Side of the square grid, in the node's local units.
 
@@ -292,7 +292,7 @@ Side of the square grid, in the node's local units.
 splashEffect: string = "";
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:110](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L110)
+Defined in: [src/engine/render/water/WaterSurface.ts:118](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L118)
 
 The particle effect played where something falls into the water (ADR 0663 §3); empty: the engine's own splash.
 
@@ -302,13 +302,32 @@ The particle effect played where something falls into the water (ADR 0663 §3); 
 
 ***
 
+### swash
+
+```ts
+swash: number = SWASH_HEIGHT;
+```
+
+Defined in: [src/engine/render/water/WaterSurface.ts:109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L109)
+
+How high (m above rest level, at `waveScale` 1) each wave runs up the shore before it drains back (ADR 0765): with
+`depthMap`, the water near shores rises and falls with the arrival of the largest wave's crests, a fast run-up and
+a slower backwash, so the waterline advances up the beach and retreats (on a 1:25 beach 0.2 m is about 5 m). It
+scales with `waveScale`; buoyancy floats on it. 0: the waterline stays put.
+
+#### Inherited from
+
+[`WaterSurface`](API-Class-WaterSurface).[`swash`](API-Class-WaterSurface#swash)
+
+***
+
 ### waveMaskDepth
 
 ```ts
 waveMaskDepth: number = WAVE_MASK_DEPTH;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L101)
+Defined in: [src/engine/render/water/WaterSurface.ts:102](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L102)
 
 Depth (m) over which the waves fade out to nothing at the shore line (ADR 0755), like Unreal's water "wave
 attenuation" depth. With `depthMap`, the waves near shore are capped at breaking as a whole and fade over the last
@@ -326,7 +345,7 @@ this many metres, so troughs never dip below the sand and crests don't run throu
 waves: WaterWave[];
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L58)
+Defined in: [src/engine/render/water/WaterSurface.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L59)
 
 Up to 8 waves: `direction` (degrees, 0 = +X), `wavelength`, `steepness` 0–1, `speed` (0: deep-water speed; negative: backward).
 
@@ -342,7 +361,7 @@ Up to 8 waves: `direction` (degrees, 0 = +X), `wavelength`, `steepness` 0–1, `
 waveScale: number = 1;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:60](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L60)
+Defined in: [src/engine/render/water/WaterSurface.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L61)
 
 Multiplies every wave's amplitude; raise it at runtime for a storm.
 
@@ -587,7 +606,7 @@ World throws.
 sample(x, z): WaterSample;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:151](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L151)
+Defined in: [src/engine/render/water/WaterSurface.ts:159](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L159)
 
 The surface's height and normal at world (x, z), at the water clock's current time: the same
 waves, `waveScale` and time the renderer draws, with the waves' sideways motion undone. The
