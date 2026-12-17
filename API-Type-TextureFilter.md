@@ -4,4 +4,4 @@
 type TextureFilter = "linear" | "point";
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L88)
+Defined in: [src/engine/scene/importSettings.ts:92](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L92)

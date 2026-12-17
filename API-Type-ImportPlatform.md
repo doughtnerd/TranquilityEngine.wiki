@@ -4,6 +4,6 @@
 type ImportPlatform = "web" | "desktop" | "android";
 ```
 
-Defined in: [src/engine/scene/importSettings.ts:94](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L94)
+Defined in: [src/engine/scene/importSettings.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/importSettings.ts#L98)
 
 A build target an import setting can differ on (ADR 0115; `android` since ADR 0351 §1).

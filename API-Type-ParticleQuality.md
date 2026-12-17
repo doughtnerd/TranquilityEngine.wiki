@@ -4,7 +4,7 @@
 type ParticleQuality = "low" | "medium" | "high";
 ```
 
-Defined in: [src/engine/core/graphics.ts:79](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L79)
+Defined in: [src/engine/core/graphics.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L87)
 
 Particle budget (ADR 0057): low/medium/high multiply every ParticleSystem's emission rates and
 bursts by `PARTICLE_SCALE`. Each emitter's particle limit stays as authored (ADR 0251, 0611).

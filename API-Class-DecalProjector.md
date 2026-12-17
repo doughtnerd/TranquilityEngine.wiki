@@ -1,6 +1,6 @@
 # Class: DecalProjector
 
-Defined in: [src/plugins/decals/runtime/components.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L22)
+Defined in: [src/plugins/decals/runtime/components.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L25)
 
 A box that projects a material along its node's +Z (forward) onto whatever opaque, depth-tested surface is inside it:
 meshes and models, moving and skinned ones too. Layered 2D content, water, particles and other transparent meshes
@@ -28,13 +28,43 @@ new DecalProjector(): DecalProjector;
 
 ## Properties
 
+### affectsAlbedo
+
+```ts
+affectsAlbedo: boolean = true;
+```
+
+Defined in: [src/plugins/decals/runtime/components.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L59)
+
+***
+
+### affectsMask
+
+```ts
+affectsMask: boolean = true;
+```
+
+Defined in: [src/plugins/decals/runtime/components.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L63)
+
+***
+
+### affectsNormal
+
+```ts
+affectsNormal: boolean = true;
+```
+
+Defined in: [src/plugins/decals/runtime/components.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L61)
+
+***
+
 ### angleFade
 
 ```ts
 angleFade: Vector2;
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L48)
+Defined in: [src/plugins/decals/runtime/components.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L51)
 
 ***
 
@@ -44,7 +74,7 @@ Defined in: [src/plugins/decals/runtime/components.ts:48](https://github.com/dou
 blend: DecalBlend = "alpha";
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L40)
+Defined in: [src/plugins/decals/runtime/components.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L43)
 
 ***
 
@@ -54,7 +84,7 @@ Defined in: [src/plugins/decals/runtime/components.ts:40](https://github.com/dou
 color: Color = Color.white;
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L28)
+Defined in: [src/plugins/decals/runtime/components.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L31)
 
 ***
 
@@ -64,7 +94,7 @@ Defined in: [src/plugins/decals/runtime/components.ts:28](https://github.com/dou
 drawDistance: number = 1000;
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L44)
+Defined in: [src/plugins/decals/runtime/components.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L47)
 
 ***
 
@@ -74,7 +104,7 @@ Defined in: [src/plugins/decals/runtime/components.ts:44](https://github.com/dou
 edgeFade: Vector3;
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L53)
+Defined in: [src/plugins/decals/runtime/components.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L56)
 
 ***
 
@@ -84,7 +114,17 @@ Defined in: [src/plugins/decals/runtime/components.ts:53](https://github.com/dou
 fadeRange: number = 10;
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L46)
+Defined in: [src/plugins/decals/runtime/components.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L49)
+
+***
+
+### maskMap
+
+```ts
+maskMap: string = "";
+```
+
+Defined in: [src/plugins/decals/runtime/components.ts:69](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L69)
 
 ***
 
@@ -94,7 +134,37 @@ Defined in: [src/plugins/decals/runtime/components.ts:46](https://github.com/dou
 material: string = "";
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L24)
+Defined in: [src/plugins/decals/runtime/components.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L27)
+
+***
+
+### metallic
+
+```ts
+metallic: number = 0;
+```
+
+Defined in: [src/plugins/decals/runtime/components.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L73)
+
+***
+
+### normalBlend
+
+```ts
+normalBlend: number = 1;
+```
+
+Defined in: [src/plugins/decals/runtime/components.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L65)
+
+***
+
+### normalMap
+
+```ts
+normalMap: string = "";
+```
+
+Defined in: [src/plugins/decals/runtime/components.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L67)
 
 ***
 
@@ -104,7 +174,7 @@ Defined in: [src/plugins/decals/runtime/components.ts:24](https://github.com/dou
 opacity: number = 1;
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L30)
+Defined in: [src/plugins/decals/runtime/components.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L33)
 
 ***
 
@@ -114,7 +184,7 @@ Defined in: [src/plugins/decals/runtime/components.ts:30](https://github.com/dou
 order: number = 0;
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L42)
+Defined in: [src/plugins/decals/runtime/components.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L45)
 
 ***
 
@@ -124,7 +194,17 @@ Defined in: [src/plugins/decals/runtime/components.ts:42](https://github.com/dou
 pivot: Vector3;
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L34)
+Defined in: [src/plugins/decals/runtime/components.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L37)
+
+***
+
+### roughness
+
+```ts
+roughness: number = 1;
+```
+
+Defined in: [src/plugins/decals/runtime/components.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L71)
 
 ***
 
@@ -134,7 +214,7 @@ Defined in: [src/plugins/decals/runtime/components.ts:34](https://github.com/dou
 size: Vector3;
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L32)
+Defined in: [src/plugins/decals/runtime/components.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L35)
 
 ***
 
@@ -144,7 +224,7 @@ Defined in: [src/plugins/decals/runtime/components.ts:32](https://github.com/dou
 texture: string = "";
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L26)
+Defined in: [src/plugins/decals/runtime/components.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L29)
 
 ***
 
@@ -154,7 +234,7 @@ Defined in: [src/plugins/decals/runtime/components.ts:26](https://github.com/dou
 uvOffset: Vector2;
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L38)
+Defined in: [src/plugins/decals/runtime/components.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L41)
 
 ***
 
@@ -164,7 +244,7 @@ Defined in: [src/plugins/decals/runtime/components.ts:38](https://github.com/dou
 uvScale: Vector2;
 ```
 
-Defined in: [src/plugins/decals/runtime/components.ts:36](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L36)
+Defined in: [src/plugins/decals/runtime/components.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/decals/runtime/components.ts#L39)
 
 ## Accessors
 

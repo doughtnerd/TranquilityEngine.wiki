@@ -1,6 +1,6 @@
 # Interface: GraphicsSettings
 
-Defined in: [src/engine/core/graphics.ts:270](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L270)
+Defined in: [src/engine/core/graphics.ts:357](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L357)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/core/graphics.ts:270](https://github.com/doughtnerd/Tran
 autoDetect: boolean;
 ```
 
-Defined in: [src/engine/core/graphics.ts:276](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L276)
+Defined in: [src/engine/core/graphics.ts:363](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L363)
 
 Pick the tier from the GPU on first run, and step down if the frame rate falls short (ADR 0055).
 
@@ -22,7 +22,7 @@ Pick the tier from the GPU on first run, and step down if the frame rate falls s
 defaultTier: string;
 ```
 
-Defined in: [src/engine/core/graphics.ts:274](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L274)
+Defined in: [src/engine/core/graphics.ts:361](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L361)
 
 The tier used until the player picks one.
 
@@ -34,7 +34,7 @@ The tier used until the player picks one.
 platformDefaults?: Partial<Record<Platform, string>>;
 ```
 
-Defined in: [src/engine/core/graphics.ts:280](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L280)
+Defined in: [src/engine/core/graphics.ts:367](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L367)
 
 Per-platform default tiers (ADR 0050): used instead of `defaultTier` on that platform, until the player picks one. Absent when none is set.
 
@@ -46,9 +46,22 @@ Per-platform default tiers (ADR 0050): used instead of `defaultTier` on that pla
 targetFrameRate: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:278](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L278)
+Defined in: [src/engine/core/graphics.ts:365](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L365)
 
 The frame rate automatic detection aims for (20–240).
+
+***
+
+### textureMipBias?
+
+```ts
+textureMipBias?: number;
+```
+
+Defined in: [src/engine/core/graphics.ts:372](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L372)
+
+ADR 0780 §1.2: added to every material texture's mip bias (−2…2; Godot's `texture_mipmap_bias`): below 0 sharper,
+above 0 softer. Absent reads 0.
 
 ***
 
@@ -58,6 +71,6 @@ The frame rate automatic detection aims for (20–240).
 tiers: QualityTier[];
 ```
 
-Defined in: [src/engine/core/graphics.ts:272](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L272)
+Defined in: [src/engine/core/graphics.ts:359](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L359)
 
 From lowest to highest. At least one.

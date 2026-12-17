@@ -1,6 +1,6 @@
 # Class: SpriteRenderer
 
-Defined in: [src/engine/render/components.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L22)
+Defined in: [src/engine/render/components.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L25)
 
 Draws a textured quad (ADR 0014).
 
@@ -32,7 +32,7 @@ new SpriteRenderer(): SpriteRenderer;
 color: Color = Color.white;
 ```
 
-Defined in: [src/engine/render/components.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L25)
+Defined in: [src/engine/render/components.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L28)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [src/engine/render/components.ts:25](https://github.com/doughtnerd/T
 flipX: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L30)
+Defined in: [src/engine/render/components.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L33)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/engine/render/components.ts:30](https://github.com/doughtnerd/T
 flipY: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L31)
+Defined in: [src/engine/render/components.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L34)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [src/engine/render/components.ts:31](https://github.com/doughtnerd/T
 material: string = "";
 ```
 
-Defined in: [src/engine/render/components.ts:39](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L39)
+Defined in: [src/engine/render/components.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L42)
 
 A sprite material asset (ADR 0399: shader `"sprite-lit"` or `"sprite-unlit"`). Empty: the default, Sprite Lit, which
 draws unlit while the World has no 2D lights.
@@ -75,7 +75,7 @@ draws unlit while the World has no 2D lights.
 orderInLayer: number = 0;
 ```
 
-Defined in: [src/engine/render/components.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L34)
+Defined in: [src/engine/render/components.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L37)
 
 ***
 
@@ -85,7 +85,7 @@ Defined in: [src/engine/render/components.ts:34](https://github.com/doughtnerd/T
 pixelsPerUnit: number = 0;
 ```
 
-Defined in: [src/engine/render/components.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L29)
+Defined in: [src/engine/render/components.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L32)
 
 Overrides the project's pixels-per-unit when > 0.
 
@@ -97,7 +97,7 @@ Overrides the project's pixels-per-unit when > 0.
 size: Vector2 | null = null;
 ```
 
-Defined in: [src/engine/render/components.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L27)
+Defined in: [src/engine/render/components.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L30)
 
 Size in world units. When null, the texture's pixel size / pixelsPerUnit is used.
 
@@ -109,7 +109,7 @@ Size in world units. When null, the texture's pixel size / pixelsPerUnit is used
 sortingLayer: string = "Default";
 ```
 
-Defined in: [src/engine/render/components.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L33)
+Defined in: [src/engine/render/components.ts:36](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L36)
 
 Sorting layer name from project settings (back to front).
 
@@ -121,7 +121,7 @@ Sorting layer name from project settings (back to front).
 sprite: string = "";
 ```
 
-Defined in: [src/engine/render/components.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L24)
+Defined in: [src/engine/render/components.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L27)
 
 Asset path of the texture. Empty draws a plain colored quad.
 

@@ -20,7 +20,9 @@ type KnownAssetFieldKind =
   | "scene"
   | "prefab"
   | "effecttype"
-  | "ies";
+  | "ies"
+  | "lensflare"
+  | "diffusion";
 ```
 
 Defined in: [src/engine/core/registry.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L89)

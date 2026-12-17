@@ -1,6 +1,6 @@
 # Class: ShadowCaster2D
 
-Defined in: [src/engine/render/components.ts:130](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L130)
+Defined in: [src/engine/render/components.ts:133](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L133)
 
 Casts shadows from 2D lights with `shadows` on (ADR 0413). Its outline comes from the node's 2D collision shapes (a
 Tilemap's merged solid tiles, its 2D colliders), its SpriteRenderer's slice outline (ADR 0414) or a custom path.
@@ -33,7 +33,7 @@ new ShadowCaster2D(): ShadowCaster2D;
 castShadows: boolean = true;
 ```
 
-Defined in: [src/engine/render/components.ts:135](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L135)
+Defined in: [src/engine/render/components.ts:138](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L138)
 
 ***
 
@@ -43,7 +43,7 @@ Defined in: [src/engine/render/components.ts:135](https://github.com/doughtnerd/
 path: Vector2[] = [];
 ```
 
-Defined in: [src/engine/render/components.ts:134](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L134)
+Defined in: [src/engine/render/components.ts:137](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L137)
 
 Custom: a closed outline in the node's local XY.
 
@@ -55,7 +55,7 @@ Custom: a closed outline in the node's local XY.
 selfShadows: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:137](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L137)
+Defined in: [src/engine/render/components.ts:140](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L140)
 
 Shadow its own interior too. Off: what lies behind it is dark and its own face stays lit.
 
@@ -67,7 +67,7 @@ Shadow its own interior too. Off: what lies behind it is dark and its own face s
 shadowMask: string[] = [];
 ```
 
-Defined in: [src/engine/render/components.ts:138](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L138)
+Defined in: [src/engine/render/components.ts:141](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L141)
 
 ***
 
@@ -77,7 +77,7 @@ Defined in: [src/engine/render/components.ts:138](https://github.com/doughtnerd/
 shape: ShadowCaster2DShape = "auto";
 ```
 
-Defined in: [src/engine/render/components.ts:132](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L132)
+Defined in: [src/engine/render/components.ts:135](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L135)
 
 `auto`: collision shapes on the node if any, else the sprite's outline, else its rectangle.
 
@@ -89,7 +89,7 @@ Defined in: [src/engine/render/components.ts:132](https://github.com/doughtnerd/
 targetSortingLayers: string[] = [];
 ```
 
-Defined in: [src/engine/render/components.ts:139](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L139)
+Defined in: [src/engine/render/components.ts:142](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L142)
 
 ## Accessors
 

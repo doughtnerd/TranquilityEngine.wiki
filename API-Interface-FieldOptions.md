@@ -1,6 +1,6 @@
 # Interface: FieldOptions
 
-Defined in: [src/engine/core/registry.ts:117](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L117)
+Defined in: [src/engine/core/registry.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L119)
 
 Options on a declared field (ADR 0033, 0038, 0131).
 
@@ -12,7 +12,7 @@ Options on a declared field (ADR 0033, 0038, 0131).
 animatable?: boolean | readonly string[];
 ```
 
-Defined in: [src/engine/core/registry.ts:161](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L161)
+Defined in: [src/engine/core/registry.ts:163](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L163)
 
 Whether an animation clip, timeline or tween may drive this field (ADR 0371, completing 0159); the Inspector
 offers key buttons only on animatable fields. Default: true for `Number`, `Vector2`, `Vector3`, `Quaternion`,
@@ -33,7 +33,7 @@ doesn't open the keys below it. `isFieldAnimatable(type, "spring.targetPosition"
 choices?: FieldChoices;
 ```
 
-Defined in: [src/engine/core/registry.ts:125](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L125)
+Defined in: [src/engine/core/registry.ts:127](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L127)
 
 The values this field (or each item of a list field) may take; the editor shows a dropdown.
 
@@ -45,7 +45,7 @@ The values this field (or each item of a list field) may take; the editor shows 
 description?: string;
 ```
 
-Defined in: [src/engine/core/registry.ts:148](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L148)
+Defined in: [src/engine/core/registry.ts:150](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L150)
 
 One or two plain sentences saying what the field is for (ADR 0159). The editor shows it as the
 field's tooltip. Metadata only: not saved in scenes, not replicated, ignored at run time. A list
@@ -59,7 +59,7 @@ field's description applies to the list, not to each item.
 hidden?: boolean;
 ```
 
-Defined in: [src/engine/core/registry.ts:135](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L135)
+Defined in: [src/engine/core/registry.ts:137](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L137)
 
 Not shown in the Inspector, for fields another editor owns (ADR 0131). The field is still saved,
 loaded and replicated as usual.
@@ -72,7 +72,7 @@ loaded and replicated as usual.
 integer?: boolean;
 ```
 
-Defined in: [src/engine/core/registry.ts:169](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L169)
+Defined in: [src/engine/core/registry.ts:171](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L171)
 
 For a `Number` field (or each item of a `[Number]` list): it holds whole numbers, as an order in layer does (ADR 0657).
 The Inspector edits it as an integer, and scene and prefab files are read rounded (`Math.round`). A value code sets
@@ -88,7 +88,7 @@ kind?:
   | readonly AssetFieldKind[];
 ```
 
-Defined in: [src/engine/core/registry.ts:130](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L130)
+Defined in: [src/engine/core/registry.ts:132](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L132)
 
 For an `AssetRef` field, or each item of an `[AssetRef]` list: the kind (or kinds) of asset it
 holds (ADR 0131). The editor offers only those. Only guides the editor.
@@ -101,7 +101,7 @@ holds (ADR 0131). The editor offers only those. Only guides the editor.
 layerMask?: boolean;
 ```
 
-Defined in: [src/engine/core/registry.ts:174](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L174)
+Defined in: [src/engine/core/registry.ts:176](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L176)
 
 For a `Number` field: it holds a layer mask (ADR 0696), bit `n` for layer `n`, -1 for Everything, as
 `Camera.cullingMask` does. The Inspector shows a dropdown of the project's layers with a checkbox each. Editor-only.
@@ -114,7 +114,7 @@ For a `Number` field: it holds a layer mask (ADR 0696), bit `n` for layer `n`, -
 predicted?: boolean;
 ```
 
-Defined in: [src/engine/core/registry.ts:121](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L121)
+Defined in: [src/engine/core/registry.ts:123](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L123)
 
 Roll back and re-simulate this field on the owning client (T13). Implies `replicate`.
 
@@ -126,7 +126,7 @@ Roll back and re-simulate this field on the owning client (T13). Implies `replic
 quantize?: number;
 ```
 
-Defined in: [src/engine/core/registry.ts:123](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L123)
+Defined in: [src/engine/core/registry.ts:125](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L125)
 
 Send numbers rounded to this step (e.g. 0.01) to save bandwidth (T8, T11).
 
@@ -138,7 +138,7 @@ Send numbers rounded to this step (e.g. 0.01) to save bandwidth (T8, T11).
 replicate?: boolean;
 ```
 
-Defined in: [src/engine/core/registry.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L119)
+Defined in: [src/engine/core/registry.ts:121](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L121)
 
 Replicate this field from server to clients on replicated nodes (T11).
 
@@ -150,7 +150,7 @@ Replicate this field from server to clients on replicated nodes (T11).
 shownWhen?: (values) => boolean;
 ```
 
-Defined in: [src/engine/core/registry.ts:142](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L142)
+Defined in: [src/engine/core/registry.ts:144](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L144)
 
 Show the field in the Inspector only while this returns true, given the component's field values by name
 (`shownWhen: (t) => t.gridShape === "hexagonal"`): for fields that mean something only for some values of
@@ -175,6 +175,6 @@ still saved, loaded and replicated as usual, whatever this returns. Should be a 
 view?: "radians" | "degrees" | "quaternion";
 ```
 
-Defined in: [src/engine/core/registry.ts:163](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L163)
+Defined in: [src/engine/core/registry.ts:165](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/registry.ts#L165)
 
 For a `Quaternion` field: how the Inspector shows it (ADR 0165; default: the editor's preference). Editor-only.
