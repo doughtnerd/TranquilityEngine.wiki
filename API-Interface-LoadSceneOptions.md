@@ -1,6 +1,6 @@
 # Interface: LoadSceneOptions
 
-Defined in: [src/engine/scene/SceneManager.ts:17](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L17)
+Defined in: [src/engine/scene/SceneManager.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L19)
 
 ## Properties
 
@@ -10,7 +10,7 @@ Defined in: [src/engine/scene/SceneManager.ts:17](https://github.com/doughtnerd/
 additive?: boolean;
 ```
 
-Defined in: [src/engine/scene/SceneManager.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L19)
+Defined in: [src/engine/scene/SceneManager.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L21)
 
 Keep already-loaded scene nodes instead of replacing them (ADR 0016).
 
@@ -22,7 +22,7 @@ Keep already-loaded scene nodes instead of replacing them (ADR 0016).
 hold?: boolean;
 ```
 
-Defined in: [src/engine/scene/SceneManager.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L23)
+Defined in: [src/engine/scene/SceneManager.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L25)
 
 ADR 0615: enter `held` at the swap instead of going on playing (replacing loads only; not on server Worlds).
 
@@ -34,7 +34,7 @@ ADR 0615: enter `held` at the swap instead of going on playing (replacing loads 
 onProgress?: LoadProgressCallback;
 ```
 
-Defined in: [src/engine/scene/SceneManager.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L21)
+Defined in: [src/engine/scene/SceneManager.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L23)
 
 Called with 0..1 over the load, and the phase it's in (ADR 0616).
 
@@ -46,6 +46,6 @@ Called with 0..1 over the load, and the phase it's in (ADR 0616).
 signal?: AbortSignal;
 ```
 
-Defined in: [src/engine/scene/SceneManager.ts:25](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L25)
+Defined in: [src/engine/scene/SceneManager.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneManager.ts#L27)
 
 ADR 0615: aborting it before the swap rejects the load with an `AbortError` and leaves the old scene in place.

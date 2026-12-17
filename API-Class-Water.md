@@ -1,6 +1,6 @@
 # Class: Water
 
-Defined in: [src/engine/render/water/WaterSurface.ts:238](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L238)
+Defined in: [src/engine/render/water/WaterSurface.ts:330](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L330)
 
 Water queries for the current World (ADR 0072).
 
@@ -26,7 +26,7 @@ new Water(): Water;
 get static surface(): WaterSurface | null;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:240](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L240)
+Defined in: [src/engine/render/water/WaterSurface.ts:332](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L332)
 
 The World's first enabled WaterSurface, or null.
 
@@ -44,7 +44,7 @@ The World's first enabled WaterSurface, or null.
 get static time(): number;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:245](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L245)
+Defined in: [src/engine/render/water/WaterSurface.ts:337](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L337)
 
 The water clock of the current World, in seconds: what the waves are drawn and sampled at.
 
@@ -60,7 +60,7 @@ The water clock of the current World, in seconds: what the waves are drawn and s
 static sample(x, z): WaterSample | null;
 ```
 
-Defined in: [src/engine/render/water/WaterSurface.ts:250](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L250)
+Defined in: [src/engine/render/water/WaterSurface.ts:342](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/water/WaterSurface.ts#L342)
 
 The height and normal of the World's first enabled WaterSurface at world (x, z); null without one.
 

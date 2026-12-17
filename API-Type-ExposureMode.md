@@ -4,6 +4,6 @@
 type ExposureMode = "manual" | "physical" | "automatic";
 ```
 
-Defined in: [src/engine/render/components.ts:343](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L343)
+Defined in: [src/engine/render/components.ts:344](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L344)
 
 How a camera's exposure is set (ADR 0686).

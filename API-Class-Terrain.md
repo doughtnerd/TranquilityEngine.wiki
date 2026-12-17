@@ -60,6 +60,20 @@ terrain: string = "";
 
 Defined in: [src/plugins/terrain/runtime/Terrain.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L29)
 
+***
+
+### tile
+
+```ts
+tile: number[] = [];
+```
+
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L40)
+
+Its grid key `[ix, iz]` when it is one tile of a tiled world (ADR 0786 §1.9), placed at `key × size` beside tiles of
+the same size and resolution: its patches' levels then match its neighbours' along their shared edges. Empty: a
+terrain on its own.
+
 ## Accessors
 
 ### enabled
@@ -152,7 +166,7 @@ True when enabled, the node is active in the hierarchy, and the node is in a loa
 get loaded(): boolean;
 ```
 
-Defined in: [src/plugins/terrain/runtime/Terrain.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L41)
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L48)
 
 Whether the asset has loaded, so `heightAt` and `normalAt` have heights to read.
 
@@ -220,7 +234,7 @@ get size():
   | null;
 ```
 
-Defined in: [src/plugins/terrain/runtime/Terrain.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L46)
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L53)
 
 The terrain's extent in metres along its node's x and z (before the node's scale), or null until loaded.
 
@@ -309,7 +323,7 @@ Throws for a World no Engine owns.
 heightAt(x, z): number;
 ```
 
-Defined in: [src/plugins/terrain/runtime/Terrain.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L55)
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L62)
 
 The world height of the terrain's surface straight below (or above) world point (x, z): bilinear over its
 heightmap at full detail. Outside the terrain, the height at the nearest edge. NaN until the asset has loaded.
@@ -336,7 +350,7 @@ heightmap at full detail. Outside the terrain, the height at the nearest edge. N
 heightfield(): Heightfield3D | null;
 ```
 
-Defined in: [src/plugins/terrain/runtime/Terrain.ts:105](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L105)
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:112](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L112)
 
 The heightfield now, or null while it can't be known yet (an asset still loading). The same object while unchanged.
 
@@ -356,7 +370,7 @@ The heightfield now, or null while it can't be known yet (an asset still loading
 heightfieldSignature(): string;
 ```
 
-Defined in: [src/plugins/terrain/runtime/Terrain.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L100)
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:107](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L107)
 
 Changes whenever `heightfield()` would give a different one (its heights, size or the asset it comes from).
 
@@ -413,7 +427,7 @@ normalAt(
 ): Vector3;
 ```
 
-Defined in: [src/plugins/terrain/runtime/Terrain.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L71)
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L78)
 
 The terrain's unit surface normal in world space below world point (x, z), into `out` when given. Straight up
 until the asset has loaded.

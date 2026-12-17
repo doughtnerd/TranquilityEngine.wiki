@@ -22,6 +22,8 @@ GameBehaviors (ADR 0007, 0009). Instances are created by the engine
 - [`NavSurround`](API-Class-NavSurround)
 - [`Replicated`](API-Class-Replicated)
 - [`GameBehavior`](API-Class-GameBehavior)
+- [`Streaming`](API-Class-Streaming)
+- [`StreamingSource`](API-Class-StreamingSource)
 - [`SceneInstance`](API-Class-SceneInstance)
 - [`Camera`](API-Class-Camera)
 - [`Fog`](API-Class-Fog)
@@ -75,6 +77,7 @@ GameBehaviors (ADR 0007, 0009). Instances are created by the engine
 - [`SkinnedMeshRenderer`](API-Class-SkinnedMeshRenderer)
 - [`TimelineDirector`](API-Class-TimelineDirector)
 - [`Ragdoll`](API-Class-Ragdoll)
+- [`Crowd`](API-Class-Crowd)
 - [`Terrain`](API-Class-Terrain)
 
 ## Constructors

@@ -50,7 +50,7 @@ shines all around.
 bakeMode: LightBakeMode = "realtime";
 ```
 
-Defined in: [src/engine/render/components.ts:326](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L326)
+Defined in: [src/engine/render/components.ts:327](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L327)
 
 ADR 0690 §1: what the lightmap bake takes of it. `realtime`: nothing. `mixed`: its bounced light is baked, its direct
 light and shadows stay real-time. `baked`: direct and bounced light are baked; once the scene's lightmaps are
@@ -64,7 +64,7 @@ loaded it lights nothing at runtime (lightmapped meshes have it baked, others ge
 castShadows: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:267](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L267)
+Defined in: [src/engine/render/components.ts:268](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L268)
 
 Directional, point and spot: cast shadows from meshes with `castShadows`. A directional
 light's shadows cover `shadowArea` metres around its node.
@@ -87,7 +87,7 @@ Defined in: [src/engine/render/components.ts:196](https://github.com/doughtnerd/
 contactShadowLength: number = 0.3;
 ```
 
-Defined in: [src/engine/render/components.ts:309](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L309)
+Defined in: [src/engine/render/components.ts:310](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L310)
 
 How far contact shadows reach toward the light, in metres.
 
@@ -99,7 +99,7 @@ How far contact shadows reach toward the light, in metres.
 contactShadows: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:306](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L306)
+Defined in: [src/engine/render/components.ts:307](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L307)
 
 ADR 0688: short screen-space shadows toward the light, for contact detail below the shadow map's texel size.
 Saved and shown; not drawn yet (a later wave builds the pass).
@@ -112,12 +112,13 @@ Saved and shown; not drawn yet (a later wave builds the pass).
 cookie: string = "";
 ```
 
-Defined in: [src/engine/render/components.ts:249](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L249)
+Defined in: [src/engine/render/components.ts:250](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L250)
 
 ADR 0785 §2: a texture the light's colour is multiplied by, by direction (a cookie): blinds, stained glass, a
-window's frame. Spot and directional lights project a 2D texture; point lights take a cube texture; a rectangle
-area light emits a 2D texture; disc and tube area lights and ambient lights take none. Empty: none. It never
-changes what casts the light's shadow.
+window's frame. Spot and directional lights project a 2D texture; point lights take a cube, laid out in one image
+(a cross, six faces in a row or a column, or an equirectangular panorama, told apart by its aspect ratio); a
+rectangle area light emits a 2D texture; disc and tube area lights and ambient lights take none. Empty: none. It
+never changes what casts the light's shadow.
 
 ***
 
@@ -127,7 +128,7 @@ changes what casts the light's shadow.
 cookieOffset: Vector2;
 ```
 
-Defined in: [src/engine/render/components.ts:255](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L255)
+Defined in: [src/engine/render/components.ts:256](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L256)
 
 Directional: where the cookie is shifted to on the light's plane, in metres.
 
@@ -139,7 +140,7 @@ Directional: where the cookie is shifted to on the light's plane, in metres.
 cookieSize: Vector2;
 ```
 
-Defined in: [src/engine/render/components.ts:252](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L252)
+Defined in: [src/engine/render/components.ts:253](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L253)
 
 Directional (ADR 0785 §2.1): how many metres one repeat of the cookie covers on the light's plane.
 
@@ -151,7 +152,7 @@ Directional (ADR 0785 §2.1): how many metres one repeat of the cookie covers on
 cullingMask: number = EVERYTHING;
 ```
 
-Defined in: [src/engine/render/components.ts:333](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L333)
+Defined in: [src/engine/render/components.ts:334](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L334)
 
 The layers it lights (ADR 0696, Unity's `Light.cullingMask`): bit `n` for layer `n`, -1 for Everything (the default).
 A point or spot light with any other mask is one of the scene's own lights rather than a clustered one (ADR 0079).
@@ -200,7 +201,7 @@ Defined in: [src/engine/render/components.ts:197](https://github.com/doughtnerd/
 lightSize: number = 0.53;
 ```
 
-Defined in: [src/engine/render/components.ts:286](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L286)
+Defined in: [src/engine/render/components.ts:287](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L287)
 
 Directional, PCSS: the light's angular diameter in degrees (the sun is about 0.53).
 
@@ -224,7 +225,7 @@ Point and spot: how far the light reaches, in metres (0 = no limit).
 shadowArea: number = 20;
 ```
 
-Defined in: [src/engine/render/components.ts:268](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L268)
+Defined in: [src/engine/render/components.ts:269](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L269)
 
 ***
 
@@ -234,7 +235,7 @@ Defined in: [src/engine/render/components.ts:268](https://github.com/doughtnerd/
 shadowBias: number = 0.0005;
 ```
 
-Defined in: [src/engine/render/components.ts:280](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L280)
+Defined in: [src/engine/render/components.ts:281](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L281)
 
 The shadow map's depth bias, against shadow acne.
 
@@ -246,7 +247,7 @@ The shadow map's depth bias, against shadow acne.
 shadowMethod: LightShadowMethod = "auto";
 ```
 
-Defined in: [src/engine/render/components.ts:300](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L300)
+Defined in: [src/engine/render/components.ts:301](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L301)
 
 ADR 0783 §4 (Unreal's per-light Shadow Method): point, spot and area lights under many lights (WebGPU). `auto` follows
 the virtual shadow maps' nearest-first rule, `shadowMap` puts it first in line for a map, `traced` never takes one
@@ -260,7 +261,7 @@ the virtual shadow maps' nearest-first rule, `shadowMap` puts it first in line f
 shadowNormalBias: number = 0.02;
 ```
 
-Defined in: [src/engine/render/components.ts:283](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L283)
+Defined in: [src/engine/render/components.ts:284](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L284)
 
 The shadow map's normal bias, along the surface's normal.
 
@@ -272,7 +273,7 @@ The shadow map's normal bias, along the surface's normal.
 shadowQuality: LightShadowQuality = "pcf";
 ```
 
-Defined in: [src/engine/render/components.ts:274](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L274)
+Defined in: [src/engine/render/components.ts:275](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L275)
 
 ADR 0688: `pcss` softens shadows with distance from their caster (contact hardening), sized by `lightSize` or
 `sourceRadius`, on tiers with soft shadows; other tiers, and point lights, use `pcf`.
@@ -285,7 +286,7 @@ ADR 0688: `pcss` softens shadows with distance from their caster (contact harden
 shadowSoftness: number = 0.3;
 ```
 
-Defined in: [src/engine/render/components.ts:277](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L277)
+Defined in: [src/engine/render/components.ts:278](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L278)
 
 How soft shadow edges are, 0 (hard) to 1: PCF's kernel, or PCSS's light size (0.3 is the light's own size).
 
@@ -297,7 +298,7 @@ How soft shadow edges are, 0 (hard) to 1: PCF's kernel, or PCSS's light size (0.
 sourceRadius: number = 0.05;
 ```
 
-Defined in: [src/engine/render/components.ts:289](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L289)
+Defined in: [src/engine/render/components.ts:290](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L290)
 
 Spot, PCSS: the emitter's radius in metres.
 
@@ -333,7 +334,7 @@ Spot: how soft the cone's edge is, 0 (hard) to 1.
 sun: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:262](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L262)
+Defined in: [src/engine/render/components.ts:263](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L263)
 
 Directional: this is the World's sun (ADR 0393), the light shader graphs' Main Light nodes read. Its rotation
 places a procedural sky's sun, which colours it (ADR 0539), unless a `Sky` component runs the time of day. Without one flagged, the brightest directional light is the sun; with several, the
@@ -371,7 +372,7 @@ lights take `lux`; point and spot `lumen` or `candela`; area lights `lumen` or `
 volumetricIntensity: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:315](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L315)
+Defined in: [src/engine/render/components.ts:316](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L316)
 
 Directional, point and spot: how strongly the light lights volumetric fog (ADR 0675), times its intensity; 0 keeps
 it out of the fog. The sun's fog has its shadows; point and spot lights (the 8 nearest the camera) have none.

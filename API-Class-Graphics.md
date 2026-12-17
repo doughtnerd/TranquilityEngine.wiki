@@ -1,6 +1,6 @@
 # Class: Graphics
 
-Defined in: [src/engine/render/Graphics.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L31)
+Defined in: [src/engine/render/Graphics.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L59)
 
 ## Constructors
 
@@ -14,6 +14,22 @@ new Graphics(): Graphics;
 
 `Graphics`
 
+## Properties
+
+### clusters
+
+```ts
+static clusters: boolean = true;
+```
+
+Defined in: [src/engine/render/Graphics.ts:188](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L188)
+
+Whether cluster meshes draw through the GPU-culled cluster pipeline where the platform can (WebGPU; the default,
+`true`), or their classic LOD levels everywhere (`false`). Read every frame: flipping it needs no tier change and no
+rebuild. A debugging and benchmarking switch (ADR 0788, like Unreal's `r.Nanite 0`; the night-city bench's cluster
+station draws each view with it on and off); the tier's `clusterPixelError` and `clusterMemory` are the way to tune
+clusters. Not saved.
+
 ## Accessors
 
 ### autoDetected
@@ -24,7 +40,7 @@ new Graphics(): Graphics;
 get static autoDetected(): boolean;
 ```
 
-Defined in: [src/engine/render/Graphics.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L57)
+Defined in: [src/engine/render/Graphics.ts:85](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L85)
 
 True when the active tier was chosen by automatic detection (ADR 0055) rather than the player or the project's default.
 
@@ -42,7 +58,7 @@ True when the active tier was chosen by automatic detection (ADR 0055) rather th
 get static defaultQuality(): string;
 ```
 
-Defined in: [src/engine/render/Graphics.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L88)
+Defined in: [src/engine/render/Graphics.ts:116](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L116)
 
 The default tier: the one used until the player picks another. The project's default for this platform (`platformDefaults`) if it sets one, else `defaultTier`.
 
@@ -60,7 +76,7 @@ The default tier: the one used until the player picks another. The project's def
 get static frameStats(): FrameStats;
 ```
 
-Defined in: [src/engine/render/Graphics.ts:138](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L138)
+Defined in: [src/engine/render/Graphics.ts:166](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L166)
 
 The last frame the game's renderer drew (ADR 0780 §3.3): its own CPU time, GPU time (NaN where the GPU can't be
 timed), the time since the frame before, draw calls and triangles in every pass, the internal and output sizes and
@@ -74,6 +90,84 @@ editor's scene view doesn't write it; with several rendering Worlds it holds the
 
 ***
 
+### globalIllumination
+
+#### Get Signature
+
+```ts
+get static globalIllumination(): boolean;
+```
+
+Defined in: [src/engine/render/Graphics.ts:230](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L230)
+
+Whether indirect light is traced against the global distance field where the tier has it (`globalIllumination`,
+WebGPU; the default, `true`), or comes from lightmaps, probe volumes and SSGI everywhere (`false`). Like `clusters`,
+a debugging and benchmarking switch (ADR 0784 §12: the night-city bench's `gi=`): it needs no tier change,
+`Graphics.tier` reads `globalIllumination` and `tracedReflections` "off" while it is off, and it isn't saved.
+
+##### Returns
+
+`boolean`
+
+#### Set Signature
+
+```ts
+set static globalIllumination(on): void;
+```
+
+Defined in: [src/engine/render/Graphics.ts:234](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L234)
+
+##### Parameters
+
+###### on
+
+`boolean`
+
+##### Returns
+
+`void`
+
+***
+
+### manyLights
+
+#### Get Signature
+
+```ts
+get static manyLights(): boolean;
+```
+
+Defined in: [src/engine/render/Graphics.ts:213](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L213)
+
+Whether local lights are sampled per pixel with traced shadows where the tier has it (`manyLights`, WebGPU with
+TAA; the default, `true`), or lit by the clustered loop with shadow maps everywhere (`false`). Like `clusters`, a
+debugging and benchmarking switch (ADR 0783 §11: the night-city bench's `lights=sampled|clustered`): it needs no tier
+change, `Graphics.tier` reads `manyLights` "off" while it is off, and it isn't saved.
+
+##### Returns
+
+`boolean`
+
+#### Set Signature
+
+```ts
+set static manyLights(on): void;
+```
+
+Defined in: [src/engine/render/Graphics.ts:217](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L217)
+
+##### Parameters
+
+###### on
+
+`boolean`
+
+##### Returns
+
+`void`
+
+***
+
 ### platform
 
 #### Get Signature
@@ -82,7 +176,7 @@ editor's scene view doesn't write it; with several rendering Worlds it holds the
 get static platform(): Platform;
 ```
 
-Defined in: [src/engine/render/Graphics.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L93)
+Defined in: [src/engine/render/Graphics.ts:121](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L121)
 
 Where the game runs (desktop, mobile or web), as detected when the project was configured.
 
@@ -100,7 +194,7 @@ Where the game runs (desktop, mobile or web), as detected when the project was c
 get static quality(): string;
 ```
 
-Defined in: [src/engine/render/Graphics.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L98)
+Defined in: [src/engine/render/Graphics.ts:126](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L126)
 
 The active tier's name. Setting it applies that tier now and saves it as the player's choice; an unknown name is ignored with a warning.
 
@@ -114,7 +208,7 @@ The active tier's name. Setting it applies that tier now and saves it as the pla
 set static quality(name): void;
 ```
 
-Defined in: [src/engine/render/Graphics.ts:102](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L102)
+Defined in: [src/engine/render/Graphics.ts:130](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L130)
 
 ##### Parameters
 
@@ -136,9 +230,10 @@ Defined in: [src/engine/render/Graphics.ts:102](https://github.com/doughtnerd/Tr
 get static tier(): Readonly<QualityTier>;
 ```
 
-Defined in: [src/engine/render/Graphics.ts:161](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L161)
+Defined in: [src/engine/render/Graphics.ts:262](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L262)
 
-The active tier's settings.
+The active tier's settings (with `virtualShadows`, `manyLights`, `globalIllumination` and `tracedReflections` off
+while their switches are).
 
 ##### Returns
 
@@ -154,13 +249,52 @@ The active tier's settings.
 get static tiers(): readonly string[];
 ```
 
-Defined in: [src/engine/render/Graphics.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L83)
+Defined in: [src/engine/render/Graphics.ts:111](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L111)
 
 The tiers' names, lowest first.
 
 ##### Returns
 
 readonly `string`[]
+
+***
+
+### tracedReflections
+
+#### Get Signature
+
+```ts
+get static tracedReflections(): boolean;
+```
+
+Defined in: [src/engine/render/Graphics.ts:247](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L247)
+
+Whether reflections are traced against the distance field where the tier has them (`tracedReflections`, WebGPU with
+`globalIllumination` on; the default, `true`), or come from SSR and reflection probes (`false`). Like
+`globalIllumination`, a debugging and benchmarking switch (ADR 0784 §12: the night-city bench's `reflections=`): it
+needs no tier change, `Graphics.tier` reads `tracedReflections` "off" while it is off, and it isn't saved.
+
+##### Returns
+
+`boolean`
+
+#### Set Signature
+
+```ts
+set static tracedReflections(on): void;
+```
+
+Defined in: [src/engine/render/Graphics.ts:251](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L251)
+
+##### Parameters
+
+###### on
+
+`boolean`
+
+##### Returns
+
+`void`
 
 ***
 
@@ -172,7 +306,7 @@ readonly `string`[]
 get static upscaling(): UpscaleMode | null;
 ```
 
-Defined in: [src/engine/render/Graphics.ts:115](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L115)
+Defined in: [src/engine/render/Graphics.ts:143](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L143)
 
 The player's upscaling choice (ADR 0780 §1.7), over the active tier's `upscaling`: `"nativeAA"` draws every pixel,
 `"quality"`, `"balanced"`, `"performance"` and `"ultraPerformance"` draw the 3D scene at 1/1.5, 1/1.7, 1/2 and 1/3
@@ -190,13 +324,52 @@ choice, as `quality` does; an unknown mode is ignored with a warning.
 set static upscaling(mode): void;
 ```
 
-Defined in: [src/engine/render/Graphics.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L119)
+Defined in: [src/engine/render/Graphics.ts:147](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L147)
 
 ##### Parameters
 
 ###### mode
 
 [`UpscaleMode`](API-Type-UpscaleMode) \| `null`
+
+##### Returns
+
+`void`
+
+***
+
+### virtualShadows
+
+#### Get Signature
+
+```ts
+get static virtualShadows(): boolean;
+```
+
+Defined in: [src/engine/render/Graphics.ts:196](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L196)
+
+Whether the sun and the shadowed local lights cast through virtual shadow maps where the tier has them
+(`virtualShadows`, WebGPU; the default, `true`), or through cascades and shadow maps everywhere (`false`). Like
+`clusters`, a debugging and benchmarking switch (ADR 0782 §10: the night-city bench's `shadows=vsm|cascades`): it
+needs no tier change, `Graphics.tier` reads `virtualShadows` false while it is off, and it isn't saved.
+
+##### Returns
+
+`boolean`
+
+#### Set Signature
+
+```ts
+set static virtualShadows(on): void;
+```
+
+Defined in: [src/engine/render/Graphics.ts:200](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L200)
+
+##### Parameters
+
+###### on
+
+`boolean`
 
 ##### Returns
 
@@ -210,7 +383,7 @@ Defined in: [src/engine/render/Graphics.ts:119](https://github.com/doughtnerd/Tr
 static detectQuality(): string;
 ```
 
-Defined in: [src/engine/render/Graphics.ts:66](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L66)
+Defined in: [src/engine/render/Graphics.ts:94](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Graphics.ts#L94)
 
 The tier the machine's GPU suggests (ADR 0055), among the project's tiers: a guess from the
 GPU's name, cores and memory, where "the default" is this platform's default tier. It doesn't

@@ -104,6 +104,18 @@ once its error projects under this ÷ `lodBias`. Low 2, Medium 1.5, High and Ult
 
 ***
 
+### collidersPerFrame
+
+```ts
+collidersPerFrame: number;
+```
+
+Defined in: [src/engine/core/graphics.ts:355](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L355)
+
+Static colliders a streamed cell adds or removes a frame (ADR 0786 §1.5; a whole number, 16–4096). Low 128, others 256.
+
+***
+
 ### contactShadows
 
 ```ts
@@ -139,6 +151,66 @@ Defined in: [src/engine/core/graphics.ts:305](https://github.com/doughtnerd/Tran
 
 The most forward cookie lights a camera draws with their cookie, nearest first (ADR 0785 §2.4; a whole number,
 0–64): past it a light draws without its cookie. Low 4, Medium 8, High 16, Ultra 32; a tier written before it reads 0.
+
+***
+
+### crowdDensity
+
+```ts
+crowdDensity: number;
+```
+
+Defined in: [src/engine/core/graphics.ts:364](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L364)
+
+Scales crowds' agents per metre of lane (ADR 0786 §4.8; 0–4). Low 0.25, Medium 0.5, High 1, Ultra 1.5.
+
+***
+
+### crowdHeroes
+
+```ts
+crowdHeroes: number;
+```
+
+Defined in: [src/engine/core/graphics.ts:370](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L370)
+
+Pooled entities near agents are promoted to (ADR 0786 §4.4; a whole number, 0–64). Low 4, Medium 8, High 16, Ultra 32.
+
+***
+
+### crowdMaxVisible
+
+```ts
+crowdMaxVisible: number;
+```
+
+Defined in: [src/engine/core/graphics.ts:368](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L368)
+
+The most crowd agents drawn where the GPU can't cull them (WebGL2 and fallbacks; ADR 0786 §4.5; a whole number, 0–20000). Low 250, Medium 500, High 1000, Ultra 2000.
+
+***
+
+### crowdShadows
+
+```ts
+crowdShadows: CrowdShadows;
+```
+
+Defined in: [src/engine/core/graphics.ts:372](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L372)
+
+Which crowd tiers cast shadows (ADR 0786 §4.6): `near` promoted and near skinned agents, `all` the skinned far ones too. Ultra `all`, others `near`.
+
+***
+
+### crowdTierDistances
+
+```ts
+crowdTierDistances: number;
+```
+
+Defined in: [src/engine/core/graphics.ts:366](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L366)
+
+Scales the crowd tier distances (ADR 0786 §4.4; 0.25–4). Low 0.5, Medium 0.75, High 1, Ultra 1.25.
 
 ***
 
@@ -246,6 +318,18 @@ resolution like the rest.
 
 ***
 
+### hlodFadeFrames
+
+```ts
+hlodFadeFrames: number;
+```
+
+Defined in: [src/engine/core/graphics.ts:362](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L362)
+
+Frames an HLOD proxy and its cells crossfade over (ADR 0786 §2.1; a whole number, 0–32; 0 switches at once). Low 0, others 8.
+
+***
+
 ### lights2D
 
 ```ts
@@ -306,6 +390,18 @@ Defined in: [src/engine/core/graphics.ts:316](https://github.com/doughtnerd/Tran
 Local lights sampled per pixel with traced shadows (ADR 0783 §9; WebGPU with the upscaler's `taa`): off keeps the
 clustered loop; low, medium and high sample more (`render/lights/manyLightRules.ts`). Low and Medium off, High
 medium, Ultra high; a tier written before it reads off.
+
+***
+
+### maxLoadingCells
+
+```ts
+maxLoadingCells: number;
+```
+
+Defined in: [src/engine/core/graphics.ts:353](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L353)
+
+Cells loading at once (ADR 0786 §1.5; a whole number, 1–16; Unreal's `MaxLoadingStreamingCells`). Low 2, others 4.
 
 ***
 
@@ -549,6 +645,32 @@ ssr: ScreenEffectQuality;
 Defined in: [src/engine/core/graphics.ts:237](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L237)
 
 Screen-space reflections (ADR 0687; needs `postProcessing`): off, or low (half-res, 32 steps), medium (half-res, 64), high (full-res, 128).
+
+***
+
+### streamingBudgetMs
+
+```ts
+streamingBudgetMs: number;
+```
+
+Defined in: [src/engine/core/graphics.ts:351](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L351)
+
+World partition's streaming time on the game thread a frame, milliseconds (ADR 0786 §1.5, §1.11; 0.25–16): past it
+the service starts no new work until the next frame. Low 1, Medium 1.5, High and Ultra 2.
+
+***
+
+### streamingMemory
+
+```ts
+streamingMemory: number;
+```
+
+Defined in: [src/engine/core/graphics.ts:360](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L360)
+
+Streamed cells' and their assets' memory in MB (ADR 0786 §1.5, §1.11; a whole number, 128–16384): past it, assets
+no loaded cell uses are released, oldest first. Low 256, Medium 512, High 1024, Ultra 2048.
 
 ***
 
