@@ -56,7 +56,7 @@ False for the shared Material of an asset, true for copies.
 clear(name): void;
 ```
 
-Defined in: [src/engine/render/Material.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L119)
+Defined in: [src/engine/render/Material.ts:124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L124)
 
 Go back to the asset's value for `name`.
 
@@ -78,7 +78,7 @@ Go back to the asset's value for `name`.
 clearAll(): void;
 ```
 
-Defined in: [src/engine/render/Material.ts:124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L124)
+Defined in: [src/engine/render/Material.ts:129](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L129)
 
 Go back to the asset's values and keywords.
 
@@ -94,7 +94,7 @@ Go back to the asset's values and keywords.
 clearKeyword(name): void;
 ```
 
-Defined in: [src/engine/render/Material.ts:153](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L153)
+Defined in: [src/engine/render/Material.ts:158](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L158)
 
 Go back to the asset's value for a keyword.
 
@@ -116,7 +116,7 @@ Go back to the asset's value for a keyword.
 clone(): Material;
 ```
 
-Defined in: [src/engine/render/Material.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L73)
+Defined in: [src/engine/render/Material.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L78)
 
 An independent instance with the same asset, values and keywords.
 
@@ -132,7 +132,7 @@ An independent instance with the same asset, values and keywords.
 getColor(name): Color | undefined;
 ```
 
-Defined in: [src/engine/render/Material.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L96)
+Defined in: [src/engine/render/Material.ts:101](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L101)
 
 The colour this Material sets for `name`, or undefined when it reads the asset's.
 
@@ -154,7 +154,7 @@ The colour this Material sets for `name`, or undefined when it reads the asset's
 getFloat(name): number | undefined;
 ```
 
-Defined in: [src/engine/render/Material.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L100)
+Defined in: [src/engine/render/Material.ts:105](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L105)
 
 #### Parameters
 
@@ -174,7 +174,7 @@ Defined in: [src/engine/render/Material.ts:100](https://github.com/doughtnerd/Tr
 getKeyword(name): KeywordValue | undefined;
 ```
 
-Defined in: [src/engine/render/Material.ts:143](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L143)
+Defined in: [src/engine/render/Material.ts:148](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L148)
 
 The keyword's value this Material sets, or undefined when it reads the asset's.
 
@@ -196,7 +196,7 @@ The keyword's value this Material sets, or undefined when it reads the asset's.
 getTexture(name): string | undefined;
 ```
 
-Defined in: [src/engine/render/Material.ts:108](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L108)
+Defined in: [src/engine/render/Material.ts:113](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L113)
 
 #### Parameters
 
@@ -220,7 +220,7 @@ getVector(name):
   | undefined;
 ```
 
-Defined in: [src/engine/render/Material.ts:104](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L104)
+Defined in: [src/engine/render/Material.ts:109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L109)
 
 #### Parameters
 
@@ -243,7 +243,7 @@ Defined in: [src/engine/render/Material.ts:104](https://github.com/doughtnerd/Tr
 hasOverride(name): boolean;
 ```
 
-Defined in: [src/engine/render/Material.ts:114](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L114)
+Defined in: [src/engine/render/Material.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L119)
 
 Whether this Material sets `name` itself.
 
@@ -265,7 +265,7 @@ Whether this Material sets `name` itself.
 isKeywordEnabled(name): boolean;
 ```
 
-Defined in: [src/engine/render/Material.ts:148](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L148)
+Defined in: [src/engine/render/Material.ts:153](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L153)
 
 Whether this Material switches an on/off keyword on.
 
@@ -287,7 +287,7 @@ Whether this Material switches an on/off keyword on.
 setColor(name, color): void;
 ```
 
-Defined in: [src/engine/render/Material.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L80)
+Defined in: [src/engine/render/Material.ts:85](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L85)
 
 #### Parameters
 
@@ -311,7 +311,7 @@ Defined in: [src/engine/render/Material.ts:80](https://github.com/doughtnerd/Tra
 setFloat(name, value): void;
 ```
 
-Defined in: [src/engine/render/Material.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L83)
+Defined in: [src/engine/render/Material.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L88)
 
 #### Parameters
 
@@ -335,7 +335,7 @@ Defined in: [src/engine/render/Material.ts:83](https://github.com/doughtnerd/Tra
 setKeyword(name, value): void;
 ```
 
-Defined in: [src/engine/render/Material.ts:136](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L136)
+Defined in: [src/engine/render/Material.ts:141](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L141)
 
 Set a keyword (ADR 0106): `true`/`false` for an on/off keyword, a value's name for an enum keyword.
 Each combination is its own shader variant; mark keywords scripts switch with `"variants": "all"` so
@@ -363,7 +363,7 @@ warm-up compiles them before they're needed.
 setTexture(name, path): void;
 ```
 
-Defined in: [src/engine/render/Material.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L91)
+Defined in: [src/engine/render/Material.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L96)
 
 A texture property: an image's asset path ("" for none).
 
@@ -389,7 +389,7 @@ A texture property: an image's asset path ("" for none).
 setVector(name, value): void;
 ```
 
-Defined in: [src/engine/render/Material.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L87)
+Defined in: [src/engine/render/Material.ts:92](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/Material.ts#L92)
 
 A vector property: a `Vector2`, `Vector3`, or 2–4 numbers (a vector4).
 

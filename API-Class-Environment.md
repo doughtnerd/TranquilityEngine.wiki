@@ -1,6 +1,6 @@
 # Class: Environment
 
-Defined in: [src/engine/render/components.ts:536](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L536)
+Defined in: [src/engine/render/components.ts:548](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L548)
 
 The scene environment (ADR 0053): image-based lighting and the skybox. One per World; the first
 active one wins. Without one, lit materials reflect the built-in studio room.
@@ -33,7 +33,7 @@ new Environment(): Environment;
 indirectLighting: IndirectLighting = "auto";
 ```
 
-Defined in: [src/engine/render/components.ts:559](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L559)
+Defined in: [src/engine/render/components.ts:571](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L571)
 
 Where the scene's bounced light comes from (ADR 0784 §8). `auto`: on quality tiers with dynamic global illumination
 (WebGPU), it is traced each frame and the scene's lightmaps and baked light probes aren't read; elsewhere the bake
@@ -47,7 +47,7 @@ lights it. `baked`: the bake lights it on every tier, for a scene whose bake was
 intensity: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:540](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L540)
+Defined in: [src/engine/render/components.ts:552](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L552)
 
 Strength of the environment lighting (1 = unchanged).
 
@@ -59,7 +59,7 @@ Strength of the environment lighting (1 = unchanged).
 map: string = "";
 ```
 
-Defined in: [src/engine/render/components.ts:538](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L538)
+Defined in: [src/engine/render/components.ts:550](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L550)
 
 An .hdr, .exr, .png or .jpg equirectangular image, an .env/.dds cube or a .cubemap.json (ADR 0113), or a .sky.json procedural sky (ADR 0112). Empty: the built-in studio room.
 
@@ -71,7 +71,7 @@ An .hdr, .exr, .png or .jpg equirectangular image, an .env/.dds cube or a .cubem
 rotation: number = 0;
 ```
 
-Defined in: [src/engine/render/components.ts:548](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L548)
+Defined in: [src/engine/render/components.ts:560](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L560)
 
 Rotation of the environment around the Y axis, in degrees.
 
@@ -83,7 +83,7 @@ Rotation of the environment around the Y axis, in degrees.
 skybox: boolean = true;
 ```
 
-Defined in: [src/engine/render/components.ts:542](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L542)
+Defined in: [src/engine/render/components.ts:554](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L554)
 
 Draw the map as the background. Off keeps the camera's background colour.
 
@@ -95,7 +95,7 @@ Draw the map as the background. Off keeps the camera's background colour.
 skyboxBlur: number = 0;
 ```
 
-Defined in: [src/engine/render/components.ts:546](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L546)
+Defined in: [src/engine/render/components.ts:558](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L558)
 
 Blur of the skybox, 0 to 1.
 
@@ -107,7 +107,7 @@ Blur of the skybox, 0 to 1.
 skyboxIntensity: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:544](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L544)
+Defined in: [src/engine/render/components.ts:556](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L556)
 
 Brightness of the skybox (1 = unchanged).
 

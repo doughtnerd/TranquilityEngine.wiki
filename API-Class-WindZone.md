@@ -1,6 +1,6 @@
 # Class: WindZone
 
-Defined in: [src/engine/render/components.ts:704](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L704)
+Defined in: [src/engine/render/components.ts:716](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L716)
 
 A wind source (ADR 0761 §5, as Unity's WindZone): wind blowing along the node's forward (+Z), what sways the grass and
 plants a terrain's layers grow. Directional: it blows the same everywhere. A scene uses one: the strongest when it
@@ -34,7 +34,7 @@ new WindZone(): WindZone;
 pulseFrequency: number = 0.2;
 ```
 
-Defined in: [src/engine/render/components.ts:713](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L713)
+Defined in: [src/engine/render/components.ts:725](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L725)
 
 How often the wind pulses, in hertz.
 
@@ -46,7 +46,7 @@ How often the wind pulses, in hertz.
 strength: number = 3;
 ```
 
-Defined in: [src/engine/render/components.ts:707](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L707)
+Defined in: [src/engine/render/components.ts:719](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L719)
 
 The wind's speed in metres per second.
 
@@ -58,7 +58,7 @@ The wind's speed in metres per second.
 turbulence: number = 0.5;
 ```
 
-Defined in: [src/engine/render/components.ts:710](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L710)
+Defined in: [src/engine/render/components.ts:722](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L722)
 
 How much gusts vary it, 0 (steady) to 1 (gusts as strong as the wind).
 

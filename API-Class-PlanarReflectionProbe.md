@@ -1,6 +1,6 @@
 # Class: PlanarReflectionProbe
 
-Defined in: [src/engine/render/components.ts:768](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L768)
+Defined in: [src/engine/render/components.ts:780](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L780)
 
 A mirror for planar reflections (ADR 0785 §1, HDRP's Planar Reflection Probe): a rectangle in the node's XY plane,
 its normal the node's +Z. Smooth, flat surfaces (floors, water, glass) near it reflect a mirrored render of the scene
@@ -35,7 +35,7 @@ new PlanarReflectionProbe(): PlanarReflectionProbe;
 clipOffset: number = 0.02;
 ```
 
-Defined in: [src/engine/render/components.ts:786](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L786)
+Defined in: [src/engine/render/components.ts:798](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L798)
 
 Metres the clip plane sits below the mirror, so contact seams don't show.
 
@@ -47,7 +47,7 @@ Metres the clip plane sits below the mirror, so contact seams don't show.
 cullingMask: number = EVERYTHING;
 ```
 
-Defined in: [src/engine/render/components.ts:791](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L791)
+Defined in: [src/engine/render/components.ts:803](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L803)
 
 The layers the mirrored view draws (HDRP's Culling Mask): leave out small props to save draws.
 
@@ -59,7 +59,7 @@ The layers the mirrored view draws (HDRP's Culling Mask): leave out small props 
 far: number = 0;
 ```
 
-Defined in: [src/engine/render/components.ts:788](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L788)
+Defined in: [src/engine/render/components.ts:800](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L800)
 
 Far distance of the mirrored view in metres; 0 uses the viewing camera's.
 
@@ -71,7 +71,7 @@ Far distance of the mirrored view in metres; 0 uses the viewing camera's.
 influenceDepth: number = 0.5;
 ```
 
-Defined in: [src/engine/render/components.ts:773](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L773)
+Defined in: [src/engine/render/components.ts:785](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L785)
 
 How far off the plane, in metres, a surface may lie and still take the probe (HDRP's influence volume, as a slab).
 
@@ -83,7 +83,7 @@ How far off the plane, in metres, a surface may lie and still take the probe (HD
 intensity: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:775](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L775)
+Defined in: [src/engine/render/components.ts:787](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L787)
 
 Multiplier of the reflection (1 = default).
 
@@ -95,7 +95,7 @@ Multiplier of the reflection (1 = default).
 maxRoughness: number = 0.5;
 ```
 
-Defined in: [src/engine/render/components.ts:795](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L795)
+Defined in: [src/engine/render/components.ts:807](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L807)
 
 Receivers rougher than this ignore the probe and use reflection probes, 0 to 1.
 
@@ -107,7 +107,7 @@ Receivers rougher than this ignore the probe and use reflection probes, 0 to 1.
 refresh: PlanarRefresh = "everyFrame";
 ```
 
-Defined in: [src/engine/render/components.ts:781](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L781)
+Defined in: [src/engine/render/components.ts:793](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L793)
 
 `everyFrame` renders the mirrored view each frame; `onEnable` once when the probe turns on; `onDemand` only when
 `capture()` is called (HDRP's Realtime Mode).
@@ -120,7 +120,7 @@ Defined in: [src/engine/render/components.ts:781](https://github.com/doughtnerd/
 resolution: PlanarResolution = "tier";
 ```
 
-Defined in: [src/engine/render/components.ts:784](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L784)
+Defined in: [src/engine/render/components.ts:796](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L796)
 
 The mirrored view's size: `tier` takes the quality tier's share of the camera's internal size, or a fixed fraction of it.
 
@@ -132,7 +132,7 @@ The mirrored view's size: `tier` takes the quality tier's share of the camera's 
 roughReflections: boolean = true;
 ```
 
-Defined in: [src/engine/render/components.ts:793](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L793)
+Defined in: [src/engine/render/components.ts:805](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L805)
 
 Builds the mip chain rough receivers read; off is a pure mirror, cheaper (HDRP's Rough Reflections).
 
@@ -144,7 +144,7 @@ Builds the mip chain rough receivers read; off is a pure mirror, cheaper (HDRP's
 size: Vector2;
 ```
 
-Defined in: [src/engine/render/components.ts:771](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L771)
+Defined in: [src/engine/render/components.ts:783](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L783)
 
 The mirror's rectangle in the node's XY plane, in metres.
 
@@ -352,7 +352,7 @@ Throws for a World no Engine owns.
 capture(): void;
 ```
 
-Defined in: [src/engine/render/components.ts:801](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L801)
+Defined in: [src/engine/render/components.ts:813](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L813)
 
 Redraw the mirrored view on the next frame: how an `onDemand` probe refreshes.
 

@@ -1,6 +1,6 @@
 # Class: LensFlare
 
-Defined in: [src/engine/render/components.ts:816](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L816)
+Defined in: [src/engine/render/components.ts:828](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L828)
 
 A lens flare at its node, usually on a light (ADR 0785 §4.2, HDRP's Lens Flare (SRP)): the elements of a
 `*.lensflare.json` asset drawn along the axis from the light through the screen's centre, hidden where the light is
@@ -34,7 +34,7 @@ new LensFlare(): LensFlare;
 allowOffScreen: boolean = false;
 ```
 
-Defined in: [src/engine/render/components.ts:842](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L842)
+Defined in: [src/engine/render/components.ts:854](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L854)
 
 Whether a light just off the screen still flares: its off-screen test points count as visible.
 
@@ -46,7 +46,7 @@ Whether a light just off the screen still flares: its off-screen test points cou
 attenuationByLightShape: boolean = true;
 ```
 
-Defined in: [src/engine/render/components.ts:824](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L824)
+Defined in: [src/engine/render/components.ts:836](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L836)
 
 On a spot light: no flare when the camera sees the light from behind or the side, outside its cone.
 
@@ -58,7 +58,7 @@ On a spot light: no flare when the camera sees the light from behind or the side
 distanceFade: Vector2;
 ```
 
-Defined in: [src/engine/render/components.ts:827](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L827)
+Defined in: [src/engine/render/components.ts:839](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L839)
 
 Metres from the camera where the flare starts to fade and where it is gone; start at or past end: no fade.
 
@@ -70,7 +70,7 @@ Metres from the camera where the flare starts to fade and where it is gone; star
 flare: string = "";
 ```
 
-Defined in: [src/engine/render/components.ts:818](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L818)
+Defined in: [src/engine/render/components.ts:830](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L830)
 
 The lens flare asset (`asset:flares/sun.lensflare.json`). Empty: nothing is drawn.
 
@@ -82,7 +82,7 @@ The lens flare asset (`asset:flares/sun.lensflare.json`). Empty: nothing is draw
 intensity: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:820](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L820)
+Defined in: [src/engine/render/components.ts:832](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L832)
 
 Multiplier of every element's brightness (1 = default).
 
@@ -94,7 +94,7 @@ Multiplier of every element's brightness (1 = default).
 occlusion: boolean = true;
 ```
 
-Defined in: [src/engine/render/components.ts:834](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L834)
+Defined in: [src/engine/render/components.ts:846](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L846)
 
 Hides the flare where geometry covers the light (a depth test of `occlusionSamples` points; HDRP's Occlusion).
 
@@ -106,7 +106,7 @@ Hides the flare where geometry covers the light (a depth test of `occlusionSampl
 occlusionOffset: number = 0.05;
 ```
 
-Defined in: [src/engine/render/components.ts:840](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L840)
+Defined in: [src/engine/render/components.ts:852](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L852)
 
 Metres the test points are moved toward the camera, so the light's own housing doesn't hide it.
 
@@ -118,7 +118,7 @@ Metres the test points are moved toward the camera, so the light's own housing d
 occlusionRadius: number = 0.1;
 ```
 
-Defined in: [src/engine/render/components.ts:836](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L836)
+Defined in: [src/engine/render/components.ts:848](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L848)
 
 Radius, in metres, of the disc of test points around the light.
 
@@ -130,7 +130,7 @@ Radius, in metres, of the disc of test points around the light.
 occlusionSamples: number = 16;
 ```
 
-Defined in: [src/engine/render/components.ts:838](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L838)
+Defined in: [src/engine/render/components.ts:850](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L850)
 
 How many points are tested (16 = default): more gives a smoother fade as the light passes behind an edge.
 
@@ -142,7 +142,7 @@ How many points are tested (16 = default): more gives a smoother fade as the lig
 scale: number = 1;
 ```
 
-Defined in: [src/engine/render/components.ts:822](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L822)
+Defined in: [src/engine/render/components.ts:834](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L834)
 
 Multiplier of every element's size (1 = default).
 
@@ -154,7 +154,7 @@ Multiplier of every element's size (1 = default).
 scaleByDistance: Vector2;
 ```
 
-Defined in: [src/engine/render/components.ts:830](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L830)
+Defined in: [src/engine/render/components.ts:842](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L842)
 
 The flare's scale at the start and at the end of `distanceFade`, as multipliers of `scale` (1, 1 = unchanged).
 
@@ -166,7 +166,7 @@ The flare's scale at the start and at the end of `distanceFade`, as multipliers 
 screenEdgeFade: number = 0.1;
 ```
 
-Defined in: [src/engine/render/components.ts:832](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L832)
+Defined in: [src/engine/render/components.ts:844](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/components.ts#L844)
 
 The share of the screen's half-size, at its edge, over which the flare fades out (0: none; 0.1 = default).
 

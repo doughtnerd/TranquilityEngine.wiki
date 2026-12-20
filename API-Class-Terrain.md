@@ -1,6 +1,6 @@
 # Class: Terrain
 
-Defined in: [src/plugins/terrain/runtime/Terrain.ts:27](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L27)
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L46)
 
 Base class for everything attached to a node: built-in engine components and user
 GameBehaviors (ADR 0007, 0009). Instances are created by the engine
@@ -13,6 +13,7 @@ GameBehaviors (ADR 0007, 0009). Instances are created by the engine
 ## Implements
 
 - `HeightfieldSource3D`
+- `BakedSurfaceSource`
 
 ## Constructors
 
@@ -38,7 +39,36 @@ new Terrain(): Terrain;
 castShadows: boolean = true;
 ```
 
-Defined in: [src/plugins/terrain/runtime/Terrain.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L31)
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L50)
+
+***
+
+### contributeGI
+
+```ts
+contributeGI: boolean = true;
+```
+
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:58](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L58)
+
+Whether baked lighting traces it (ADR 0690 as amended, 2026-12-19): it shadows and bounces light into the scene's
+lightmaps and baked probes. On by default, as Unreal's landscapes are static.
+
+#### Implementation of
+
+`BakedSurfaceSource.contributeGI`
+
+***
+
+### lightmapScale
+
+```ts
+lightmapScale: number = 1;
+```
+
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:67](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L67)
+
+ADR 0808: lightmap texels per heightmap cell (Unreal's landscape Static Lighting Resolution): 1 is one a cell.
 
 ***
 
@@ -48,7 +78,20 @@ Defined in: [src/plugins/terrain/runtime/Terrain.ts:31](https://github.com/dough
 lodBias: number = 1;
 ```
 
-Defined in: [src/plugins/terrain/runtime/Terrain.ts:33](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L33)
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L52)
+
+***
+
+### receiveGI
+
+```ts
+receiveGI: "lightmaps" | "lightProbes" = "lightmaps";
+```
+
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L64)
+
+ADR 0808 (Unity's "Receive Global Illumination", Unreal's landscape lightmaps): where it gets its own baked light.
+`lightmaps`: a lightmap of its own. `lightProbes`: none; it still shadows and bounces light in the bake.
 
 ***
 
@@ -58,7 +101,7 @@ Defined in: [src/plugins/terrain/runtime/Terrain.ts:33](https://github.com/dough
 terrain: string = "";
 ```
 
-Defined in: [src/plugins/terrain/runtime/Terrain.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L29)
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L48)
 
 ***
 
@@ -68,7 +111,7 @@ Defined in: [src/plugins/terrain/runtime/Terrain.ts:29](https://github.com/dough
 tile: number[] = [];
 ```
 
-Defined in: [src/plugins/terrain/runtime/Terrain.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L40)
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L74)
 
 Its grid key `[ix, iz]` when it is one tile of a tiled world (ADR 0786 §1.9), placed at `key × size` beside tiles of
 the same size and resolution: its patches' levels then match its neighbours' along their shared edges. Empty: a
@@ -166,7 +209,7 @@ True when enabled, the node is active in the hierarchy, and the node is in a loa
 get loaded(): boolean;
 ```
 
-Defined in: [src/plugins/terrain/runtime/Terrain.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L48)
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:82](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L82)
 
 Whether the asset has loaded, so `heightAt` and `normalAt` have heights to read.
 
@@ -234,7 +277,7 @@ get size():
   | null;
 ```
 
-Defined in: [src/plugins/terrain/runtime/Terrain.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L53)
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:87](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L87)
 
 The terrain's extent in metres along its node's x and z (before the node's scale), or null until loaded.
 
@@ -317,13 +360,81 @@ Throws for a World no Engine owns.
 
 ## Methods
 
+### bakedSurface()
+
+```ts
+bakedSurface(spacing): BakedSurface | null;
+```
+
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:180](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L180)
+
+Its surface now, with vertices no further apart than about `spacing` metres where its own detail allows, or null
+while it can't be known yet (an asset still loading).
+
+#### Parameters
+
+##### spacing
+
+`number`
+
+#### Returns
+
+`BakedSurface` \| `null`
+
+#### Implementation of
+
+`BakedSurfaceSource.bakedSurface`
+
+***
+
+### bakedSurfaceReady()
+
+```ts
+bakedSurfaceReady(): Promise<void>;
+```
+
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:166](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L166)
+
+Settles once its surface can be known (its asset loaded): a bake, which may run where no frame does, waits for it.
+
+#### Returns
+
+`Promise`\<`void`\>
+
+#### Implementation of
+
+`BakedSurfaceSource.bakedSurfaceReady`
+
+***
+
+### bakedSurfaceSignature()
+
+```ts
+bakedSurfaceSignature(): string;
+```
+
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:170](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L170)
+
+Changes whenever `bakedSurface()` would give a different surface, and is the same in every session for the same
+surface (the bake's input hash, read again when a project opens). Empty while it can't be known (loading).
+
+#### Returns
+
+`string`
+
+#### Implementation of
+
+`BakedSurfaceSource.bakedSurfaceSignature`
+
+***
+
 ### heightAt()
 
 ```ts
 heightAt(x, z): number;
 ```
 
-Defined in: [src/plugins/terrain/runtime/Terrain.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L62)
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L96)
 
 The world height of the terrain's surface straight below (or above) world point (x, z): bilinear over its
 heightmap at full detail. Outside the terrain, the height at the nearest edge. NaN until the asset has loaded.
@@ -350,7 +461,7 @@ heightmap at full detail. Outside the terrain, the height at the nearest edge. N
 heightfield(): Heightfield3D | null;
 ```
 
-Defined in: [src/plugins/terrain/runtime/Terrain.ts:112](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L112)
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:146](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L146)
 
 The heightfield now, or null while it can't be known yet (an asset still loading). The same object while unchanged.
 
@@ -370,7 +481,7 @@ The heightfield now, or null while it can't be known yet (an asset still loading
 heightfieldSignature(): string;
 ```
 
-Defined in: [src/plugins/terrain/runtime/Terrain.ts:107](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L107)
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:141](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L141)
 
 Changes whenever `heightfield()` would give a different one (its heights, size or the asset it comes from).
 
@@ -427,7 +538,7 @@ normalAt(
 ): Vector3;
 ```
 
-Defined in: [src/plugins/terrain/runtime/Terrain.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L78)
+Defined in: [src/plugins/terrain/runtime/Terrain.ts:112](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/terrain/runtime/Terrain.ts#L112)
 
 The terrain's unit surface normal in world space below world point (x, z), into `out` when given. Straight up
 until the asset has loaded.
