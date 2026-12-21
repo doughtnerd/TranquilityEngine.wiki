@@ -47,6 +47,7 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [Graphics](API-Class-Graphics)
 - [HingeJoint](API-Class-HingeJoint)
 - [HingeJoint2D](API-Class-HingeJoint2D)
+- [IndoorFog](API-Class-IndoorFog)
 - [InitializationSystemGroup](API-Class-InitializationSystemGroup)
 - [Input](API-Class-Input)
 - [InputContext](API-Class-InputContext)
