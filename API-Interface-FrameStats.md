@@ -13,7 +13,7 @@ Frame statistics (ADR 0780 §3.3): one public, read-only object the renderer ref
 readonly backend: "none" | "webgpu" | "webgl2";
 ```
 
-Defined in: [src/engine/render/frameStats.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L22)
+Defined in: [src/engine/render/frameStats.ts:35](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L35)
 
 ***
 
@@ -23,7 +23,7 @@ Defined in: [src/engine/render/frameStats.ts:22](https://github.com/doughtnerd/T
 readonly clusterInstances: number;
 ```
 
-Defined in: [src/engine/render/frameStats.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L28)
+Defined in: [src/engine/render/frameStats.ts:41](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L41)
 
 Cluster mesh instances with at least one cluster drawn, summed over the frame's views (camera and shadow; an
 instance in two views counts twice). These three cluster counters (ADR 0788) are read back from the GPU, so they lag
@@ -37,7 +37,7 @@ the frame by 2–3 frames; they are 0 where clusters don't draw (WebGL2, a headl
 readonly clusters: number;
 ```
 
-Defined in: [src/engine/render/frameStats.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L30)
+Defined in: [src/engine/render/frameStats.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L43)
 
 Clusters drawn, over the frame's views (lags 2–3 frames; see `clusterInstances`).
 
@@ -49,7 +49,7 @@ Clusters drawn, over the frame's views (lags 2–3 frames; see `clusterInstances
 readonly clusterTriangles: number;
 ```
 
-Defined in: [src/engine/render/frameStats.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L32)
+Defined in: [src/engine/render/frameStats.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L45)
 
 Triangles drawn through clusters, over the frame's views (lags 2–3 frames; see `clusterInstances`).
 
@@ -73,7 +73,7 @@ The renderer's own frame work, frame start to submit, on its thread (ms).
 readonly drawCalls: number;
 ```
 
-Defined in: [src/engine/render/frameStats.ts:13](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L13)
+Defined in: [src/engine/render/frameStats.ts:26](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L26)
 
 Draw calls in every pass this frame.
 
@@ -109,7 +109,7 @@ GPU time (WebGPU timestamps or a WebGL timer query), or NaN when unavailable (ms
 readonly internalHeight: number;
 ```
 
-Defined in: [src/engine/render/frameStats.ts:17](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L17)
+Defined in: [src/engine/render/frameStats.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L30)
 
 ***
 
@@ -119,7 +119,7 @@ Defined in: [src/engine/render/frameStats.ts:17](https://github.com/doughtnerd/T
 readonly internalWidth: number;
 ```
 
-Defined in: [src/engine/render/frameStats.ts:16](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L16)
+Defined in: [src/engine/render/frameStats.ts:29](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L29)
 
 ***
 
@@ -129,7 +129,7 @@ Defined in: [src/engine/render/frameStats.ts:16](https://github.com/doughtnerd/T
 readonly lightCountersLate: number;
 ```
 
-Defined in: [src/engine/render/frameStats.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L52)
+Defined in: [src/engine/render/frameStats.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L65)
 
 Frames between the frame the many-lights GPU counters describe and this one.
 
@@ -141,7 +141,7 @@ Frames between the frame the many-lights GPU counters describe and this one.
 readonly lightEnergy: number;
 ```
 
-Defined in: [src/engine/render/frameStats.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L48)
+Defined in: [src/engine/render/frameStats.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L61)
 
 The mean luminance of the sampled lights' lighting (pre-exposed, diffuse and specular, over the internal viewport),
 summed over the views; measured only while read: the first read after a quiet spell gives 0, then the value a few
@@ -155,7 +155,7 @@ frames on (lags; see `sampledLights`).
 readonly lightGridIndices: number;
 ```
 
-Defined in: [src/engine/render/frameStats.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L40)
+Defined in: [src/engine/render/frameStats.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L53)
 
 Light indices the many-lights grid stored, summed over the frame's views (lags; see `sampledLights`).
 
@@ -167,7 +167,7 @@ Light indices the many-lights grid stored, summed over the frame's views (lags; 
 readonly lightPagesRequested: number;
 ```
 
-Defined in: [src/engine/render/frameStats.ts:42](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L42)
+Defined in: [src/engine/render/frameStats.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L55)
 
 Virtual shadow map pages the sampled lights' rays requested, summed over the views (lags; see `sampledLights`).
 
@@ -179,7 +179,7 @@ Virtual shadow map pages the sampled lights' rays requested, summed over the vie
 readonly lightReferenceFrames: number;
 ```
 
-Defined in: [src/engine/render/frameStats.ts:50](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L50)
+Defined in: [src/engine/render/frameStats.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L63)
 
 Frames the many-lights reference mode has accumulated on a still camera (0 out of it; up to 64).
 
@@ -191,7 +191,7 @@ Frames the many-lights reference mode has accumulated on a still camera (0 out o
 readonly outputHeight: number;
 ```
 
-Defined in: [src/engine/render/frameStats.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L19)
+Defined in: [src/engine/render/frameStats.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L32)
 
 ***
 
@@ -201,7 +201,37 @@ Defined in: [src/engine/render/frameStats.ts:19](https://github.com/doughtnerd/T
 readonly outputWidth: number;
 ```
 
-Defined in: [src/engine/render/frameStats.ts:18](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L18)
+Defined in: [src/engine/render/frameStats.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L31)
+
+***
+
+### passesMs
+
+```ts
+readonly passesMs: number;
+```
+
+Defined in: [src/engine/render/frameStats.ts:20](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L20)
+
+***
+
+### pipelinesMade
+
+```ts
+readonly pipelinesMade: number;
+```
+
+Defined in: [src/engine/render/frameStats.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L24)
+
+***
+
+### prepareMs
+
+```ts
+readonly prepareMs: number;
+```
+
+Defined in: [src/engine/render/frameStats.ts:19](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L19)
 
 ***
 
@@ -211,7 +241,7 @@ Defined in: [src/engine/render/frameStats.ts:18](https://github.com/doughtnerd/T
 readonly sampledLights: number;
 ```
 
-Defined in: [src/engine/render/frameStats.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L38)
+Defined in: [src/engine/render/frameStats.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L51)
 
 Local lights sampled per pixel this frame (rows of the many-lights light table, ADR 0783). These six many-lights
 counters are 0 where the pass doesn't run (WebGL2, `Graphics.manyLights` off, a tier without it, a headless game);
@@ -225,9 +255,46 @@ all but this one and `lightReferenceFrames` are read back from the GPU and lag t
 readonly scale: number;
 ```
 
-Defined in: [src/engine/render/frameStats.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L21)
+Defined in: [src/engine/render/frameStats.ts:34](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L34)
 
 Internal ÷ output, per axis (1 without upscaling).
+
+***
+
+### shadersMade
+
+```ts
+readonly shadersMade: number;
+```
+
+Defined in: [src/engine/render/frameStats.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L23)
+
+Shader programs created during the frame, and pipelines made in a draw that waited for them (each stalls the frame).
+
+***
+
+### submitMs
+
+```ts
+readonly submitMs: number;
+```
+
+Defined in: [src/engine/render/frameStats.ts:21](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L21)
+
+***
+
+### syncMs
+
+```ts
+readonly syncMs: number;
+```
+
+Defined in: [src/engine/render/frameStats.ts:18](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L18)
+
+Where `cpuMs` went (ms; ADR 0821, gap 20, as Unreal's `stat unit` splits a frame): mirroring the World into the
+renderer (`syncMs`); planning the frame, each view's visibility, probe captures and the warm-up's batch
+(`prepareMs`); the frame's passes, encoding every draw (`passesMs`); and the end of the frame, its submit and
+present (`submitMs`). A call that waits for the GPU process shows in the part that made it.
 
 ***
 
@@ -237,6 +304,6 @@ Internal ÷ output, per axis (1 without upscaling).
 readonly triangles: number;
 ```
 
-Defined in: [src/engine/render/frameStats.ts:15](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L15)
+Defined in: [src/engine/render/frameStats.ts:28](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/frameStats.ts#L28)
 
 Triangles in every pass this frame.
