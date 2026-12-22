@@ -1,11 +1,14 @@
 # Class: LocalToWorld
 
-Defined in: [src/engine/core/LocalToWorld.ts:13](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L13)
+Defined in: [src/engine/core/LocalToWorld.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L73)
 
 A node's local-to-world matrix and what it tells you (ADR 0163), after Unity ECS's `LocalToWorld`:
 `value` (the matrix), `position`, `rotation`, and the world directions `right` (+X), `up` (+Y) and
 `forward` (+Z, where cameras look; Unity's coordinates, ADR 0164). Read from `transform.localToWorld`, which takes a snapshot: it
-doesn't follow later moves.
+doesn't follow later moves. To convert a point each frame, `transform.transformPoint` and its siblings read the
+node's matrix where it is and make no snapshot (ADR 0822).
+
+The four conversions take an `out` to fill and return in place of a new vector. It may be the vector converted.
 
 ## Properties
 
@@ -15,7 +18,7 @@ doesn't follow later moves.
 readonly value: Float64Array;
 ```
 
-Defined in: [src/engine/core/LocalToWorld.ts:15](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L15)
+Defined in: [src/engine/core/LocalToWorld.ts:75](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L75)
 
 The matrix, column-major (16 numbers; translation in 12..14).
 
@@ -29,7 +32,7 @@ The matrix, column-major (16 numbers; translation in 12..14).
 get forward(): Vector3;
 ```
 
-Defined in: [src/engine/core/LocalToWorld.ts:40](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L40)
+Defined in: [src/engine/core/LocalToWorld.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L100)
 
 The node's forward (+Z) in world space, unit length.
 
@@ -47,7 +50,7 @@ The node's forward (+Z) in world space, unit length.
 get position(): Vector3;
 ```
 
-Defined in: [src/engine/core/LocalToWorld.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L24)
+Defined in: [src/engine/core/LocalToWorld.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L84)
 
 World-space position (a new Vector3).
 
@@ -65,7 +68,7 @@ World-space position (a new Vector3).
 get right(): Vector3;
 ```
 
-Defined in: [src/engine/core/LocalToWorld.ts:36](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L36)
+Defined in: [src/engine/core/LocalToWorld.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L96)
 
 The node's +X axis in world space, unit length.
 
@@ -83,7 +86,7 @@ The node's +X axis in world space, unit length.
 get rotation(): Quaternion;
 ```
 
-Defined in: [src/engine/core/LocalToWorld.ts:30](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L30)
+Defined in: [src/engine/core/LocalToWorld.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L90)
 
 World-space rotation, with scale taken out (a new Quaternion).
 
@@ -101,7 +104,7 @@ World-space rotation, with scale taken out (a new Quaternion).
 get up(): Vector3;
 ```
 
-Defined in: [src/engine/core/LocalToWorld.ts:38](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L38)
+Defined in: [src/engine/core/LocalToWorld.ts:98](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L98)
 
 The node's +Y axis in world space, unit length.
 
@@ -114,10 +117,10 @@ The node's +Y axis in world space, unit length.
 ### inverseTransformDirection()
 
 ```ts
-inverseTransformDirection(direction): Vector3;
+inverseTransformDirection(direction, out?): Vector3;
 ```
 
-Defined in: [src/engine/core/LocalToWorld.ts:62](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L62)
+Defined in: [src/engine/core/LocalToWorld.ts:112](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L112)
 
 A world-space direction, in the node's local space.
 
@@ -126,6 +129,10 @@ A world-space direction, in the node's local space.
 ##### direction
 
 [`Vec3Input`](API-Type-Vec3Input)
+
+##### out?
+
+[`Vector3`](API-Class-Vector3)
 
 #### Returns
 
@@ -136,10 +143,10 @@ A world-space direction, in the node's local space.
 ### inverseTransformPoint()
 
 ```ts
-inverseTransformPoint(point): Vector3;
+inverseTransformPoint(point, out?): Vector3;
 ```
 
-Defined in: [src/engine/core/LocalToWorld.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L55)
+Defined in: [src/engine/core/LocalToWorld.ts:109](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L109)
 
 A world-space point, in the node's local space.
 
@@ -148,6 +155,10 @@ A world-space point, in the node's local space.
 ##### point
 
 [`Vec3Input`](API-Type-Vec3Input)
+
+##### out?
+
+[`Vector3`](API-Class-Vector3)
 
 #### Returns
 
@@ -158,10 +169,10 @@ A world-space point, in the node's local space.
 ### transformDirection()
 
 ```ts
-transformDirection(direction): Vector3;
+transformDirection(direction, out?): Vector3;
 ```
 
-Defined in: [src/engine/core/LocalToWorld.ts:49](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L49)
+Defined in: [src/engine/core/LocalToWorld.ts:106](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L106)
 
 A direction in the node's local space, in world space (rotation and scale, no translation).
 
@@ -170,6 +181,10 @@ A direction in the node's local space, in world space (rotation and scale, no tr
 ##### direction
 
 [`Vec3Input`](API-Type-Vec3Input)
+
+##### out?
+
+[`Vector3`](API-Class-Vector3)
 
 #### Returns
 
@@ -180,10 +195,10 @@ A direction in the node's local space, in world space (rotation and scale, no tr
 ### transformPoint()
 
 ```ts
-transformPoint(point): Vector3;
+transformPoint(point, out?): Vector3;
 ```
 
-Defined in: [src/engine/core/LocalToWorld.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L43)
+Defined in: [src/engine/core/LocalToWorld.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/LocalToWorld.ts#L103)
 
 A point in the node's local space, in world space.
 
@@ -192,6 +207,10 @@ A point in the node's local space, in world space.
 ##### point
 
 [`Vec3Input`](API-Type-Vec3Input)
+
+##### out?
+
+[`Vector3`](API-Class-Vector3)
 
 #### Returns
 

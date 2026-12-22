@@ -1,6 +1,6 @@
 # Class: Transform
 
-Defined in: [src/engine/core/Transform.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L23)
+Defined in: [src/engine/core/Transform.ts:24](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L24)
 
 A node's position, rotation and scale (ADR 0008, 0010, 0163).
 
@@ -8,7 +8,8 @@ A node's position, rotation and scale (ADR 0008, 0010, 0163).
 of Unity ECS's `LocalTransform`, and are live views (ADR 0019): `transform.position.x += 1` moves the
 node. Use `.clone()` to keep a snapshot. Turn with `rotate`, `rotateX/Y/Z` rather than by editing
 Euler angles. World space: `localToWorld` (as Unity ECS's `LocalToWorld`), `worldPosition`,
-`worldRotation`, `worldRotation2D` and `worldScale`.
+`worldRotation`, `worldRotation2D` and `worldScale`; `transformPoint`, `transformDirection` and their inverses
+convert between the node's space and the world's where the node is now (ADR 0822).
 
 Transform data lives in the World's typed arrays; this class is a facade over it.
 
@@ -22,7 +23,7 @@ Transform data lives in the World's typed arrays; this class is a facade over it
 get eulerAngles(): Vector3;
 ```
 
-Defined in: [src/engine/core/Transform.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L72)
+Defined in: [src/engine/core/Transform.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L73)
 
 Local rotation as Euler angles in radians, as Unity's `localEulerAngles` (but radians, ADR 0164): order
 ZXY (roll, then pitch, then yaw), each read back in [0, 2π). Returns a copy. Reading, changing and writing
@@ -39,7 +40,7 @@ with `rotate`, `rotateX/Y/Z` instead.
 set eulerAngles(v): void;
 ```
 
-Defined in: [src/engine/core/Transform.ts:73](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L73)
+Defined in: [src/engine/core/Transform.ts:74](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L74)
 
 ##### Parameters
 
@@ -61,11 +62,12 @@ Defined in: [src/engine/core/Transform.ts:73](https://github.com/doughtnerd/Tran
 get localToWorld(): LocalToWorld;
 ```
 
-Defined in: [src/engine/core/Transform.ts:174](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L174)
+Defined in: [src/engine/core/Transform.ts:176](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L176)
 
 A snapshot of the node's local-to-world matrix (as Unity ECS's `LocalToWorld`): `value`, `position`,
 `rotation`, `right`, `up`, `forward`, and `transformPoint` / `inverseTransformPoint` to convert
-points between this node's space and world space.
+points between this node's space and world space. To convert a point each frame, use the methods below: they
+make no snapshot.
 
 ##### Returns
 
@@ -81,7 +83,7 @@ points between this node's space and world space.
 get node(): GameObject;
 ```
 
-Defined in: [src/engine/core/Transform.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L46)
+Defined in: [src/engine/core/Transform.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L47)
 
 ##### Returns
 
@@ -97,7 +99,7 @@ Defined in: [src/engine/core/Transform.ts:46](https://github.com/doughtnerd/Tran
 get position(): Vector3;
 ```
 
-Defined in: [src/engine/core/Transform.ts:51](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L51)
+Defined in: [src/engine/core/Transform.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L52)
 
 Local position (live view).
 
@@ -111,7 +113,7 @@ Local position (live view).
 set position(v): void;
 ```
 
-Defined in: [src/engine/core/Transform.ts:52](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L52)
+Defined in: [src/engine/core/Transform.ts:53](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L53)
 
 ##### Parameters
 
@@ -133,7 +135,7 @@ Defined in: [src/engine/core/Transform.ts:52](https://github.com/doughtnerd/Tran
 get position2D(): Vector2;
 ```
 
-Defined in: [src/engine/core/Transform.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L55)
+Defined in: [src/engine/core/Transform.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L56)
 
 Local x/y position (live view over the same storage as `position`).
 
@@ -147,7 +149,7 @@ Local x/y position (live view over the same storage as `position`).
 set position2D(v): void;
 ```
 
-Defined in: [src/engine/core/Transform.ts:56](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L56)
+Defined in: [src/engine/core/Transform.ts:57](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L57)
 
 ##### Parameters
 
@@ -169,7 +171,7 @@ Defined in: [src/engine/core/Transform.ts:56](https://github.com/doughtnerd/Tran
 get rotation(): Quaternion;
 ```
 
-Defined in: [src/engine/core/Transform.ts:59](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L59)
+Defined in: [src/engine/core/Transform.ts:60](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L60)
 
 Local rotation (live view).
 
@@ -183,7 +185,7 @@ Local rotation (live view).
 set rotation(q): void;
 ```
 
-Defined in: [src/engine/core/Transform.ts:60](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L60)
+Defined in: [src/engine/core/Transform.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L61)
 
 ##### Parameters
 
@@ -205,7 +207,7 @@ Defined in: [src/engine/core/Transform.ts:60](https://github.com/doughtnerd/Tran
 get rotation2D(): number;
 ```
 
-Defined in: [src/engine/core/Transform.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L95)
+Defined in: [src/engine/core/Transform.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L96)
 
 Local rotation around Z in radians (-π..π); positive is counter-clockwise on screen.
 
@@ -219,7 +221,7 @@ Local rotation around Z in radians (-π..π); positive is counter-clockwise on s
 set rotation2D(angle): void;
 ```
 
-Defined in: [src/engine/core/Transform.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L96)
+Defined in: [src/engine/core/Transform.ts:97](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L97)
 
 ##### Parameters
 
@@ -241,7 +243,7 @@ Defined in: [src/engine/core/Transform.ts:96](https://github.com/doughtnerd/Tran
 get scale(): Vector3;
 ```
 
-Defined in: [src/engine/core/Transform.ts:63](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L63)
+Defined in: [src/engine/core/Transform.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L64)
 
 Local scale (live view).
 
@@ -255,7 +257,7 @@ Local scale (live view).
 set scale(v): void;
 ```
 
-Defined in: [src/engine/core/Transform.ts:64](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L64)
+Defined in: [src/engine/core/Transform.ts:65](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L65)
 
 ##### Parameters
 
@@ -277,7 +279,7 @@ Defined in: [src/engine/core/Transform.ts:64](https://github.com/doughtnerd/Tran
 get worldPosition(): Vector3;
 ```
 
-Defined in: [src/engine/core/Transform.ts:99](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L99)
+Defined in: [src/engine/core/Transform.ts:100](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L100)
 
 World-space position. Returns a copy; assigning moves the node.
 
@@ -291,7 +293,7 @@ World-space position. Returns a copy; assigning moves the node.
 set worldPosition(v): void;
 ```
 
-Defined in: [src/engine/core/Transform.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L103)
+Defined in: [src/engine/core/Transform.ts:104](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L104)
 
 ##### Parameters
 
@@ -313,7 +315,7 @@ Defined in: [src/engine/core/Transform.ts:103](https://github.com/doughtnerd/Tra
 get worldRotation(): Quaternion;
 ```
 
-Defined in: [src/engine/core/Transform.ts:136](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L136)
+Defined in: [src/engine/core/Transform.ts:137](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L137)
 
 World-space rotation. Returns a copy; assigning turns the node.
 
@@ -327,7 +329,7 @@ World-space rotation. Returns a copy; assigning turns the node.
 set worldRotation(q): void;
 ```
 
-Defined in: [src/engine/core/Transform.ts:140](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L140)
+Defined in: [src/engine/core/Transform.ts:141](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L141)
 
 ##### Parameters
 
@@ -349,7 +351,7 @@ Defined in: [src/engine/core/Transform.ts:140](https://github.com/doughtnerd/Tra
 get worldRotation2D(): number;
 ```
 
-Defined in: [src/engine/core/Transform.ts:119](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L119)
+Defined in: [src/engine/core/Transform.ts:120](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L120)
 
 World-space rotation around Z in radians (2D), as the node's 2D frame reads it (ADR 0301): a mirrored node
 carries its mirror on x, so a node scaled (-1, 1) and turned θ reads θ (not θ + π). Assigning turns the node
@@ -365,7 +367,7 @@ and keeps its mirroring.
 set worldRotation2D(angle): void;
 ```
 
-Defined in: [src/engine/core/Transform.ts:122](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L122)
+Defined in: [src/engine/core/Transform.ts:123](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L123)
 
 ##### Parameters
 
@@ -387,7 +389,7 @@ Defined in: [src/engine/core/Transform.ts:122](https://github.com/doughtnerd/Tra
 get worldScale(): Vector3;
 ```
 
-Defined in: [src/engine/core/Transform.ts:153](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L153)
+Defined in: [src/engine/core/Transform.ts:154](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L154)
 
 World-space scale (lossy, from matrix column lengths).
 
@@ -397,13 +399,65 @@ World-space scale (lossy, from matrix column lengths).
 
 ## Methods
 
+### inverseTransformDirection()
+
+```ts
+inverseTransformDirection(direction, out?): Vector3;
+```
+
+Defined in: [src/engine/core/Transform.ts:200](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L200)
+
+A world-space direction, in the node's local space. `out` as `transformPoint`'s.
+
+#### Parameters
+
+##### direction
+
+[`Vec3Input`](API-Type-Vec3Input)
+
+##### out?
+
+[`Vector3`](API-Class-Vector3)
+
+#### Returns
+
+[`Vector3`](API-Class-Vector3)
+
+***
+
+### inverseTransformPoint()
+
+```ts
+inverseTransformPoint(point, out?): Vector3;
+```
+
+Defined in: [src/engine/core/Transform.ts:195](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L195)
+
+A world-space point, in the node's local space. `out` as `transformPoint`'s.
+
+#### Parameters
+
+##### point
+
+[`Vec3Input`](API-Type-Vec3Input)
+
+##### out?
+
+[`Vector3`](API-Class-Vector3)
+
+#### Returns
+
+[`Vector3`](API-Class-Vector3)
+
+***
+
 ### rotate()
 
 ```ts
 rotate(rotation, space?): void;
 ```
 
-Defined in: [src/engine/core/Transform.ts:82](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L82)
+Defined in: [src/engine/core/Transform.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L83)
 
 Turn by `rotation`, about the parent's axes (`rotation = q · rotation`, default) or the node's own
 (`"self"`: `rotation = rotation · q`). Named after Unity ECS's `LocalTransform.Rotate`.
@@ -430,7 +484,7 @@ Turn by `rotation`, about the parent's axes (`rotation = q · rotation`, default
 rotate2D(angle): void;
 ```
 
-Defined in: [src/engine/core/Transform.ts:165](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L165)
+Defined in: [src/engine/core/Transform.ts:166](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L166)
 
 Rotate around Z by `angle` radians.
 
@@ -452,7 +506,7 @@ Rotate around Z by `angle` radians.
 rotateX(angle, space?): void;
 ```
 
-Defined in: [src/engine/core/Transform.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L88)
+Defined in: [src/engine/core/Transform.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L89)
 
 Turn `angle` radians about the X axis (the parent's, or the node's own with `"self"`); positive pitches down.
 
@@ -478,7 +532,7 @@ Turn `angle` radians about the X axis (the parent's, or the node's own with `"se
 rotateY(angle, space?): void;
 ```
 
-Defined in: [src/engine/core/Transform.ts:90](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L90)
+Defined in: [src/engine/core/Transform.ts:91](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L91)
 
 Turn `angle` radians about the Y axis (the parent's, or the node's own with `"self"`); positive yaws right.
 
@@ -504,7 +558,7 @@ Turn `angle` radians about the Y axis (the parent's, or the node's own with `"se
 rotateZ(angle, space?): void;
 ```
 
-Defined in: [src/engine/core/Transform.ts:92](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L92)
+Defined in: [src/engine/core/Transform.ts:93](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L93)
 
 Turn `angle` radians about the Z axis (the parent's, or the node's own with `"self"`).
 
@@ -524,13 +578,67 @@ Turn `angle` radians about the Z axis (the parent's, or the node's own with `"se
 
 ***
 
+### transformDirection()
+
+```ts
+transformDirection(direction, out?): Vector3;
+```
+
+Defined in: [src/engine/core/Transform.ts:190](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L190)
+
+A direction in the node's local space, in world space: rotation and scale, no translation (Unity's `TransformVector`). `out` as `transformPoint`'s.
+
+#### Parameters
+
+##### direction
+
+[`Vec3Input`](API-Type-Vec3Input)
+
+##### out?
+
+[`Vector3`](API-Class-Vector3)
+
+#### Returns
+
+[`Vector3`](API-Class-Vector3)
+
+***
+
+### transformPoint()
+
+```ts
+transformPoint(point, out?): Vector3;
+```
+
+Defined in: [src/engine/core/Transform.ts:185](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L185)
+
+A point in the node's local space, in world space, where the node is now (as Unity's `Transform.TransformPoint`,
+ADR 0822). With `out`, that vector is filled and returned and nothing is made: `out` may be `point`, or a live
+vector such as a line's point, which then moves.
+
+#### Parameters
+
+##### point
+
+[`Vec3Input`](API-Type-Vec3Input)
+
+##### out?
+
+[`Vector3`](API-Class-Vector3)
+
+#### Returns
+
+[`Vector3`](API-Class-Vector3)
+
+***
+
 ### translate()
 
 ```ts
 translate(delta, space?): void;
 ```
 
-Defined in: [src/engine/core/Transform.ts:159](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L159)
+Defined in: [src/engine/core/Transform.ts:160](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/Transform.ts#L160)
 
 Move by `delta`, in local (parent) space by default or world space.
 
