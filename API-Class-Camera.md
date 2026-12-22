@@ -206,7 +206,7 @@ The camera's rectangle on the canvas: its width and height as fractions of the c
 get aspect(): number;
 ```
 
-Defined in: [src/engine/render/camera.ts:136](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L136)
+Defined in: [src/engine/render/camera.ts:138](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L138)
 
 Width / height of what the camera draws: its viewport rectangle on the canvas, or its render texture (ADR 0073, 0558). The renderer draws at this aspect.
 
@@ -420,7 +420,7 @@ Throws for a World no Engine owns.
 get static main(): Camera | null;
 ```
 
-Defined in: [src/engine/render/camera.ts:86](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L86)
+Defined in: [src/engine/render/camera.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L88)
 
 The enabled camera with the lowest depth in the current World (ADR 0032).
 
@@ -463,13 +463,41 @@ World throws.
 
 ***
 
+### markCut()
+
+```ts
+markCut(): void;
+```
+
+Defined in: [src/engine/render/camera.ts:279](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L279)
+
+Says the next frame this camera draws is a camera cut (ADR 0821; Unreal's `SetGameCameraCutThisFrame`): its image
+has nothing to do with the frame before. Call it when a script jumps the camera within the scene: a teleport, a
+whip turn to another subject, a new shot from the same camera. On that frame everything that reads the camera's
+earlier frames starts again instead of smearing the old shot into the new one: temporal anti-aliasing and the
+upscaler, screen-space and dynamic global illumination, the many-lights pass's denoiser; motion blur is skipped for
+the frame, and automatic exposure jumps to the new image's exposure instead of adapting towards it.
+
+The renderer finds two cuts by itself, which need no call: another camera taking over the view, and a camera that
+moves more than 5 metres in one frame. A shorter jump, or a camera that only turns, it can't tell from fast motion.
+
+The cut is kept until the camera draws a frame (a camera that is switched off takes it on the first frame it is
+back on) and then cleared; calling it several times before that frame is one cut. A camera drawing into a render
+texture takes it for that texture's view.
+
+#### Returns
+
+`void`
+
+***
+
 ### screenPointToRay()
 
 ```ts
 screenPointToRay(point): Ray;
 ```
 
-Defined in: [src/engine/render/camera.ts:226](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L226)
+Defined in: [src/engine/render/camera.ts:228](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L228)
 
 The world ray through a canvas point in pixels, origin top-left, as `Input.mousePosition`
 (ADR 0073); for a camera drawing into a render texture, a point in the texture's pixels (ADR 0558). Perspective rays start at the camera; orthographic rays are parallel to its view
@@ -493,7 +521,7 @@ direction and start on the camera's plane.
 viewportPointToRay(point): Ray;
 ```
 
-Defined in: [src/engine/render/camera.ts:232](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L232)
+Defined in: [src/engine/render/camera.ts:234](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L234)
 
 Like `screenPointToRay`, from viewport coordinates 0 to 1 with the origin bottom-left, as in Unity.
 
@@ -515,7 +543,7 @@ Like `screenPointToRay`, from viewport coordinates 0 to 1 with the origin bottom
 worldToScreenPoint(p): Vector3;
 ```
 
-Defined in: [src/engine/render/camera.ts:242](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L242)
+Defined in: [src/engine/render/camera.ts:244](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L244)
 
 A world point's place on the canvas: x and y in pixels (origin top-left, like
 `Input.mousePosition`), z the distance in front of the camera along its view direction (negative
