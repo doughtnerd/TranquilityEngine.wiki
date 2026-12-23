@@ -83,7 +83,7 @@ above 1 (a whole number, 1 to 4); further ones get a plain shadow map.
 clusterMemory: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:346](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L346)
+Defined in: [src/engine/core/graphics.ts:353](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L353)
 
 The cluster geometry pool's budget in MB (ADR 0781 §6, §9; a whole number, 64–4096): pages past it are evicted, least
 recently drawn first, and capped by the device's largest buffer. Low and Medium 256, High 512, Ultra 1024; a tier
@@ -97,7 +97,7 @@ written before it reads 256.
 clusterPixelError: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:340](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L340)
+Defined in: [src/engine/core/graphics.ts:347](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L347)
 
 Cluster meshes' LOD threshold in internal-resolution pixels of error (ADR 0781 §4.4; 0.25–8): a cluster is drawn
 once its error projects under this ÷ `lodBias`. Low 2, Medium 1.5, High and Ultra 1; a tier written before it reads 1.
@@ -110,7 +110,7 @@ once its error projects under this ÷ `lodBias`. Low 2, Medium 1.5, High and Ult
 collidersPerFrame: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:355](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L355)
+Defined in: [src/engine/core/graphics.ts:362](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L362)
 
 Static colliders a streamed cell adds or removes a frame (ADR 0786 §1.5; a whole number, 16–4096). Low 128, others 256.
 
@@ -134,7 +134,7 @@ Whether lights with `contactShadows` get screen-space contact shadows (ADR 0688)
 cookieAtlas: CookieAtlasSize;
 ```
 
-Defined in: [src/engine/core/graphics.ts:300](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L300)
+Defined in: [src/engine/core/graphics.ts:307](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L307)
 
 The cookie atlas's side in texels (ADR 0785 §2.2; 0: no atlas, no cookies). Low 1024, Medium and High 2048, Ultra
 4096; a tier written before it reads 0.
@@ -147,7 +147,7 @@ The cookie atlas's side in texels (ADR 0785 §2.2; 0: no atlas, no cookies). Low
 cookieLights: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:305](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L305)
+Defined in: [src/engine/core/graphics.ts:312](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L312)
 
 The most forward cookie lights a camera draws with their cookie, nearest first (ADR 0785 §2.4; a whole number,
 0–64): past it a light draws without its cookie. Low 4, Medium 8, High 16, Ultra 32; a tier written before it reads 0.
@@ -160,7 +160,7 @@ The most forward cookie lights a camera draws with their cookie, nearest first (
 crowdDensity: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:364](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L364)
+Defined in: [src/engine/core/graphics.ts:371](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L371)
 
 Scales crowds' agents per metre of lane (ADR 0786 §4.8; 0–4). Low 0.25, Medium 0.5, High 1, Ultra 1.5.
 
@@ -172,7 +172,7 @@ Scales crowds' agents per metre of lane (ADR 0786 §4.8; 0–4). Low 0.25, Mediu
 crowdHeroes: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:370](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L370)
+Defined in: [src/engine/core/graphics.ts:377](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L377)
 
 Pooled entities near agents are promoted to (ADR 0786 §4.4; a whole number, 0–64). Low 4, Medium 8, High 16, Ultra 32.
 
@@ -184,7 +184,7 @@ Pooled entities near agents are promoted to (ADR 0786 §4.4; a whole number, 0�
 crowdMaxVisible: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:368](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L368)
+Defined in: [src/engine/core/graphics.ts:375](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L375)
 
 The most crowd agents drawn where the GPU can't cull them (WebGL2 and fallbacks; ADR 0786 §4.5; a whole number, 0–20000). Low 250, Medium 500, High 1000, Ultra 2000.
 
@@ -196,7 +196,7 @@ The most crowd agents drawn where the GPU can't cull them (WebGL2 and fallbacks;
 crowdShadows: CrowdShadows;
 ```
 
-Defined in: [src/engine/core/graphics.ts:372](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L372)
+Defined in: [src/engine/core/graphics.ts:379](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L379)
 
 Which crowd tiers cast shadows (ADR 0786 §4.6): `near` promoted and near skinned agents, `all` the skinned far ones too. Ultra `all`, others `near`.
 
@@ -208,7 +208,7 @@ Which crowd tiers cast shadows (ADR 0786 §4.6): `near` promoted and near skinne
 crowdTierDistances: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:366](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L366)
+Defined in: [src/engine/core/graphics.ts:373](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L373)
 
 Scales the crowd tier distances (ADR 0786 §4.4; 0.25–4). Low 0.5, Medium 0.75, High 1, Ultra 1.25.
 
@@ -283,7 +283,7 @@ The lowest internal scale dynamic resolution goes to (ADR 0780 §2.3; 0.33–1, 
 globalIllumination: ScreenEffectQuality;
 ```
 
-Defined in: [src/engine/core/graphics.ts:329](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L329)
+Defined in: [src/engine/core/graphics.ts:336](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L336)
 
 Dynamic global illumination on WebGPU (ADR 0784 §9): off; `low` world probes only (Lumen's Medium); `medium` and
 `high` a screen-probe gather (1/8 and 1/4 rpp) over the global distance field, whose sizes `render/gi/giRules.ts`
@@ -324,7 +324,7 @@ resolution like the rest.
 hlodFadeFrames: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:362](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L362)
+Defined in: [src/engine/core/graphics.ts:369](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L369)
 
 Frames an HLOD proxy and its cells crossfade over (ADR 0786 §2.1; a whole number, 0–32; 0 switches at once). Low 0, others 8.
 
@@ -385,7 +385,7 @@ The most detailed LOD level this tier draws (ADR 0542 §5; a whole number, 0–7
 manyLights: ScreenEffectQuality;
 ```
 
-Defined in: [src/engine/core/graphics.ts:316](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L316)
+Defined in: [src/engine/core/graphics.ts:323](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L323)
 
 Local lights sampled per pixel with traced shadows (ADR 0783 §9; WebGPU with the upscaler's `taa`): off keeps the
 clustered loop; low, medium and high sample more (`render/lights/manyLightRules.ts`). Low and Medium off, High
@@ -399,7 +399,7 @@ medium, Ultra high; a tier written before it reads off.
 maxLoadingCells: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:353](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L353)
+Defined in: [src/engine/core/graphics.ts:360](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L360)
 
 Cells loading at once (ADR 0786 §1.5; a whole number, 1–16; Unreal's `MaxLoadingStreamingCells`). Low 2, others 4.
 
@@ -496,7 +496,7 @@ Particle budget (ADR 0057): scales every ParticleSystem's emission rates and bur
 planarReflections: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:290](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L290)
+Defined in: [src/engine/core/graphics.ts:297](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L297)
 
 The most planar reflection probes a camera renders (ADR 0785 §1.5; a whole number, 0–4): the largest on screen win,
 the rest fall back to reflection probes. Low 0, Medium 1, High 2, Ultra 4; a tier written before it reads 0.
@@ -509,7 +509,7 @@ the rest fall back to reflection probes. Low 0, Medium 1, High 2, Ultra 4; a tie
 planarResolution: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:295](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L295)
+Defined in: [src/engine/core/graphics.ts:302](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L302)
 
 A planar probe's view size as a share of the camera's internal size (ADR 0785 §1.5; 0–1, 0 only where
 `planarReflections` is 0). Low 0.25 (unused), Medium 0.25, High 0.5, Ultra 0.75; a tier written before it reads 0.
@@ -559,7 +559,7 @@ Rendering resolution as a share of the screen's (0.25–2); the screen's pixel r
 screenSpaceLensFlare: boolean;
 ```
 
-Defined in: [src/engine/core/graphics.ts:310](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L310)
+Defined in: [src/engine/core/graphics.ts:317](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L317)
 
 Whether cameras' PostProcessing screen-space lens flare may run (ADR 0785 §4.3; needs `postProcessing` and bloom).
 Low and Medium off, High and Ultra on; a tier written before it reads off.
@@ -654,7 +654,7 @@ Screen-space reflections (ADR 0687; needs `postProcessing`): off, or low (half-r
 streamingBudgetMs: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:351](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L351)
+Defined in: [src/engine/core/graphics.ts:358](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L358)
 
 World partition's streaming time on the game thread a frame, milliseconds (ADR 0786 §1.5, §1.11; 0.25–16): past it
 the service starts no new work until the next frame. Low 1, Medium 1.5, High and Ultra 2.
@@ -667,7 +667,7 @@ the service starts no new work until the next frame. Low 1, Medium 1.5, High and
 streamingMemory: number;
 ```
 
-Defined in: [src/engine/core/graphics.ts:360](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L360)
+Defined in: [src/engine/core/graphics.ts:367](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L367)
 
 Streamed cells' and their assets' memory in MB (ADR 0786 §1.5, §1.11; a whole number, 128–16384): past it, assets
 no loaded cell uses are released, oldest first. Low 256, Medium 512, High 1024, Ultra 2048.
@@ -684,6 +684,21 @@ Defined in: [src/engine/core/graphics.ts:254](https://github.com/doughtnerd/Tran
 
 Skin's subsurface scattering (ADR 0691 §2): off uses the pre-integrated lookup (no pass); low/medium/high run the
 screen-space pass with 11/21/32 samples per pixel.
+
+***
+
+### targetFrameRate?
+
+```ts
+targetFrameRate?: number;
+```
+
+Defined in: [src/engine/core/graphics.ts:292](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L292)
+
+The frame rate this tier aims for (ADR 0824; 20–240), as each of Unreal's scalability levels has one: while the
+tier is active it is dynamic resolution's frame-time budget and the bar automatic quality steps down from.
+Absent: the project's `targetFrameRate`. Defaults: Low, Medium and High 60, Ultra 30; a tier written before it has
+none.
 
 ***
 
@@ -705,7 +720,7 @@ Terrain detail (ADR 0689): a terrain patch splits past 8 (low), 4 (medium) or 2 
 tracedReflections: ScreenEffectQuality;
 ```
 
-Defined in: [src/engine/core/graphics.ts:335](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L335)
+Defined in: [src/engine/core/graphics.ts:342](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L342)
 
 Reflections traced against the distance field (ADR 0784 §7; needs `globalIllumination`): off keeps SSR; `medium`
 traces one ray per 2 × 2 pixels, `high` one a pixel, for surfaces up to roughness 0.4. Reads off on WebGL2. Low and
@@ -733,7 +748,7 @@ and Medium `nativeAA` (unused), High `quality`, Ultra `nativeAA`; a tier written
 virtualShadows: boolean;
 ```
 
-Defined in: [src/engine/core/graphics.ts:322](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L322)
+Defined in: [src/engine/core/graphics.ts:329](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/core/graphics.ts#L329)
 
 Virtual shadow maps on WebGPU (ADR 0782): the sun and up to 16 shadowed spot and point lights per camera cast through
 paged 16k maps in one cached pool, sized by `shadows` (`medium` to `ultra`; `off` and `low` keep cascades).
