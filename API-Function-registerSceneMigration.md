@@ -4,7 +4,7 @@
 function registerSceneMigration(from, migrate): void;
 ```
 
-Defined in: [src/engine/scene/SceneLoader.ts:124](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L124)
+Defined in: [src/engine/scene/SceneLoader.ts:126](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/scene/SceneLoader.ts#L126)
 
 Register an upgrade from format version `from` to `from + 1`.
 

@@ -1,6 +1,6 @@
 # Class: LODGroup
 
-Defined in: [src/engine/render/meshRenderer.ts:336](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L336)
+Defined in: [src/engine/render/meshRenderer.ts:337](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L337)
 
 Draws its node's meshes in less detail as they get smaller on screen (ADR 0542 §2). It controls every `MeshRenderer`
 (and the animation plugin's `SkinnedMeshRenderer`) on its node and below, stopping at a nested `LODGroup`: they switch
@@ -42,7 +42,7 @@ new LODGroup(): LODGroup;
 get currentLevel(): number;
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:377](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L377)
+Defined in: [src/engine/render/meshRenderer.ts:378](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L378)
 
 The level drawn for the main camera (the enabled Camera with the lowest depth), -1 while the group is too small to
 draw (`visibility` is then "lodCulled"); 0 with no camera. Read-only; the same in the editor, the player and a
@@ -94,7 +94,7 @@ Defined in: [src/engine/core/Component.ts:67](https://github.com/doughtnerd/Tran
 
 ### fade
 
-Defined in: [src/engine/render/meshRenderer.ts:358](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L358)
+Defined in: [src/engine/render/meshRenderer.ts:359](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L359)
 
 How a level change looks: at once, or a dithered crossfade over `fadeDuration` (when the quality tier allows it).
 
@@ -102,7 +102,7 @@ How a level change looks: at once, or a dithered crossfade over `fadeDuration` (
 
 ### fadeDuration
 
-Defined in: [src/engine/render/meshRenderer.ts:361](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L361)
+Defined in: [src/engine/render/meshRenderer.ts:362](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L362)
 
 How long a crossfade lasts, in seconds.
 
@@ -110,7 +110,7 @@ How long a crossfade lasts, in seconds.
 
 ### forceLevel
 
-Defined in: [src/engine/render/meshRenderer.ts:364](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L364)
+Defined in: [src/engine/render/meshRenderer.ts:365](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L365)
 
 -1 chooses the level automatically; n always draws level n (for debugging).
 
@@ -162,7 +162,7 @@ True when enabled, the node is active in the hierarchy, and the node is in a loa
 
 ### levels
 
-Defined in: [src/engine/render/meshRenderer.ts:355](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L355)
+Defined in: [src/engine/render/meshRenderer.ts:356](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L356)
 
 Transition heights, descending, one per level (at most 8): level i draws while the screen-relative height is at
 least `levels[i]`; below the last value the group isn't drawn (a last value of 0 never culls). Empty: automatic,
@@ -217,7 +217,7 @@ node when this component lives on a component node (ADR 0009).
 
 ### size
 
-Defined in: [src/engine/render/meshRenderer.ts:370](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L370)
+Defined in: [src/engine/render/meshRenderer.ts:371](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L371)
 
 The group's size in world units, the measure the screen height is taken of. 0: automatic, the diagonal of its
 meshes' combined bounds times the node's largest world scale.
@@ -277,7 +277,7 @@ The Transform of the node this component is on, if it has one.
 get visibility(): LodVisibility;
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:382](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L382)
+Defined in: [src/engine/render/meshRenderer.ts:384](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L384)
 
 Why the group is or isn't drawn for the main camera: "drawn", "lodCulled", "offScreen" or "occluded"; "drawn" with no camera.
 

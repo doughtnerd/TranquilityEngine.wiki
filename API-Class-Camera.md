@@ -206,7 +206,7 @@ The camera's rectangle on the canvas: its width and height as fractions of the c
 get aspect(): number;
 ```
 
-Defined in: [src/engine/render/camera.ts:138](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L138)
+Defined in: [src/engine/render/camera.ts:136](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L136)
 
 Width / height of what the camera draws: its viewport rectangle on the canvas, or its render texture (ADR 0073, 0558). The renderer draws at this aspect.
 
@@ -469,7 +469,7 @@ World throws.
 markCut(): void;
 ```
 
-Defined in: [src/engine/render/camera.ts:279](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L279)
+Defined in: [src/engine/render/camera.ts:277](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L277)
 
 Says the next frame this camera draws is a camera cut (ADR 0821; Unreal's `SetGameCameraCutThisFrame`): its image
 has nothing to do with the frame before. Call it when a script jumps the camera within the scene: a teleport, a
@@ -497,7 +497,7 @@ texture takes it for that texture's view.
 screenPointToRay(point): Ray;
 ```
 
-Defined in: [src/engine/render/camera.ts:228](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L228)
+Defined in: [src/engine/render/camera.ts:226](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L226)
 
 The world ray through a canvas point in pixels, origin top-left, as `Input.mousePosition`
 (ADR 0073); for a camera drawing into a render texture, a point in the texture's pixels (ADR 0558). Perspective rays start at the camera; orthographic rays are parallel to its view
@@ -521,7 +521,7 @@ direction and start on the camera's plane.
 viewportPointToRay(point): Ray;
 ```
 
-Defined in: [src/engine/render/camera.ts:234](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L234)
+Defined in: [src/engine/render/camera.ts:232](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L232)
 
 Like `screenPointToRay`, from viewport coordinates 0 to 1 with the origin bottom-left, as in Unity.
 
@@ -543,7 +543,7 @@ Like `screenPointToRay`, from viewport coordinates 0 to 1 with the origin bottom
 worldToScreenPoint(p): Vector3;
 ```
 
-Defined in: [src/engine/render/camera.ts:244](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L244)
+Defined in: [src/engine/render/camera.ts:242](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/camera.ts#L242)
 
 A world point's place on the canvas: x and y in pixels (origin top-left, like
 `Input.mousePosition`), z the distance in front of the camera along its view direction (negative

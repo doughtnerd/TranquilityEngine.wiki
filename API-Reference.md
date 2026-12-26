@@ -367,6 +367,7 @@ Every class, function, type and value the `myco` module exports (`import { … }
 - [RebindOptions](API-Interface-RebindOptions)
 - [RebindResult](API-Interface-RebindResult)
 - [RefType](API-Interface-RefType)
+- [RenderCoreSwitches](API-Interface-RenderCoreSwitches)
 - [ReplicatedSettings](API-Interface-ReplicatedSettings)
 - [ReplicationSettings](API-Interface-ReplicationSettings)
 - [RigidBodyConstraints](API-Interface-RigidBodyConstraints)

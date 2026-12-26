@@ -1,6 +1,6 @@
 # Class: MeshRenderer
 
-Defined in: [src/engine/render/meshRenderer.ts:22](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L22)
+Defined in: [src/engine/render/meshRenderer.ts:23](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L23)
 
 Draws a mesh with a material (ADR 0043, 0044). `mesh` is a model asset (`asset:models/robot.fbx`
 draws all its meshes, `asset:models/robot.fbx#Body` one of them) or a built-in mesh
@@ -40,7 +40,7 @@ new MeshRenderer(): MeshRenderer;
 lightmapScale: number = 1;
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L80)
+Defined in: [src/engine/render/meshRenderer.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L81)
 
 ADR 0690 §1: how many lightmap texels it gets, relative to the scene's texels per unit (1).
 
@@ -52,7 +52,7 @@ ADR 0690 §1: how many lightmap texels it gets, relative to the scene's texels p
 receiveGI: "lightmaps" | "lightProbes" = "lightmaps";
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:88](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L88)
+Defined in: [src/engine/render/meshRenderer.ts:89](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L89)
 
 ADR 0690 as amended (2026-12-19; Unity's "Receive Global Illumination"): where a renderer that contributes GI gets
 its own baked light. `lightmaps`: texels of its own. `lightProbes`: none; it still shadows and bounces light in the
@@ -63,7 +63,7 @@ more than they show: cliffs, distant rocks).
 
 ### castShadows
 
-Defined in: [src/engine/render/meshRenderer.ts:45](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L45)
+Defined in: [src/engine/render/meshRenderer.ts:46](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L46)
 
 Cast shadows from Lights with `castShadows` on.
 
@@ -75,7 +75,7 @@ Cast shadows from Lights with `castShadows` on.
 
 ### contributeGI
 
-Defined in: [src/engine/render/meshRenderer.ts:77](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L77)
+Defined in: [src/engine/render/meshRenderer.ts:78](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L78)
 
 ADR 0690 §1: bake this renderer into the scene's lightmaps. It must not move at runtime: a lightmapped renderer
 whose node moves warns once and falls back to the light probes.
@@ -84,7 +84,7 @@ whose node moves warns once and falls back to the light probes.
 
 ### distanceField
 
-Defined in: [src/engine/render/meshRenderer.ts:102](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L102)
+Defined in: [src/engine/render/meshRenderer.ts:103](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L103)
 
 ADR 0784 §1 (Unreal's "Affect Distance Field Lighting"): whether its mesh is in the global distance field that dynamic
 global illumination, traced reflections and many lights' shadow rays trace. Off: light passes through it there.
@@ -184,7 +184,7 @@ True when enabled, the node is active in the hierarchy, and the node is in a loa
 
 ### material
 
-Defined in: [src/engine/render/meshRenderer.ts:36](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L36)
+Defined in: [src/engine/render/meshRenderer.ts:37](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L37)
 
 A material asset (`asset:materials/wood.material.json`). Empty: the model's own materials,
 or the default material (white, lit) for meshes without one.
@@ -199,7 +199,7 @@ or the default material (white, lit) for meshes without one.
 get materialInstance(): Material;
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:191](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L191)
+Defined in: [src/engine/render/meshRenderer.ts:192](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L192)
 
 Slot 0's own Material (Unity's `renderer.material`; `getMaterialInstance(0)`).
 
@@ -211,7 +211,7 @@ Slot 0's own Material (Unity's `renderer.material`; `getMaterialInstance(0)`).
 
 ### materials
 
-Defined in: [src/engine/render/meshRenderer.ts:43](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L43)
+Defined in: [src/engine/render/meshRenderer.ts:44](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L44)
 
 A material asset per material slot (ADR 0089), drawn in place of `material` for that slot.
 The slots are the model's own materials, in the order its meshes first use them (a built-in
@@ -222,7 +222,7 @@ import settings, then to the model's own material.
 
 ### mesh
 
-Defined in: [src/engine/render/meshRenderer.ts:31](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L31)
+Defined in: [src/engine/render/meshRenderer.ts:32](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L32)
 
 ***
 
@@ -250,7 +250,7 @@ The node this component is on.
 
 ### occlusion
 
-Defined in: [src/engine/render/meshRenderer.ts:71](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L71)
+Defined in: [src/engine/render/meshRenderer.ts:72](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L72)
 
 Its part in occlusion culling (ADR 0543 §3). Auto: hides what's behind it when it has occluder geometry, an opaque
 material and is wide enough on screen, and is hidden when something covers it. Occluder: hides what's behind it
@@ -288,7 +288,7 @@ node when this component lives on a component node (ADR 0009).
 
 ### receiveDecals
 
-Defined in: [src/engine/render/meshRenderer.ts:54](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L54)
+Defined in: [src/engine/render/meshRenderer.ts:55](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L55)
 
 ADR 0785 §6.7 (0395's open per-mesh opt-out): whether decals change this mesh's surface (its colour, normal and
 material values, before lighting). Turn it off for characters, held props and vehicles that decals shouldn't mark.
@@ -298,7 +298,7 @@ Saved and shown; the decal pass that reads it is a later wave.
 
 ### receiveShadows
 
-Defined in: [src/engine/render/meshRenderer.ts:47](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L47)
+Defined in: [src/engine/render/meshRenderer.ts:48](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L48)
 
 Show shadows cast onto it.
 
@@ -312,7 +312,7 @@ Show shadows cast onto it.
 get sharedMaterial(): Material | null;
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:182](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L182)
+Defined in: [src/engine/render/meshRenderer.ts:183](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L183)
 
 The Material slot 0 draws (`getSharedMaterial(0)`); assigning sets slot 0 (`setSharedMaterial(0, m)`). A renderer without material slots has only slot 0, drawn by every mesh.
 
@@ -326,7 +326,7 @@ The Material slot 0 draws (`getSharedMaterial(0)`); assigning sets slot 0 (`setS
 set sharedMaterial(m): void;
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:186](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L186)
+Defined in: [src/engine/render/meshRenderer.ts:187](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L187)
 
 ##### Parameters
 
@@ -348,7 +348,7 @@ Defined in: [src/engine/render/meshRenderer.ts:186](https://github.com/doughtner
 get sharedMaterials(): (Material | null)[];
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:200](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L200)
+Defined in: [src/engine/render/meshRenderer.ts:201](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L201)
 
 Every slot's Material (Unity's `sharedMaterials`): slot 0, then the slots `materials` lists or
 Materials were assigned to. The model decides how many slots it has (ADR 0089); a slot past the
@@ -364,7 +364,7 @@ list draws `material`.
 set sharedMaterials(ms): void;
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:205](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L205)
+Defined in: [src/engine/render/meshRenderer.ts:206](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L206)
 
 ##### Parameters
 
@@ -380,7 +380,7 @@ readonly ([`Material`](API-Class-Material) \| `null`)[]
 
 ### sortingOffset
 
-Defined in: [src/engine/render/meshRenderer.ts:95](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L95)
+Defined in: [src/engine/render/meshRenderer.ts:96](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L96)
 
 ADR 0779 §5 (Godot's `sorting_offset`): metres taken off its distance to the camera when transparent draws sort back
 to front. Positive draws it as if nearer (over the transparents just in front of it), negative as if farther. Opaque
@@ -435,7 +435,7 @@ The Transform of the node this component is on, if it has one.
 
 ### variant
 
-Defined in: [src/engine/render/meshRenderer.ts:60](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L60)
+Defined in: [src/engine/render/meshRenderer.ts:61](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L61)
 
 The model's material variant to draw (glTF `KHR_materials_variants`, ADR 0118), by name; empty
 draws the file's default materials. It changes only slots drawing the model's own material: a
@@ -451,7 +451,7 @@ slot with a material asset keeps it. The choices are `variants`.
 get variants(): readonly string[];
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:115](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L115)
+Defined in: [src/engine/render/meshRenderer.ts:116](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L116)
 
 The names of the material variants the model offers (ADR 0118): empty until it has loaded, or for a model without variants.
 
@@ -491,7 +491,7 @@ Throws for a World no Engine owns.
 clearMaterialProperties(slot?): void;
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:295](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L295)
+Defined in: [src/engine/render/meshRenderer.ts:296](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L296)
 
 Go back to the material's own values for every property (of the slot `slot`, or, without it, the whole renderer's).
 
@@ -513,7 +513,7 @@ Go back to the material's own values for every property (of the slot `slot`, or,
 clearMaterialProperty(name, slot?): void;
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:280](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L280)
+Defined in: [src/engine/render/meshRenderer.ts:281](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L281)
 
 Go back to the material's own value for one property.
 
@@ -539,7 +539,7 @@ Go back to the material's own value for one property.
 getMaterialInstance(slot?): Material;
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:171](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L171)
+Defined in: [src/engine/render/meshRenderer.ts:172](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L172)
 
 Slot `slot`'s own Material (Unity's `renderer.materials[i]`, ADR 0107): made on first access as a
 copy of the slot's shared Material (its values at that moment), then kept. It draws apart from the
@@ -565,7 +565,7 @@ getMaterialProperty(name, slot?):
   | undefined;
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:275](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L275)
+Defined in: [src/engine/render/meshRenderer.ts:276](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L276)
 
 The value set with `setMaterialProperty`, or undefined when the material's own value is used.
 
@@ -592,7 +592,7 @@ The value set with `setMaterialProperty`, or undefined when the material's own v
 getSharedMaterial(slot?): Material | null;
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:151](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L151)
+Defined in: [src/engine/render/meshRenderer.ts:152](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L152)
 
 The Material slot `slot` draws (ADR 0107): its material asset's shared Material (changing it
 changes every renderer drawing that asset), or a Material assigned to the slot. Null when the slot
@@ -653,7 +653,7 @@ setMaterialProperty(
 ): void;
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:259](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L259)
+Defined in: [src/engine/render/meshRenderer.ts:260](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L260)
 
 Override one of the material's properties for this renderer only (ADR 0049), like Unity's
 MaterialPropertyBlock: the material asset and other renderers are unchanged. Names are a
@@ -694,7 +694,7 @@ them), not sRGB.
 setSharedMaterial(slot, m): void;
 ```
 
-Defined in: [src/engine/render/meshRenderer.ts:159](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L159)
+Defined in: [src/engine/render/meshRenderer.ts:160](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/engine/render/meshRenderer.ts#L160)
 
 Draw `m` in slot `slot`: a shared Material sets the slot's asset path; an instance is drawn as it is (renderers may share one). Null clears the slot.
 

@@ -1,6 +1,6 @@
 # Interface: RuntimePlugin
 
-Defined in: [src/plugins/runtimeContext.ts:79](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/runtimeContext.ts#L79)
+Defined in: [src/plugins/runtimeContext.ts:83](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/runtimeContext.ts#L83)
 
 A plugin's runtime half.
 
@@ -12,7 +12,7 @@ A plugin's runtime half.
 readonly manifest: PluginManifest;
 ```
 
-Defined in: [src/plugins/runtimeContext.ts:80](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/runtimeContext.ts#L80)
+Defined in: [src/plugins/runtimeContext.ts:84](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/runtimeContext.ts#L84)
 
 ## Methods
 
@@ -22,7 +22,7 @@ Defined in: [src/plugins/runtimeContext.ts:80](https://github.com/doughtnerd/Tra
 activate(context): void;
 ```
 
-Defined in: [src/plugins/runtimeContext.ts:81](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/runtimeContext.ts#L81)
+Defined in: [src/plugins/runtimeContext.ts:85](https://github.com/doughtnerd/TranquilityEngine/blob/master/src/plugins/runtimeContext.ts#L85)
 
 #### Parameters
 
